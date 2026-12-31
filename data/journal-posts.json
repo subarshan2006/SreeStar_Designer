@@ -1,0 +1,401 @@
+[
+  {
+    "id": "guide-1",
+    "status": "published",
+    "slug": "saree-blouse-fitting-checklist",
+    "category": "blouse-stitching",
+    "categoryLabel": "Saree Blouse Stitching",
+    "browserTitle": "How to Check Your Saree Blouse Fit | Sree Star",
+    "headline": "How to Check Your Saree Blouse Fit Before You Leave the Shop",
+    "metaDescription": "Use this dressmaker fitting checklist for shoulder movement, necklines, armholes and closures on cotton and silk saree blouses before final handover.",
+    "introAnswer": "A blouse can look right in the mirror and still pull when you reach forward. At your fitting, sit down, raise your arms and try the pallu over your shoulder. Tell the tailor where the fabric shifts or feels tight.",
+    "cardExcerpt": "Stand straight in front of a mirror and a blouse can look fine—reach for a shelf or pin a saree pallu and hidden pulls appear right away. Check shoulders, armholes and fastenings before leaving.",
+    "author": "Sree Star Studio",
+    "publishDate": "2026-12-20",
+    "updatedDate": "2026-12-31",
+    "readTime": "5 min read",
+    "imageUrl": "/designs/sreestar-sage-ivory-cotton-lace-daily-wear-blouse-d-0010.webp",
+    "imageAlt": "Sage and ivory cotton daily-wear saree blouse laid flat showing sleeve cuff and neckline finishing",
+    "imageCaption": "Cotton saree blouse checking clean shoulder balance, sleeve edge and neckline coverage.",
+    "imageRightsStatus": "approved",
+    "designBriefPrivate": "Request garment-only close-up photo showing shoulder seam alignment and sleeve hem construction.",
+    "relatedServiceHref": "/services/blouse-stitching/",
+    "relatedServiceLabel": "Saree Blouse Stitching",
+    "relatedGuideHref": "/journal/grand-blouse-designs-pattu-sarees/",
+    "relatedGuideLabel": "Grand Blouse Designs for Pattu Sarees",
+    "nextStepAction": "Have a blouse piece or an older blouse with a fit issue? Bring both so we can note exact adjustments.",
+    "sections": [
+      {
+        "heading": "Why Mirror-Only Fitting Checks Miss Everyday Movement",
+        "paragraphs": [
+          "Standing straight with arms resting at your sides hides almost every tension point in a blouse. Once you lift your arm to pin a pallu, bend forward to sit or reach across a table, your upper back widens and your shoulder blades move apart.",
+          "Before taking a newly stitched blouse home, spend two minutes moving in it. Raise both elbows to shoulder height, wrap a dupatta or pallu across your left shoulder, and sit comfortably on a stool. Any tightness under the arm, lifting at the hem or gaping along the neck edge is easiest to fix while you are still at the cutting table."
+        ]
+      },
+      {
+        "heading": "What You Feel vs What to Ask Your Tailor",
+        "paragraphs": [
+          "You do not need tailoring terms to explain a fit issue clearly. Use the quick table below to translate what you feel into the exact spot to point out."
+        ],
+        "table": {
+          "headers": ["What You Notice During the Fitting", "What to Check & Ask the Tailor"],
+          "rows": [
+            ["Neckline gapes forward when you bend slightly", "Check front neck depth and dart shaping near the collarbone edge"],
+            ["Sleeves pinch when you raise or bend your arm", "Check armhole depth and sleeve round ease just below the shoulder seam"],
+            ["Shoulder straps slip outward off the shoulder", "Check shoulder width, back neck width and whether dori spacing helps"],
+            ["Fabric pulls across the back hook or front placket", "Check upper-back ease and hook spacing between bust and waist"],
+            ["Waist band rides up when you lift your arms", "Check armhole height and waist round allowance above the saree tuck"]
+          ]
+        }
+      },
+      {
+        "heading": "Cotton Everyday Blouse vs Silk Saree Blouse Example",
+        "paragraphs": [
+          "Cotton example: A breathable everyday cotton blouse worn through warm Coimbatore afternoons relies on gentle underarm ease and comfortable lining. If the cotton shrinks slightly after the first wash, a cuff or armhole that felt barely snug at handover will feel tight later—always ask whether the cotton or lining has been pre-checked.",
+          "Silk example: A stiff silk or pattu saree blouse carries the weight of a pinned pallu on one shoulder. Check that the shoulder seam rests directly on your shoulder bone without sliding down, and test the hook placket while seated so the closures sit flat without straining."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guide-2",
+    "status": "published",
+    "slug": "grand-blouse-designs-pattu-sarees",
+    "category": "grand-blouses",
+    "categoryLabel": "Grand Designer Blouses",
+    "browserTitle": "Grand Blouse Designs for Pattu Sarees | Sree Star",
+    "headline": "Grand Blouse Designs for Pattu Sarees: Sleeves, Back or Neckline?",
+    "metaDescription": "See how the width of your saree border, the pallu and your jewellery can guide a choice between worked sleeves, an ornate back and a detailed neckline.",
+    "introAnswer": "Drape the saree before you choose the embroidery. A wide pallu can cover most of a detailed neckline. If the sleeves stay visible, that is a good place to repeat a motif from the border.",
+    "cardExcerpt": "Start with the drape. See which blouse details stay visible before choosing where to place the embroidery.",
+    "author": "Sree Star Studio",
+    "publishDate": "2026-12-21",
+    "updatedDate": "2026-12-31",
+    "readTime": "5 min read",
+    "imageUrl": "/designs/sreestar-peacock-teal-brocade-peplum-floral-blouse-d-0003.webp",
+    "imageAlt": "Peacock teal silk blouse with brocade border and floral sleeve embroidery",
+    "imageCaption": "Example showing sleeve embroidery paired cleanly with a brocade border.",
+    "imageRightsStatus": "approved",
+    "designBriefPrivate": "Request full saree-and-blouse drape view paired with sleeve motif close-up.",
+    "relatedServiceHref": "/services/grand-blouse-designs/",
+    "relatedServiceLabel": "Grand Designer Blouses",
+    "relatedGuideHref": "/journal/aari-work-blouse-cost/",
+    "relatedGuideLabel": "What Decides the Cost of Aari Work on a Blouse?",
+    "nextStepAction": "Share your saree border and the blouse detail you like.",
+    "sections": [
+      {
+        "heading": "Start With What Stays Visible After Pinning the Pallu",
+        "paragraphs": [
+          "Before choosing a grand design, fold your pattu saree pallu roughly to the width you wear and hold it over your shoulder. Most pleated drapes cover the left front neckline and part of the left shoulder while keeping the right sleeve, lower arm cuff and centre back completely visible.",
+          "If you wear an open floating pallu for a reception, the front neckline and waist border show briefly while walking—but the sleeves and upper back still carry the look in seated photos."
+        ]
+      },
+      {
+        "heading": "Three Hypothetical Pattu Saree Combinations Compared",
+        "paragraphs": [
+          "The examples below are hypothetical styling combinations to help you weigh placement trade-offs before visiting the studio."
+        ],
+        "table": {
+          "headers": ["Saree Style (Hypothetical Combination)", "Where to Place Detail", "Trade-Off & Jewellery Note"],
+          "rows": [
+            ["Broad zari border silk saree", "Clean sleeve border echoing the zari weave + neat U-back edging", "Avoid heavy front-chest embroidery that competes with a wide border or long haram"],
+            ["Plain silk body with slim border", "Statement elbow sleeves or patterned back motif", "Sleeves add richness without clashing; keep bangles balanced if cuffs are heavily worked"],
+            ["All-over woven butti or brocade saree", "Focused neckline trim and minimal cuff border", "Too many large motifs across sleeves and back can look crowded against dense saree weaves"]
+          ]
+        }
+      },
+      {
+        "heading": "Balancing Jewellery Around Necklines & Cuffs",
+        "paragraphs": [
+          "If you are wearing a traditional choker plus a layered haram for a wedding function, keeping the front neckline edge refined prevents gold necklaces from tangling in raised beads. On the sleeves, check that stacked glass or gold bangles sit comfortably below the cuff embroidery rather than rubbing delicate thread edges."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guide-3",
+    "status": "published",
+    "slug": "muhurtham-blouse-kanjivaram-saree",
+    "category": "bridal-blouses",
+    "categoryLabel": "Bridal & Wedding Blouses",
+    "browserTitle": "Planning a Muhurtham Blouse for a Kanjivaram Saree | Sree Star",
+    "headline": "How to Plan a Muhurtham Blouse for a Kanjivaram Saree",
+    "metaDescription": "Walk through a bridal blouse consultation from saree border and necklace alignment to backward wedding planning and movement checks in Coimbatore.",
+    "introAnswer": "Bring a photo of the saree border and the necklace you plan to wear. Together they help you decide how far the embroidery should extend around the neck and which details will still show after draping.",
+    "cardExcerpt": "Plan your Kanjivaram muhurtham blouse around your saree border, bridal necklace line and wedding schedule so ceremony comfort and embroidery placement work together.",
+    "author": "Sree Star Studio",
+    "publishDate": "2026-12-22",
+    "updatedDate": "2026-12-31",
+    "readTime": "6 min read",
+    "imageUrl": "/designs/sreestar-royal-blue-elephant-checkered-bridal-blouse-d-0030.webp",
+    "imageAlt": "Royal blue bridal silk blouse with checkered embroidery and elephant sleeve motif",
+    "imageCaption": "Bridal blouse layout balancing sleeve motif framing and neckline edge.",
+    "imageRightsStatus": "approved",
+    "designBriefPrivate": "Request front, back and sleeve detail photos alongside bridal necklace line alignment note.",
+    "relatedServiceHref": "/services/bridal-blouse-stitching/",
+    "relatedServiceLabel": "Bridal & Wedding Blouses",
+    "relatedGuideHref": "/journal/aari-work-blouse-cost/",
+    "relatedGuideLabel": "What Decides the Cost of Aari Work on a Blouse?",
+    "nextStepAction": "Have your wedding date and Kanjivaram saree picked? Share both to check availability and fitting stages.",
+    "sections": [
+      {
+        "heading": "Inside a Hypothetical Muhurtham Blouse Consultation",
+        "paragraphs": [
+          "Consider a hypothetical bride bringing a deep red Kanjivaram silk saree with a temple border and two heirloom neckpieces: a high choker and a mid-length kasu mala. Instead of picking a back motif blindly from a screen, the consultation starts by laying the saree border beside the blouse piece.",
+          "First, the neckline depth is mapped so the choker sits cleanly above the neckline seam while the lower necklace frames the fabric rather than hiding dense embroidery. Next, sleeve length is tested at elbow level so the temple border motif stays visible even after garlanding and ritual draping."
+        ]
+      },
+      {
+        "heading": "Backward Planning Checklist Anchored to Your Wedding Date",
+        "paragraphs": [
+          "Rather than guessing generic turnaround times, anchor every step backward from your actual wedding date and ask the studio about current slot availability:"
+        ],
+        "bullets": [
+          "Step 1 — Saree & jewellery finalised: Bring saree photos, blouse piece and neckpiece photos together to agree on placement and design density",
+          "Step 2 — Measurement & embroidery brief confirmed: Finalise whether you need complete bridal stitching or embroidery alone, and confirm dates with the studio",
+          "Step 3 — Pre-event fitting check: Sit cross-legged as in muhurtham rituals, raise both arms for garlands, and check hook fastenings and inner sleeve comfort",
+          "Step 4 — Buffer before wedding travel: Leave comfortable breathing room ahead of mehendi, travel or family ceremonies so no adjustments happen last-minute"
+        ]
+      },
+      {
+        "heading": "Sample Bridal Enquiry Message",
+        "paragraphs": [
+          "“Hello Sree Star, my wedding is on [wedding date]. I need a muhurtham blouse for a Kanjivaram silk saree and want to coordinate embroidery around my necklace line. Can we discuss design options, fitting dates and current availability?”",
+          "If you are still comparing embroidery scope and coverage before committing, read our guide on what decides Aari work cost on a blouse."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guide-4",
+    "status": "published",
+    "slug": "aari-work-blouse-cost",
+    "category": "aari-work",
+    "categoryLabel": "Aari Work",
+    "browserTitle": "What Affects Aari Work Blouse Prices? | Sree Star",
+    "headline": "What Decides the Cost of Aari Work on a Blouse?",
+    "metaDescription": "Compare neckline work, sleeve motifs and bridal embroidery. See what to send for an Aari-only estimate and which stitching costs to check separately.",
+    "introAnswer": "Two blouses with the same floral motif can need very different amounts of work. Compare a narrow line of flowers around the neck with the same flowers repeated across both sleeves and the back. Ask for embroidery and stitching to be quoted separately.",
+    "cardExcerpt": "A single sleeve motif and an all-over bridal design can use the same thread. The difference lies in how often the design repeats and how much fabric it covers.",
+    "author": "Sree Star Studio",
+    "publishDate": "2026-12-23",
+    "updatedDate": "2026-12-31",
+    "readTime": "5 min read",
+    "imageUrl": "/designs/sreestar-rani-pink-peacock-checkered-bridal-blouse-d-0017.webp",
+    "imageAlt": "Rani pink silk blouse with checkered bead grid and peacock Aari embroidery along the sleeve",
+    "imageCaption": "Repeating checkered grid and sleeve motif layout showing how work area increases needle hours.",
+    "imageRightsStatus": "approved",
+    "designBriefPrivate": "Request matching close-ups showing thread stitch scale beside full sleeve layout.",
+    "relatedServiceHref": "/services/aari-work/",
+    "relatedServiceLabel": "Aari Work (Alone or Stitched)",
+    "relatedGuideHref": "/journal/embroidery-placement-neckline-sleeves-border/",
+    "relatedGuideLabel": "Where Should Embroidery Go?",
+    "nextStepAction": "Have a blouse piece ready? Tell us where you want the work and whether you need stitching too.",
+    "sections": [
+      {
+        "heading": "Why Two Blouses With the Same Motif Quote Differently",
+        "paragraphs": [
+          "Clients often share one reference image and wonder why estimates vary so widely across designs that look equally pretty. The real drivers are surface area, stitch density, material complexity and whether pattern cutting and blouse stitching are included alongside the embroidery.",
+          "Asking for embroidery work and tailoring stitching to be quoted separately makes comparing options straightforward—especially if you are deciding between a subtle neckline frame and a fuller sleeve layout."
+        ]
+      },
+      {
+        "heading": "Comparing Three Common Aari Layouts",
+        "paragraphs": [
+          "Use this layout comparison when planning your budget and asking for an estimate—without guessing generic numbers."
+        ],
+        "table": {
+          "headers": ["Layout Scope", "Area & Detail", "Materials & Questions to Ask"],
+          "rows": [
+            ["Neckline Border Only", "Narrow floral or bead line framing front & back neck edge", "Minimal thread & bead fill; ask whether sleeve cuffs need a matching single line"],
+            ["Sleeve Motif + Cuff Border", "Focused motifs on both sleeves plus bordered cuffs and light neck trim", "More thread shading, beads or stones across two sleeves; check sleeve length (short vs elbow)"],
+            ["Detailed Bridal Layout", "Full elbow sleeves, patterned back frame and dense neckline coverage", "Multiple material layers (beads, stones, zari threads); check availability and whether stitching is included"]
+          ]
+        }
+      },
+      {
+        "heading": "What to Send in an Aari Estimate Request",
+        "paragraphs": [
+          "Whether you want Aari work alone or Aari work with stitching, include four quick details so we can give an accurate answer:",
+          "1) Fabric status: Is your blouse piece uncut, already cut by another tailor, or already stitched? 2) Placement: Neckline only, sleeves only, back + sleeves, or full bridal? 3) Saree photo & motif preference: Share a photo of the saree border and the density you like. 4) Function date: So we can check timeline feasibility."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guide-5",
+    "status": "published",
+    "slug": "embroidery-placement-neckline-sleeves-border",
+    "category": "embroidery",
+    "categoryLabel": "Custom Embroidery",
+    "browserTitle": "Embroidery Placement Guide: Necklines, Sleeves & Borders | Sree Star",
+    "headline": "Where Should Embroidery Go? A Guide to Necklines, Sleeves and Borders",
+    "metaDescription": "Decide where embroidery will stay visible across blouses, chudi necklines and lehengas by checking motif scale, thread contrast and comfort.",
+    "introAnswer": "Start with the part of the outfit people will see when you wear it. A dupatta can cover a central motif, while a sleeve border stays visible when you move. Pin the drape in place before marking the design.",
+    "cardExcerpt": "Pin your saree pallu or chudi dupatta first—one small motif looks completely different depending on whether it sits on a cuff, a neckline or an open back.",
+    "author": "Sree Star Studio",
+    "publishDate": "2026-12-24",
+    "updatedDate": "2026-12-31",
+    "readTime": "5 min read",
+    "imageUrl": "/designs/sreestar-coral-peach-sheer-turquoise-floral-back-blouse-d-0039.webp",
+    "imageAlt": "Coral peach blouse with sheer back panel and turquoise floral embroidery",
+    "imageCaption": "Back neckline and shoulder floral placement remaining clearly visible above a saree drape.",
+    "imageRightsStatus": "approved",
+    "designBriefPrivate": "Request wide garment view paired with close-up of motif scale and edge finishing.",
+    "relatedServiceHref": "/services/embroidery/",
+    "relatedServiceLabel": "Custom Embroidery",
+    "relatedGuideHref": "/journal/cotton-chudi-neck-designs/",
+    "relatedGuideLabel": "Cotton Chudi Neck Designs for Everyday Wear",
+    "nextStepAction": "Bring your fabric and drape so we can check where motifs stay visible before marking.",
+    "sections": [
+      {
+        "heading": "One Small Floral Motif in Three Different Placements",
+        "paragraphs": [
+          "Imagine a single 2-inch lotus or leaf motif repeated across three possible placements:",
+          "Placement 1 — Scattered on a blouse back: Tiny repeated motifs spaced across the upper back read gently at arm’s length and avoid competing with a patterned saree.",
+          "Placement 2 — Clustered along sleeve cuffs: Grouping that same small motif along the elbow hem creates a crisp band that stays visible even when your saree pallu is pinned firmly.",
+          "Placement 3 — Framing a chudi neckline: Placing three graduated motifs along one shoulder or neckline corner keeps the chest area uncluttered when you drape a dupatta."
+        ]
+      },
+      {
+        "heading": "Subtle Tone-on-Tone vs Contrasting Threads",
+        "paragraphs": [
+          "Matching thread shades to your base fabric creates quiet texture that works well for daytime wear, cotton chudis and office functions. Contrasting threads—such as turquoise accents on peach or emerald detailing on crimson—pull attention straight to the embroidery edge and pair best when your saree or dupatta border echoes that second shade."
+        ]
+      },
+      {
+        "heading": "Comfort Checks Before Finalising Embroidery",
+        "paragraphs": [
+          "Always check how embroidery feels from the inside as well as the outside:"
+        ],
+        "bullets": [
+          "Underarm & inner cuff check: Keep raised stones or stiff knot backs away from the underarm curve where skin rubs during movement",
+          "Jewellery snag check: Smooth thread outlines and flat bead anchors catch far less on silk sarees and necklaces",
+          "Lining backing: Ask whether an inner lining will cover the underside of the embroidery neatly"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guide-6",
+    "status": "published",
+    "slug": "lehenga-fitting-checklist",
+    "category": "lehenga-stitching",
+    "categoryLabel": "Lehenga Stitching",
+    "browserTitle": "Lehenga Fitting & Length Checklist | Sree Star",
+    "headline": "What to Bring to a Lehenga Fitting and How to Check the Length",
+    "metaDescription": "Learn why bringing your function shoes, testing seated waist ease, checking flare and reviewing a parent checklist avoids tripping at events.",
+    "introAnswer": "Take the shoes you plan to wear. A skirt that clears the floor in heels may catch under your feet when you switch to flats. If you expect to change shoes, try both pairs before the hem is final.",
+    "cardExcerpt": "A lehenga hem set without your actual event shoes can turn into a tripping hazard the moment you walk up stage steps or switch to flats.",
+    "author": "Sree Star Studio",
+    "publishDate": "2026-12-25",
+    "updatedDate": "2026-12-31",
+    "readTime": "5 min read",
+    "imageUrl": "/designs/sreestar-emerald-pleated-top-floral-brocade-lehenga-d-0077.webp",
+    "imageAlt": "Emerald pleated blouse paired with a cream and green floral brocade lehenga skirt",
+    "imageCaption": "Pleated choli and brocade lehenga skirt proportion check.",
+    "imageRightsStatus": "approved",
+    "designBriefPrivate": "Request hem edge detail view alongside full skirt flare photo.",
+    "relatedServiceHref": "/services/lehenga-stitching/",
+    "relatedServiceLabel": "Lehenga Stitching for Women & Girls",
+    "relatedGuideHref": "/journal/embroidery-placement-neckline-sleeves-border/",
+    "relatedGuideLabel": "Where Should Embroidery Go?",
+    "nextStepAction": "Ready to check skirt flare, waist comfort and choli fit? Bring your fabric and planned footwear.",
+    "sections": [
+      {
+        "heading": "Why Footwear Decides Your Final Lehenga Hem",
+        "paragraphs": [
+          "Two inches of heel height changes how a lehenga skirt clears the ground. Always bring the exact sandals or heels you plan to wear—and if you think you will swap into flat footwear partway through the function, test both pairs before the hem is stitched permanently."
+        ]
+      },
+      {
+        "heading": "Six Checks to Run During Your Lehenga Trial",
+        "paragraphs": [
+          "Do not stand stiffly during your lehenga fitting. Run through everyday movements so every layer behaves cleanly:"
+        ],
+        "bullets": [
+          "Sit down on a chair: Check that the skirt waistband and drawstring or hook closure do not dig into your waist",
+          "Walk and turn slowly: Watch how the skirt flare swings without tangling around your ankles",
+          "Step onto a low step: Lift the front skirt slightly to confirm the hem clears stairs cleanly",
+          "Raise both arms in the choli: Confirm the choli hem stays anchored comfortably without riding up over the waistband",
+          "Pin the dupatta as planned: Check whether one-shoulder or pleated across-the-waist draping pulls on the choli shoulder",
+          "Compare two flare options: Decide between softer everyday gathers and fuller layered flare based on how long you will be seated"
+        ]
+      },
+      {
+        "heading": "Short Checklist for Parents Fitting a Girl’s Lehenga",
+        "paragraphs": [
+          "When planning a lehenga for a younger girl, active comfort matters most:"
+        ],
+        "bullets": [
+          "Keep the hem comfortably above ankle/shoe level so running and steps stay safe",
+          "Choose soft inner cotton lining so brocade or zari edges never scratch",
+          "Check secure fastenings (sturdy hooks, zips or tied waistbands) that hold steady without slipping",
+          "Test seated comfort and choli shoulder ease while moving both arms"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guide-7",
+    "status": "published",
+    "slug": "cotton-chudi-neck-designs",
+    "category": "chudidar-stitching",
+    "categoryLabel": "Chudi & Chudidar Stitching",
+    "browserTitle": "Cotton Chudi Neck Designs: Round, Square or V? | Sree Star",
+    "headline": "Cotton Chudi Neck Designs for Everyday Wear: Round, Square or V?",
+    "metaDescription": "Compare round, square and V-necklines for plain, printed and embroidered cotton chudi fabrics by coverage, border placement and dupatta pairing.",
+    "introAnswer": "Lay your dupatta over the uncut fabric before choosing a neckline. A contrast border can frame a simple round neck, while a square neck gives a printed panel a clean edge. Decide how much of the panel you want to keep.",
+    "cardExcerpt": "Before cutting a cotton chudi top, drape your dupatta over the front fabric to see whether a round, square or V-neck frames the print or border cleanly.",
+    "author": "Sree Star Studio",
+    "publishDate": "2026-12-26",
+    "updatedDate": "2026-12-31",
+    "readTime": "5 min read",
+    "imageUrl": "/designs/sreestar-emerald-silk-striped-sleeve-bead-trim-blouse-d-0011.webp",
+    "imageAlt": "Deep emerald fabric neckline trim with fine bead detailing along the collar curve",
+    "imageCaption": "Clean neckline trim demonstrating subtle border framing along a daily-wear curve.",
+    "imageRightsStatus": "approved",
+    "designBriefPrivate": "Request front-facing garment-only cotton chudi neckline photo showing border finishing cleanly.",
+    "relatedServiceHref": "/services/chudidar-stitching/",
+    "relatedServiceLabel": "Chudi & Chudidar Stitching",
+    "relatedGuideHref": "/journal/embroidery-placement-neckline-sleeves-border/",
+    "relatedGuideLabel": "Where Should Embroidery Go?",
+    "nextStepAction": "Bring your uncut cotton chudi material and dupatta so we can align neckline depth and border width.",
+    "sections": [
+      {
+        "heading": "Comparing Round, Square and V-Necklines for Everyday Cotton",
+        "paragraphs": [
+          "The three classic cotton chudi necklines feel very different once paired with a daily dupatta."
+        ],
+        "table": {
+          "headers": ["Neckline Shape", "Coverage & Feel", "Best Border & Fabric Pairing"],
+          "rows": [
+            ["Round Neck", "Modest, soft curve that sits comfortably under any dupatta drape", "Works cleanly with contrast piping or a narrow border band on plain cottons"],
+            ["Square Neck", "Structured flat front edge with crisp corners along the collarbone", "Ideal for keeping geometric prints or woven neck panels neat without clipping"],
+            ["V-Neck", "Elongates the neckline visually and lets air circulate easily in warm weather", "Frames vertical front borders or small button plackets cleanly"]
+          ]
+        }
+      },
+      {
+        "heading": "Three Cotton Fabric Examples",
+        "paragraphs": [
+          "Plain cotton material: A solid cotton fabric gives total freedom—use contrast piping from the bottom material around a round neck or subtle notched V so the neckline looks finished without feeling heavy.",
+          "Busy all-over print: Busy florals or block prints can make intricate neck shapes disappear. A clean square or simple round neck framed with a solid strip keeps the neckline crisp against the pattern.",
+          "Fabric with an existing embroidered neck panel: Never pick the neck shape before measuring the pre-embroidered patch. Often a square or boat-leaning neckline preserves the top border of the embroidery without cutting through stitches."
+        ]
+      },
+      {
+        "heading": "Quick Questions for Your Fitting Consultation",
+        "paragraphs": [
+          "Before cutting your cotton chudi set, run through these four points:"
+        ],
+        "bullets": [
+          "How deep do you prefer the front and back necklines for everyday wear?",
+          "Will you wear the dupatta pinned to one shoulder or draped across both?",
+          "Do you want elbow sleeves, three-quarter sleeves or short sleeves with matching piping?",
+          "Should side slits start slightly higher or lower for easy walking and seated comfort?"
+        ]
+      }
+    ]
+  }
+]
