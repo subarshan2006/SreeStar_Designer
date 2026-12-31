@@ -1,16 +1,13 @@
 import Link from 'next/link'
-import './globals.css'
-import { cinzel, playfair, plusJakarta, jetbrainsMono } from '@/lib/fonts'
+import { Navbar } from '@/components/navigation/Navbar'
 import { SITE_CONFIG } from '@/lib/constants'
 
-export default function GlobalNotFound() {
+export default function NotFound() {
   return (
-    <html
-      lang="en-IN"
-      className={`${cinzel.variable} ${playfair.variable} ${plusJakarta.variable} ${jetbrainsMono.variable}`}
-    >
-      <body className="min-h-screen bg-ivory text-charcoal font-sans flex items-center justify-center p-6">
-        <main className="max-w-lg w-full bg-surface-card border border-surface-border rounded-sm p-8 text-center space-y-5 shadow-lg">
+    <div className="min-h-screen bg-ivory text-charcoal flex flex-col justify-between">
+      <Navbar />
+      <main className="flex-1 flex items-center justify-center p-6 pt-28">
+        <div className="max-w-lg w-full bg-surface-card border border-surface-border rounded-sm p-8 text-center space-y-5 shadow-lg">
           <p className="font-mono text-xs uppercase tracking-widest text-maroon font-bold">
             404 • Page Not Found
           </p>
@@ -40,8 +37,8 @@ export default function GlobalNotFound() {
               Our Work
             </Link>
           </div>
-        </main>
-      </body>
-    </html>
+        </div>
+      </main>
+    </div>
   )
 }

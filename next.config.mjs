@@ -6,6 +6,7 @@ const nextConfig = {
   trailingSlash: true,
   images: {
     formats: ['image/avif', 'image/webp'],
+    qualities: [70, 72, 75, 78, 84, 85],
   },
   redirects: async () => [
     {
