@@ -1,92 +1,50 @@
 import { MetadataRoute } from 'next'
-import { CATEGORIES_WITH_META } from '@/lib/constants'
+import { SITE_CONFIG, getAbsoluteUrl } from '@/lib/constants'
+import { SERVICES_LIST } from '@/data/services'
+import { getPublishedJournalPosts } from '@/lib/journal'
 import { getAllDesigns } from '@/lib/api'
-import { CHENNAI_LOCALITIES } from '@/lib/local-seo'
-import { getAllBlogPosts } from '@/lib/blog'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://sreestar.com'
-  const currentDate = new Date().toISOString()
+  const base = SITE_CONFIG.siteUrl
+  const toUrl = (path: string) => (base ? getAbsoluteUrl(path) : path)
 
-  // Base core pages
-  const staticRoutes: MetadataRoute.Sitemap = [
-    {
-      url: `${baseUrl}`,
-      lastModified: currentDate,
-      changeFrequency: 'daily',
-      priority: 1.0,
-    },
-    {
-      url: `${baseUrl}/collections`,
-      lastModified: currentDate,
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/about`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly',
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/blog`,
-      lastModified: currentDate,
-      changeFrequency: 'daily',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/contact`,
-      lastModified: currentDate,
-      changeFrequency: 'weekly',
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/sitemap`,
-      lastModified: currentDate,
-      changeFrequency: 'weekly',
-      priority: 0.6,
-    },
-    {
-      url: `${baseUrl}/styleguide`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly',
-      priority: 0.3,
-    },
+  const coreRoutes: MetadataRoute.Sitemap = [
+    { url: toUrl('/'), changeFrequency: 'weekly', priority: 1.0 },
+    { url: toUrl('/services/'), changeFrequency: 'weekly', priority: 0.9 },
+    { url: toUrl('/gallery/'), changeFrequency: 'weekly', priority: 0.9 },
+    { url: toUrl('/journal/'), changeFrequency: 'weekly', priority: 0.9 },
+    { url: toUrl('/contact/'), changeFrequency: 'monthly', priority: 0.85 },
+    { url: toUrl('/about/'), changeFrequency: 'monthly', priority: 0.7 },
+    { url: toUrl('/sitemap/'), changeFrequency: 'monthly', priority: 0.5 },
+    // Reviewed Tamil equivalents
+    { url: toUrl('/ta/'), changeFrequency: 'weekly', priority: 0.85 },
+    { url: toUrl('/ta/services/aari-work/'), changeFrequency: 'monthly', priority: 0.85 },
+    { url: toUrl('/ta/services/bridal-blouse-stitching/'), changeFrequency: 'monthly', priority: 0.85 },
+    { url: toUrl('/ta/contact/'), changeFrequency: 'monthly', priority: 0.8 },
   ]
 
-  // Dynamic Blog editorial guides
-  const posts = await getAllBlogPosts()
-  const blogRoutes: MetadataRoute.Sitemap = posts.map((post) => ({
-    url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: `${post.publishDate}T00:00:00.000Z`,
+  const serviceRoutes: MetadataRoute.Sitemap = SERVICES_LIST.map((s) => ({
+    url: toUrl(`/services/${s.slug}/`),
     changeFrequency: 'monthly',
-    priority: 0.8,
+    priority: 0.9,
   }))
 
-  // Dynamic Chennai locality pages for Local SEO
-  const localityRoutes: MetadataRoute.Sitemap = CHENNAI_LOCALITIES.map((loc) => ({
-    url: `${baseUrl}/locations/${loc.slug}`,
-    lastModified: currentDate,
-    changeFrequency: 'weekly',
-    priority: 0.8,
-  }))
-
-  // Dynamic category collection pages
-  const categoryRoutes: MetadataRoute.Sitemap = CATEGORIES_WITH_META.map((cat) => ({
-    url: `${baseUrl}/collections/${cat.id}`,
-    lastModified: currentDate,
-    changeFrequency: 'weekly',
+  // Only published journal posts (drafts excluded) with real verified dates
+  const posts = await getPublishedJournalPosts()
+  const journalRoutes: MetadataRoute.Sitemap = posts.map((post) => ({
+    url: toUrl(`/journal/${post.slug}/`),
+    lastModified: `${post.updatedDate || post.publishDate}T00:00:00.000Z`,
+    changeFrequency: 'monthly',
     priority: 0.85,
   }))
 
-  // Dynamic design item pages (sample top indexed designs)
-  const { designs } = await getAllDesigns(1, 100)
-  const designRoutes: MetadataRoute.Sitemap = designs.map((d) => ({
-    url: `${baseUrl}/collections/${d.categoryName.toLowerCase().replace(/[^a-z0-9]+/g, '-')}/${d.slug}`,
-    lastModified: currentDate,
-    changeFrequency: 'weekly',
-    priority: 0.75,
+  // Approved gallery item detail pages
+  const { designs } = await getAllDesigns(1, 150)
+  const galleryRoutes: MetadataRoute.Sitemap = designs.map((d) => ({
+    url: toUrl(`/gallery/${d.slug}/`),
+    changeFrequency: 'monthly',
+    priority: 0.7,
   }))
 
-  return [...staticRoutes, ...blogRoutes, ...localityRoutes, ...categoryRoutes, ...designRoutes]
+  return [...coreRoutes, ...serviceRoutes, ...journalRoutes, ...galleryRoutes]
 }

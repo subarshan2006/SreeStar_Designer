@@ -1,19 +1,26 @@
 import { MetadataRoute } from 'next'
+import { SITE_CONFIG } from '@/lib/constants'
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://sreestar.com'
+  const baseUrl = SITE_CONFIG.siteUrl
 
   return {
     rules: [
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/studio', '/api/'],
+        disallow: ['/api/', '/styleguide/'],
       },
     ],
-    sitemap: [
-      `${baseUrl}/sitemap.xml`,
-      `${baseUrl}/image-sitemap.xml`,
-    ],
+    ...(baseUrl
+      ? {
+          sitemap: [
+            `${baseUrl}/sitemap.xml`,
+            `${baseUrl}/image-sitemap.xml`,
+          ],
+        }
+      : {
+          sitemap: ['/sitemap.xml', '/image-sitemap.xml'],
+        }),
   }
 }

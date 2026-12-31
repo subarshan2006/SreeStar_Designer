@@ -8,10 +8,10 @@ export async function GET(request: NextRequest) {
   try {
     const { searchParams } = new URL(request.url)
 
-    const title = searchParams.get('title') || 'Custom Tailored Blouse'
-    const code = searchParams.get('code') || 'D-0104'
-    const category = searchParams.get('cat') || 'Bridal Blouses'
-    const work = searchParams.get('work') || 'Artisanal Handcraft'
+    const title = searchParams.get('title') || 'Custom Women’s Tailoring'
+    const code = searchParams.get('code') || 'SS-BLS-001'
+    const category = searchParams.get('cat') || 'Saree Blouses'
+    const work = searchParams.get('work') || 'Custom Tailoring & Aari Work'
 
     return new ImageResponse(
       (
@@ -28,7 +28,6 @@ export async function GET(request: NextRequest) {
             position: 'relative',
           }}
         >
-          {/* Gold Inset Frame */}
           <div
             style={{
               position: 'absolute',
@@ -41,7 +40,6 @@ export async function GET(request: NextRequest) {
             }}
           />
 
-          {/* Top Atelier Bar */}
           <div
             style={{
               display: 'flex',
@@ -62,14 +60,14 @@ export async function GET(request: NextRequest) {
               <span
                 style={{
                   fontSize: 16,
-                  letterSpacing: '0.22em',
+                  letterSpacing: '0.2em',
                   color: '#C5A059',
                   textTransform: 'uppercase',
                   fontFamily: 'monospace',
                   fontWeight: 600,
                 }}
               >
-                {SITE_CONFIG.shopName.toUpperCase()} ATELIER • {SITE_CONFIG.city.toUpperCase()}
+                {SITE_CONFIG.shopName.toUpperCase()} • {SITE_CONFIG.city.toUpperCase()}
               </span>
             </div>
 
@@ -90,7 +88,6 @@ export async function GET(request: NextRequest) {
             </div>
           </div>
 
-          {/* Center Design Info */}
           <div
             style={{
               display: 'flex',
@@ -112,7 +109,7 @@ export async function GET(request: NextRequest) {
             </span>
             <h1
               style={{
-                fontSize: 56,
+                fontSize: 54,
                 fontWeight: 800,
                 color: '#FAF9F5',
                 lineHeight: 1.1,
@@ -124,16 +121,15 @@ export async function GET(request: NextRequest) {
             <p
               style={{
                 fontSize: 22,
-                color: 'rgba(250, 249, 245, 0.75)',
+                color: 'rgba(250, 249, 245, 0.78)',
                 fontStyle: 'italic',
                 margin: 0,
               }}
             >
-              Individually tailored with precision body contouring & 100% perfect fit guarantee.
+              Custom tailoring for women and girls in {SITE_CONFIG.locality}, {SITE_CONFIG.city}.
             </p>
           </div>
 
-          {/* Bottom Footer Specs */}
           <div
             style={{
               display: 'flex',
@@ -143,45 +139,19 @@ export async function GET(request: NextRequest) {
               paddingTop: '22px',
             }}
           >
-            <div style={{ display: 'flex', gap: '16px' }}>
-              <span
-                style={{
-                  fontSize: 13,
-                  color: '#FAF9F5',
-                  fontFamily: 'monospace',
-                }}
-              >
-                ✓ Women Only Atelier
-              </span>
-              <span
-                style={{
-                  fontSize: 13,
-                  color: '#FAF9F5',
-                  fontFamily: 'monospace',
-                }}
-              >
-                ✓ 48-Hr Rush Service
-              </span>
-              <span
-                style={{
-                  fontSize: 13,
-                  color: '#FAF9F5',
-                  fontFamily: 'monospace',
-                }}
-              >
-                ✓ Free Alterations
-              </span>
-            </div>
+            <span style={{ fontSize: 13, color: '#FAF9F5', fontFamily: 'monospace' }}>
+              Women &amp; Girls Only • Saree Blouses • Aari Work • Lehengas • Chudidars
+            </span>
 
             <span
               style={{
                 fontSize: 15,
                 color: '#C5A059',
                 fontFamily: 'monospace',
-                letterSpacing: '0.08em',
+                letterSpacing: '0.06em',
               }}
             >
-              sreestar.com
+              {SITE_CONFIG.listingName}
             </span>
           </div>
         </div>
