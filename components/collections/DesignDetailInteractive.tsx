@@ -21,6 +21,7 @@ import { HeartButton } from '@/components/ui/HeartButton'
 import { BookingModal } from '@/components/navigation/BookingModal'
 import { SITE_CONFIG } from '@/lib/constants'
 import { createWhatsAppLink } from '@/lib/whatsapp'
+import { trackEvent } from '@/lib/analytics'
 
 export interface DesignDetailInteractiveProps {
   design: DesignRecord
@@ -49,9 +50,9 @@ const ANGLE_VIEWS: AngleView[] = [
   },
   {
     id: 'embroidery',
-    label: 'Hand Needlework Macro',
+    label: 'Needlework Detail',
     cropClass: 'object-cover object-center scale-150 origin-center',
-    description: 'Artisanal Zardozi & Aari thread precision',
+    description: 'Close-up of thread, bead and motif finishing',
   },
   {
     id: 'back',
@@ -149,7 +150,7 @@ export function DesignDetailInteractive({
       try {
         await navigator.share({
           title: `${design.title} | ${SITE_CONFIG.shopName}`,
-          text: `Take a look at this custom tailoring design (${design.designCode}) by ${SITE_CONFIG.shopName} Chennai:`,
+          text: `Look at design ${design.refCode} from ${SITE_CONFIG.shopName} in ${SITE_CONFIG.locality}, ${SITE_CONFIG.city}:`,
           url,
         })
       } catch {
@@ -162,12 +163,12 @@ export function DesignDetailInteractive({
 
   const currentView = ANGLE_VIEWS[selectedAngle]
   const currentUrl = typeof window !== 'undefined' ? window.location.href : ''
-  const shareWaText = `Hey! Check out this custom design *${design.designCode}* (${design.title}) at ${SITE_CONFIG.shopName} Chennai: ${currentUrl}`
+  const shareWaText = `Check out design ${design.refCode} (${design.title}) from ${SITE_CONFIG.shopName} in ${SITE_CONFIG.locality}, ${SITE_CONFIG.city}: ${currentUrl}`
   const shareWaLink = `https://wa.me/?text=${encodeURIComponent(shareWaText)}`
 
   const atelierEnquiryLink = createWhatsAppLink({
-    type: 'design_enquiry',
-    designCode: design.designCode,
+    type: 'gallery',
+    refCode: design.refCode,
     title: design.title,
   })
 
@@ -314,7 +315,7 @@ export function DesignDetailInteractive({
               <span>Share Silhouette</span>
             </span>
             <span className="text-[11px] text-charcoal-subtle">
-              Code: {design.designCode}
+              Ref: {design.refCode}
             </span>
           </div>
 
@@ -368,27 +369,47 @@ export function DesignDetailInteractive({
         {/* Primary Atelier CTAs Row */}
         <div className="space-y-3">
           <div className="flex items-center gap-3">
-            <a
-              href={atelierEnquiryLink}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex-1 inline-flex items-center justify-center gap-2.5 px-6 py-4 bg-maroon hover:bg-maroon-hover text-ivory font-mono uppercase text-xs tracking-widest font-bold rounded shadow-lg transition-all hover:scale-[1.01]"
-            >
-              <MessageCircle className="w-4 h-4" />
-              <span>Enquire on WhatsApp About {design.designCode}</span>
-            </a>
+            {atelierEnquiryLink ? (
+              <a
+                href={atelierEnquiryLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() =>
+                  trackEvent('whatsapp_click', {
+                    service: design.serviceCategory,
+                    design_id: design.refCode,
+                  })
+                }
+                className="flex-1 inline-flex items-center justify-center gap-2.5 px-6 py-4 bg-maroon hover:bg-maroon-hover text-ivory font-mono uppercase text-xs tracking-widest font-bold rounded shadow-lg transition-all hover:scale-[1.01]"
+              >
+                <MessageCircle className="w-4 h-4" />
+                <span>Enquire About {design.refCode} on WhatsApp</span>
+              </a>
+            ) : (
+              <button
+                type="button"
+                onClick={() => setIsBookingOpen(true)}
+                className="flex-1 inline-flex items-center justify-center gap-2.5 px-6 py-4 bg-maroon hover:bg-maroon-hover text-ivory font-mono uppercase text-xs tracking-widest font-bold rounded shadow-lg transition-all hover:scale-[1.01]"
+              >
+                <Calendar className="w-4 h-4" />
+                <span>Enquire About {design.refCode}</span>
+              </button>
+            )}
 
-            <HeartButton designCode={design.designCode} size="lg" />
+            <HeartButton designCode={design.refCode} size="lg" />
           </div>
 
-          <div className="grid grid-cols-2 gap-3">
-            <a
-              href={`tel:${SITE_CONFIG.phone}`}
-              className="inline-flex items-center justify-center gap-2 px-4 py-3 bg-surface-card hover:bg-ivory border border-surface-border text-charcoal font-mono uppercase text-xs tracking-wider font-semibold rounded transition-colors"
-            >
-              <Phone className="w-3.5 h-3.5 text-maroon" />
-              <span>Call Atelier</span>
-            </a>
+          <div className={`grid gap-3 ${SITE_CONFIG.phone ? 'grid-cols-2' : 'grid-cols-1'}`}>
+            {SITE_CONFIG.phone && (
+              <a
+                href={`tel:${SITE_CONFIG.phone}`}
+                onClick={() => trackEvent('call_click', { service: design.serviceCategory })}
+                className="inline-flex items-center justify-center gap-2 px-4 py-3 bg-surface-card hover:bg-ivory border border-surface-border text-charcoal font-mono uppercase text-xs tracking-wider font-semibold rounded transition-colors"
+              >
+                <Phone className="w-3.5 h-3.5 text-maroon" />
+                <span>Call Studio</span>
+              </a>
+            )}
 
             <button
               type="button"
@@ -396,7 +417,7 @@ export function DesignDetailInteractive({
               className="inline-flex items-center justify-center gap-2 px-4 py-3 bg-surface-card hover:bg-ivory border border-surface-border text-charcoal font-mono uppercase text-xs tracking-wider font-semibold rounded transition-colors"
             >
               <Calendar className="w-3.5 h-3.5 text-gold" />
-              <span>Book a Fitting</span>
+              <span>Send Design Enquiry</span>
             </button>
           </div>
         </div>
@@ -491,26 +512,28 @@ export function DesignDetailInteractive({
               ))}
             </div>
 
-            <div className="flex items-center gap-3">
-              <a
-                href={atelierEnquiryLink}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2 bg-maroon hover:bg-maroon-hover text-white font-mono text-xs uppercase tracking-widest font-bold rounded"
-              >
-                <MessageCircle className="w-4 h-4" />
-                <span>Enquire via WhatsApp</span>
-              </a>
-            </div>
+            {atelierEnquiryLink && (
+              <div className="flex items-center gap-3">
+                <a
+                  href={atelierEnquiryLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 bg-maroon hover:bg-maroon-hover text-white font-mono text-xs uppercase tracking-widest font-bold rounded"
+                >
+                  <MessageCircle className="w-4 h-4" />
+                  <span>Enquire via WhatsApp</span>
+                </a>
+              </div>
+            )}
           </div>
         </div>
       )}
 
-      {/* Booking Modal with Pre-Selected Design Code */}
+      {/* Enquiry Modal with Pre-Selected Reference Code */}
       <BookingModal
         isOpen={isBookingOpen}
         onClose={() => setIsBookingOpen(false)}
-        preselectedDesignCode={design.designCode}
+        preselectedDesignCode={design.refCode}
       />
     </>
   )
