@@ -24,7 +24,7 @@ import {
 export const revalidate = 60
 
 export async function generateStaticParams() {
-  const { designs } = await getAllDesigns(1, 50)
+  const { designs } = await getAllDesigns(1, 120)
   return designs.map((d) => ({
     categorySlug: d.categoryName.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
     slug: d.slug,
@@ -268,11 +268,14 @@ export default async function DesignDetailPage({
                   >
                     <div className="relative aspect-[3/4] overflow-hidden">
                       <OptimizedImage
-                        src={rel.imageUrl}
+                        src={rel.thumbUrl || rel.imageUrl}
                         alt={generateSeoAltText(rel)}
                         width={rel.width}
                         height={rel.height}
                         aspectRatio={rel.aspectRatio}
+                        blurDataURL={rel.blurDataURL}
+                        quality={70}
+                        sizes="(max-width: 640px) 46vw, (max-width: 1024px) 30vw, 16vw"
                         className="group-hover:scale-105 transition-transform duration-500"
                       />
                       <div className="absolute top-2.5 left-2.5 z-10">

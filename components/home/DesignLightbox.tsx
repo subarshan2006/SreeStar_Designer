@@ -149,6 +149,9 @@ export function DesignLightbox({
             width={design.width}
             height={design.height}
             aspectRatio={design.aspectRatio}
+            blurDataURL={design.blurDataURL}
+            quality={84}
+            sizes="(max-width: 767px) 95vw, 55vw"
             priority={true}
             className="object-contain max-h-[85vh] w-full"
           />
@@ -174,6 +177,18 @@ export function DesignLightbox({
               <p className="font-mono text-xs text-maroon font-semibold mt-1">
                 {design.workType}
               </p>
+              <div className="flex flex-wrap items-center gap-2 mt-2">
+                <span className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wider px-2 py-0.5 bg-surface-card border border-surface-border rounded text-charcoal">
+                  <span
+                    className="w-2 h-2 rounded-full border border-black/20"
+                    style={{ backgroundColor: design.colorHex }}
+                  />
+                  {design.color}
+                </span>
+                <span className="font-mono text-[10px] uppercase tracking-wider px-2 py-0.5 bg-surface-card border border-surface-border rounded text-charcoal-muted">
+                  {design.designStyle}
+                </span>
+              </div>
             </div>
 
             <Body size="sm" tone="muted" className="leading-relaxed">

@@ -63,9 +63,9 @@ export function HomeView({ initialDesigns }: HomeViewProps) {
       <Navbar />
 
       {/* =========================================================
-          SPRINT 9: HERO SECTION (Wordmark + Staggered Cards)
+          SPRINT 9: HERO SECTION (Wordmark + Customer Results Moving Showcase)
           ========================================================= */}
-      <HeroSection onOpenBooking={() => handleOpenBooking()} />
+      <HeroSection onOpenBooking={(code) => handleOpenBooking(code)} />
 
       {/* =========================================================
           SPRINT 10 & 11: STAGGERED IMAGE WALL (Parallax Drift)

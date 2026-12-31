@@ -46,7 +46,7 @@ export default async function CollectionsIndexPage() {
           </div>
 
           <span className="font-mono text-xs text-charcoal-subtle">
-            {CATEGORIES_WITH_META.length} Categories • 500+ Silhouettes
+            {CATEGORIES_WITH_META.length} Categories • {designs.length} Real Works
           </span>
         </div>
 
@@ -60,7 +60,7 @@ export default async function CollectionsIndexPage() {
             The Living Design Archive
           </Heading>
           <Body size="lg" tone="muted" className="max-w-2xl text-base sm:text-lg">
-            Every garment in our archive is bespoke, individually drafted to your body measurements with zero mass production. Search by design code, filter by silhouette, or enquire on WhatsApp.
+            Explore our real studio blouse, lehenga, and occasion-wear works. Filter by color, design embroidery style, or garment type — every piece is custom-tailored to your fit and budget.
           </Body>
         </div>
 
@@ -89,7 +89,20 @@ export default async function CollectionsIndexPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
             {CATEGORIES_WITH_META.map((cat, idx) => {
-              const previewImg = `/placeholders/placeholder-d-${String((idx % 50) + 1).padStart(4, '0')}.svg`
+              const catClean = cat.id.toLowerCase().replace(/[^a-z0-9]/g, '')
+              const matched =
+                cat.id === 'all'
+                  ? designs[0]
+                  : cat.id === 'new'
+                  ? designs.find((d) => d.isNew)
+                  : cat.id === 'trending'
+                  ? designs.find((d) => d.isTrending)
+                  : designs.find((d) => {
+                      const dCat = d.categoryName.toLowerCase().replace(/[^a-z0-9]/g, '')
+                      return dCat.includes(catClean) || catClean.includes(dCat)
+                    })
+              const previewDesign = matched || designs[idx % designs.length]
+              const previewImg = previewDesign?.thumbUrl || previewDesign?.imageUrl || '/designs/thumbs/sreestar-magenta-peacock-feather-maggam-bridal-blouse-d-0001.webp'
 
               return (
                 <Link
@@ -105,7 +118,10 @@ export default async function CollectionsIndexPage() {
                         width={600}
                         height={450}
                         aspectRatio={4 / 3}
-                        className="group-hover:scale-105 transition-transform duration-700 ease-out"
+                        blurDataURL={previewDesign?.blurDataURL}
+                        quality={70}
+                        sizes="(max-width: 640px) 92vw, (max-width: 1024px) 45vw, 23vw"
+                        className="group-hover:scale-105 transition-transform duration-500 ease-out"
                       />
                       <div className="absolute top-2.5 right-2.5">
                         <span className="font-mono text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 bg-charcoal/90 text-ivory rounded backdrop-blur">

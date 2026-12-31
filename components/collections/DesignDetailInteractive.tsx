@@ -192,6 +192,10 @@ export function DesignDetailInteractive({
                 width={design.width}
                 height={design.height}
                 aspectRatio={design.aspectRatio}
+                blurDataURL={design.blurDataURL}
+                quality={85}
+                priority={true}
+                sizes="(max-width: 1023px) 95vw, 55vw"
                 className="w-full h-full object-cover"
               />
             </div>

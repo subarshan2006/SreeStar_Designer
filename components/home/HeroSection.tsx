@@ -1,75 +1,14 @@
 'use client'
 
 import React from 'react'
-import Link from 'next/link'
 import { SITE_CONFIG } from '@/lib/constants'
-import { DesignCodeBadge } from '@/components/ui/typography'
-import { OptimizedImage } from '@/components/ui/OptimizedImage'
-import { ArrowRight, Sparkles, MessageCircle, Scissors } from 'lucide-react'
-
-export interface HeroCard {
-  id: string
-  code: string
-  title: string
-  category: string
-  workType: string
-  imageUrl: string
-  width: number
-  height: number
-  offsetClass: string
-}
-
-const HERO_FEATURED_GARMENTS: HeroCard[] = [
-  {
-    id: 'hero-1',
-    code: 'D-0104',
-    title: 'Peacock Zardosi Bridal Silk Blouse',
-    category: 'Bridal Blouse',
-    workType: 'Maggam & French Knots',
-    imageUrl: '/placeholders/placeholder-d-0001.svg',
-    width: 800,
-    height: 1100,
-    offsetClass: 'translate-y-0',
-  },
-  {
-    id: 'hero-2',
-    code: 'D-0219',
-    title: 'Lotus Kundan Heavy Cut Velvet',
-    category: 'Grand Blouse',
-    workType: 'Kundan & Zari Work',
-    imageUrl: '/placeholders/placeholder-d-0002.svg',
-    width: 800,
-    height: 1240,
-    offsetClass: 'sm:translate-y-12 md:translate-y-16',
-  },
-  {
-    id: 'hero-3',
-    code: 'D-0902',
-    title: 'Vintage 90s Retro Puff Sleeve',
-    category: '90s Collection',
-    workType: 'Classic Puff & Extended Cuff',
-    imageUrl: '/placeholders/placeholder-d-0003.svg',
-    width: 800,
-    height: 1040,
-    offsetClass: 'sm:-translate-y-6 md:-translate-y-8 hidden md:flex',
-  },
-  {
-    id: 'hero-4',
-    code: 'D-0412',
-    title: 'Flared Organza Grand Party Frock',
-    category: 'Frocks',
-    workType: 'Tiered Pleating & Zari Trim',
-    imageUrl: '/placeholders/placeholder-d-0004.svg',
-    width: 800,
-    height: 1200,
-    offsetClass: 'sm:translate-y-8 md:translate-y-20 hidden lg:flex',
-  },
-]
+import { CustomerResultsCarousel } from '@/components/home/CustomerResultsCarousel'
+import { Sparkles, MessageCircle, Scissors } from 'lucide-react'
 
 export function HeroSection({
   onOpenBooking,
 }: {
-  onOpenBooking?: () => void
+  onOpenBooking?: (code?: string) => void
 }) {
   return (
     <section
@@ -102,30 +41,30 @@ export function HeroSection({
 
       {/* Giant Wordmark & Tagline Container */}
       <div className="relative w-full max-w-[98vw] mx-auto px-2 sm:px-4">
-        {/* Layer 0: The Giant Wordmark Header */}
-        <div className="relative z-0 flex flex-col lg:flex-row lg:items-baseline justify-between select-none">
+        {/* Layer 0: Wordmark & Tagline Header (kept above carousel so CTA never gets covered) */}
+        <div className="relative z-20 flex flex-col lg:flex-row lg:items-end justify-between gap-6 lg:gap-8 select-none">
           <h1
-            className="font-display font-black uppercase text-charcoal leading-none select-none tracking-tighter m-0 p-0 text-[17.2vw] sm:text-[17vw] md:text-[16.5vw] lg:text-[16vw]"
+            className="font-display font-black uppercase text-charcoal leading-none select-none tracking-tighter m-0 p-0 text-[17.2vw] sm:text-[17vw] md:text-[16.5vw] lg:text-[12.2vw] xl:text-[12.8vw]"
             style={{
               letterSpacing: '-0.05em',
-              lineHeight: 0.82,
+              lineHeight: 0.85,
             }}
           >
             {SITE_CONFIG.shopName.toUpperCase()}
           </h1>
 
-          {/* Tagline right-aligned with wordmark baseline */}
-          <div className="mt-4 lg:mt-0 lg:max-w-xs xl:max-w-sm pl-2 lg:pl-6 text-left">
+          {/* Tagline & CTA block */}
+          <div className="relative z-20 mt-2 lg:mt-0 lg:max-w-xs xl:max-w-sm pl-2 lg:pl-4 text-left flex-shrink-0">
             <p className="font-serif italic text-lg sm:text-xl md:text-2xl text-charcoal leading-snug">
-              {SITE_CONFIG.tagline}
+              Custom-tailored to your style and budget.
             </p>
             <p className="font-sans text-xs sm:text-sm text-charcoal-muted mt-2 tracking-normal">
-              Specialized in bridal maggam work, grand party wear, designer cuts, and precision silhouettes.
+              From grand bridal blouses and custom lehengas to effortless festive wear — luxury craftsmanship designed around you.
             </p>
-            <div className="mt-4 flex items-center gap-3">
+            <div className="mt-4 flex flex-wrap items-center gap-3">
               <button
                 type="button"
-                onClick={onOpenBooking}
+                onClick={() => onOpenBooking?.()}
                 className="inline-flex items-center gap-2 bg-maroon text-white px-4 py-2 text-xs font-mono uppercase tracking-wider rounded hover:bg-maroon-hover transition-colors"
               >
                 <span>Book a Fitting</span>
@@ -144,68 +83,9 @@ export function HeroSection({
           </div>
         </div>
 
-        {/* Layer 1: Overlap Zone (Garments floating in front of Wordmark) */}
-        <div className="relative z-10 -mt-8 sm:-mt-14 md:-mt-20 lg:-mt-28 pt-2">
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-6 max-w-7xl mx-auto px-2">
-            {HERO_FEATURED_GARMENTS.map((garment, idx) => {
-              const delay = idx * 120
-
-              return (
-                <div
-                  key={garment.id}
-                  className={`group relative flex flex-col bg-surface-card rounded-sm overflow-hidden shadow-xl border border-surface-border transition-all duration-700 ease-out hover:-translate-y-2 hover:shadow-2xl ${garment.offsetClass}`}
-                  style={{
-                    animationDelay: `${delay}ms`,
-                  }}
-                >
-                  {/* Image Presentation with Zero CLS */}
-                  <div className="relative overflow-hidden">
-                    <OptimizedImage
-                      src={garment.imageUrl}
-                      alt={garment.title}
-                      width={garment.width}
-                      height={garment.height}
-                      priority={idx < 2}
-                      className="group-hover:scale-105 transition-transform duration-700 ease-out"
-                    />
-
-                    {/* Gradient overlay for readability */}
-                    <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition-opacity" />
-
-                    {/* Top badges */}
-                    <div className="absolute top-2.5 left-2.5 z-20">
-                      <DesignCodeBadge code={garment.code} />
-                    </div>
-
-                    <div className="absolute top-2.5 right-2.5 z-20">
-                      <span className="font-mono text-[10px] uppercase font-bold px-2 py-0.5 bg-maroon text-white rounded">
-                        {garment.category}
-                      </span>
-                    </div>
-
-                    {/* Bottom floating details inside photo */}
-                    <div className="absolute bottom-3 left-3 right-3 z-20 text-white flex justify-between items-end">
-                      <div>
-                        <p className="text-[10px] font-mono tracking-widest uppercase text-gold-shimmer">
-                          {garment.workType}
-                        </p>
-                        <h3 className="text-xs sm:text-sm font-serif font-medium line-clamp-1">
-                          {garment.title}
-                        </h3>
-                      </div>
-                      <Link
-                        href={`/collections/bridal-blouses`}
-                        className="text-white hover:text-gold transition-colors p-1"
-                        aria-label={`View ${garment.title}`}
-                      >
-                        <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              )
-            })}
-          </div>
+        {/* Layer 1: Customer results moving one by one cleanly below the header & CTA */}
+        <div className="relative z-10 mt-6 sm:mt-8 md:mt-10 pt-2">
+          <CustomerResultsCarousel onOpenBooking={onOpenBooking} />
         </div>
       </div>
     </section>

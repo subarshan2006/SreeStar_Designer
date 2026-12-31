@@ -135,11 +135,12 @@ export default async function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 bg-surface-card rounded-sm border border-surface-border p-6 sm:p-10 shadow-sm items-center">
             <div className="lg:col-span-5 relative aspect-[3/4] overflow-hidden rounded bg-ivory border border-surface-border/60">
               <OptimizedImage
-                src="/placeholders/placeholder-d-0001.svg"
-                alt="Master Cutter at work in SreeStar Atelier Chennai"
+                src="/designs/sreestar-magenta-peacock-feather-maggam-bridal-blouse-d-0001.webp"
+                alt="Handcrafted Maggam Bridal Blouse at SreeStar Atelier Chennai"
                 width={800}
                 height={1066}
                 aspectRatio={3 / 4}
+                quality={75}
                 className="w-full h-full object-cover"
               />
               <div className="absolute bottom-3 left-3 right-3 p-3 bg-charcoal/90 text-ivory backdrop-blur rounded text-xs font-mono">

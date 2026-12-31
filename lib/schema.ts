@@ -55,7 +55,7 @@ export function getLocalBusinessSchema() {
       `https://instagram.com/${SITE_CONFIG.instagram}`,
       SITE_CONFIG.googleMapsLink,
     ],
-    image: `${BASE_URL}/placeholders/placeholder-d-0001.svg`,
+    image: `${BASE_URL}/designs/sreestar-magenta-peacock-feather-maggam-bridal-blouse-d-0001.webp`,
   }
 }
 
@@ -231,7 +231,7 @@ export function getArticleSchema(post: {
       name: `${SITE_CONFIG.shopName} Tailoring Atelier`,
       logo: {
         '@type': 'ImageObject',
-        url: `${BASE_URL}/placeholders/placeholder-d-0001.svg`,
+        url: `${BASE_URL}/designs/sreestar-magenta-peacock-feather-maggam-bridal-blouse-d-0001.webp`,
       },
     },
     mainEntityOfPage: {

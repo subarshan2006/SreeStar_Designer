@@ -7,7 +7,7 @@ export const revalidate = 60 // ISR revalidation
 
 export default async function HomePage() {
   const [featuredDesigns, testimonials, faqs] = await Promise.all([
-    getFeaturedDesigns(42),
+    getFeaturedDesigns(20),
     getTestimonials(),
     getFAQs(),
   ])

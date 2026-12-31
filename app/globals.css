@@ -115,3 +115,20 @@
 .hover-expand:hover {
   letter-spacing: 0.15em;
 }
+
+/* Responsive step width for the one-by-one customer results carousel */
+.customer-carousel-track {
+  --slide-step: 50%;
+}
+
+@media (min-width: 768px) {
+  .customer-carousel-track {
+    --slide-step: 33.333333%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .customer-carousel-track {
+    --slide-step: 25%;
+  }
+}

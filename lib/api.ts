@@ -7,12 +7,17 @@ export interface DesignRecord {
   title: string
   slug: string
   categoryName: string
+  color: string
+  colorHex: string
+  designStyle: string
   workType?: string
   fabricOptions?: string[]
   width: number
   height: number
   aspectRatio: number
   imageUrl: string
+  thumbUrl?: string
+  blurDataURL?: string
   description: string
   isFeatured: boolean
   isNew: boolean
@@ -38,10 +43,11 @@ export interface FAQRecord {
   order: number
 }
 
-// Convert JSON catalog items into strongly typed DesignRecords with reliable placeholder image fallback
+// Convert JSON catalog items into strongly typed DesignRecords
 function normalizeDesign(raw: any, index: number): DesignRecord {
   const code = raw.designCode || `D-${String(index + 1).padStart(4, '0')}`
   const catSlug = (raw.categoryName || 'Bridal Blouses').toLowerCase().replace(/[^a-z0-9]+/g, '-')
+  const fallbackImage = '/designs/sreestar-magenta-peacock-feather-maggam-bridal-blouse-d-0001.webp'
 
   return {
     id: raw._id || raw.id || `design-${index + 1}`,
@@ -49,15 +55,17 @@ function normalizeDesign(raw: any, index: number): DesignRecord {
     title: raw.title || `Bespoke Tailored ${raw.categoryName || 'Blouse'}`,
     slug: raw.slug?.current || raw.slug || `${code.toLowerCase()}-${catSlug}`,
     categoryName: raw.categoryName || 'Bridal Blouses',
+    color: raw.color || 'Pink & Magenta',
+    colorHex: raw.colorHex || '#D81B60',
+    designStyle: raw.designStyle || 'Maggam & Zardosi',
     workType: raw.workType || 'Hand Maggam Needlework',
     fabricOptions: raw.fabricOptions || ['Pure Raw Silk', 'Royal Velvet'],
     width: raw.width || 800,
     height: raw.height || 1066,
     aspectRatio: raw.aspectRatio || (raw.width && raw.height ? raw.width / raw.height : 0.75),
-    imageUrl:
-      raw.imageUrl ||
-      raw.image?.asset?.url ||
-      `https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=${raw.width || 800}&q=80`,
+    imageUrl: raw.imageUrl || raw.image?.asset?.url || fallbackImage,
+    thumbUrl: raw.thumbUrl || raw.imageUrl || fallbackImage,
+    blurDataURL: raw.blurDataURL,
     description:
       raw.description ||
       `Precision-stitched women's tailoring exclusively crafted at ${SITE_CONFIG.shopName} ${SITE_CONFIG.city}.`,
@@ -99,6 +107,14 @@ export async function getDesignsByCategory(categorySlug: string): Promise<Design
     return ALL_DESIGNS_CACHE
   }
 
+  if (categorySlug === 'new') {
+    return ALL_DESIGNS_CACHE.filter((d) => d.isNew)
+  }
+
+  if (categorySlug === 'trending') {
+    return ALL_DESIGNS_CACHE.filter((d) => d.isTrending)
+  }
+
   const slugClean = categorySlug.toLowerCase().replace(/[^a-z0-9]/g, '')
 
   return ALL_DESIGNS_CACHE.filter((d) => {
@@ -131,15 +147,16 @@ export async function getDesignBySlug(slug: string): Promise<DesignRecord | null
 }
 
 /**
- * Fetch featured designs for Hero staggered image wall
+ * Fetch featured designs for Home Page staggered image wall (diverse colors & types)
  */
-export async function getFeaturedDesigns(limit = 40): Promise<DesignRecord[]> {
+export async function getFeaturedDesigns(limit = 20): Promise<DesignRecord[]> {
   const featured = ALL_DESIGNS_CACHE.filter((d) => d.isFeatured)
-  return (featured.length > 0 ? featured : ALL_DESIGNS_CACHE).slice(0, limit)
+  const source = featured.length > 0 ? featured : ALL_DESIGNS_CACHE
+  return source.slice(0, limit)
 }
 
 /**
- * Search designs by design code, title keywords, category, or fabric tags
+ * Search designs by design code, title, color, design style, category, or fabric tags
  */
 export async function searchDesigns(query: string): Promise<DesignRecord[]> {
   const q = query.trim().toLowerCase()
@@ -150,6 +167,8 @@ export async function searchDesigns(query: string): Promise<DesignRecord[]> {
       d.designCode.toLowerCase().includes(q) ||
       d.title.toLowerCase().includes(q) ||
       d.categoryName.toLowerCase().includes(q) ||
+      d.color.toLowerCase().includes(q) ||
+      d.designStyle.toLowerCase().includes(q) ||
       (d.workType && d.workType.toLowerCase().includes(q)) ||
       (d.fabricOptions && d.fabricOptions.some((f) => f.toLowerCase().includes(q)))
     )

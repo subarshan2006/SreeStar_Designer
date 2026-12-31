@@ -21,28 +21,27 @@ export function Navbar({ activeCategory, onSelectCategory }: NavbarProps) {
   return (
     <>
       {/* =========================================================
-          AWARD-LEVEL MINIMAL FIXED NAV
-          mix-blend-mode: difference keeps text always legible
+          FIXED EDITORIAL NAV (High-Contrast Black on Frosted Ivory)
           ========================================================= */}
-      <header className="fixed top-0 inset-x-0 z-50 pointer-events-none select-none">
+      <header className="fixed top-0 inset-x-0 z-50 select-none">
         <nav
           aria-label="Main Navigation"
-          className="w-full px-4 sm:px-6 md:px-10 py-5 flex items-center justify-between text-xs tracking-widest uppercase font-mono blend-difference text-white"
+          className="w-full px-4 sm:px-6 md:px-10 py-4 sm:py-5 flex items-center justify-between text-xs tracking-widest uppercase font-mono bg-ivory/95 backdrop-blur-md border-b border-surface-border/70 text-black"
         >
           {/* Left: + Collections */}
           <div className="flex items-center gap-4 sm:gap-6 pointer-events-auto">
             <button
               type="button"
               onClick={() => setIsCategoryOpen(true)}
-              className="group inline-flex items-center gap-1.5 hover:opacity-80 transition-opacity focus:outline-none"
+              className="group inline-flex items-center gap-1.5 text-black hover:text-maroon transition-colors focus:outline-none"
               aria-expanded={isCategoryOpen}
               aria-label="Open Category Panel"
             >
-              <span className="text-base font-bold text-white transition-transform group-hover:rotate-90 duration-300">
+              <span className="text-base font-bold text-black group-hover:text-maroon transition-transform group-hover:rotate-90 duration-300">
                 +
               </span>
               <span className="font-semibold">Collections</span>
-              <span className="hidden sm:inline-block text-[10px] opacity-70">
+              <span className="hidden sm:inline-block text-[10px] text-black/70">
                 (500+)
               </span>
             </button>
@@ -50,7 +49,7 @@ export function Navbar({ activeCategory, onSelectCategory }: NavbarProps) {
             {/* Quick Link to Living Styleguide */}
             <Link
               href="/styleguide"
-              className="hidden lg:inline-flex items-center gap-1 text-[11px] bg-white/10 px-2 py-0.5 rounded border border-white/20 hover:bg-white/20 transition-all"
+              className="hidden lg:inline-flex items-center gap-1 text-[11px] text-black bg-black/5 px-2 py-0.5 rounded border border-black/20 hover:bg-black/10 transition-all"
             >
               <Sliders className="w-3 h-3" />
               <span>Tokens</span>
@@ -58,35 +57,35 @@ export function Navbar({ activeCategory, onSelectCategory }: NavbarProps) {
           </div>
 
           {/* Centre-Right: Collections / About / Journal / Contact */}
-          <div className="hidden md:flex items-center gap-7 font-sans text-xs tracking-widest uppercase opacity-90 pointer-events-auto">
+          <div className="hidden md:flex items-center gap-7 font-sans text-xs tracking-widest uppercase text-black pointer-events-auto">
             <Link
               href="/collections"
-              className="hover:opacity-100 hover:underline underline-offset-4 transition-all"
+              className="hover:text-maroon hover:underline underline-offset-4 transition-all"
             >
               Archive
             </Link>
             <Link
               href="/about"
-              className="hover:opacity-100 hover:underline underline-offset-4 transition-all"
+              className="hover:text-maroon hover:underline underline-offset-4 transition-all"
             >
               About
             </Link>
             <Link
               href="/blog"
-              className="hover:opacity-100 hover:underline underline-offset-4 transition-all"
+              className="hover:text-maroon hover:underline underline-offset-4 transition-all"
             >
               Journal
             </Link>
             <button
               type="button"
               onClick={() => setIsCategoryOpen(true)}
-              className="hover:opacity-100 hover:underline underline-offset-4 transition-all uppercase tracking-widest font-sans"
+              className="hover:text-maroon hover:underline underline-offset-4 transition-all uppercase tracking-widest font-sans"
             >
               Gallery
             </button>
             <Link
               href="/contact"
-              className="hover:opacity-100 hover:underline underline-offset-4 transition-all"
+              className="hover:text-maroon hover:underline underline-offset-4 transition-all"
             >
               Contact
             </Link>
@@ -98,11 +97,11 @@ export function Navbar({ activeCategory, onSelectCategory }: NavbarProps) {
             <button
               type="button"
               onClick={openDrawer}
-              className="relative p-2 rounded-full hover:bg-white/10 transition-colors text-white focus:outline-none flex items-center justify-center"
+              className="relative p-2 rounded-full hover:bg-black/5 transition-colors text-black focus:outline-none flex items-center justify-center"
               aria-label={`Open Curated Wishlist (${count} saved)`}
               title="Curated Wishlist"
             >
-              <Heart className={`w-4 h-4 ${count > 0 ? 'fill-maroon text-maroon' : 'text-white'}`} />
+              <Heart className={`w-4 h-4 ${count > 0 ? 'fill-maroon text-maroon' : 'text-black'}`} />
               {isLoaded && count > 0 && (
                 <span className="absolute -top-0.5 -right-0.5 w-4 h-4 rounded-full bg-maroon text-white text-[9px] font-mono font-bold flex items-center justify-center">
                   {count}
@@ -114,7 +113,7 @@ export function Navbar({ activeCategory, onSelectCategory }: NavbarProps) {
             <button
               type="button"
               onClick={() => setIsBookingOpen(true)}
-              className="inline-flex items-center gap-2 border border-white/60 px-3.5 py-1.5 rounded-full hover:bg-white hover:text-black transition-all font-mono text-[11px] focus:outline-none"
+              className="inline-flex items-center gap-2 border border-black text-black px-3.5 py-1.5 rounded-full hover:bg-black hover:text-white transition-all font-mono text-[11px] focus:outline-none"
             >
               <span>Book a Fitting</span>
               <span className="font-bold">+</span>
@@ -124,7 +123,7 @@ export function Navbar({ activeCategory, onSelectCategory }: NavbarProps) {
             <button
               type="button"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="md:hidden p-1.5 text-white focus:outline-none"
+              className="md:hidden p-1.5 text-black focus:outline-none"
               aria-label={isMobileMenuOpen ? 'Close Menu' : 'Open Menu'}
             >
               {isMobileMenuOpen ? (

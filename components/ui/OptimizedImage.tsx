@@ -3,7 +3,7 @@
 import React, { useState } from 'react'
 import Image from 'next/image'
 import { cn } from '@/lib/utils'
-import { getShimmerPlaceholder, getResponsiveWallSizes } from '@/lib/image'
+import { getResponsiveWallSizes } from '@/lib/image'
 
 export interface OptimizedImageProps {
   src: string
@@ -16,6 +16,8 @@ export interface OptimizedImageProps {
   className?: string
   containerClassName?: string
   quality?: number
+  blurDataURL?: string
+  decoding?: 'async' | 'sync' | 'auto'
   onLoad?: () => void
 }
 
@@ -29,7 +31,9 @@ export function OptimizedImage({
   sizes,
   className,
   containerClassName,
-  quality = 85,
+  quality = 72,
+  blurDataURL,
+  decoding = 'async',
   onLoad,
 }: OptimizedImageProps) {
   const [isLoaded, setIsLoaded] = useState(false)
@@ -37,7 +41,6 @@ export function OptimizedImage({
 
   const computedAspectRatio = aspectRatio || (width && height ? width / height : 0.75)
   const defaultSizes = sizes || getResponsiveWallSizes()
-  const shimmerPlaceholder = getShimmerPlaceholder(width, height)
 
   return (
     <div
@@ -49,11 +52,9 @@ export function OptimizedImage({
         aspectRatio: computedAspectRatio,
       }}
     >
-      {/* Background Shimmer placeholder while loading */}
-      {!isLoaded && !hasError && (
+      {!isLoaded && !hasError && !blurDataURL && (
         <div
-          className="absolute inset-0 bg-cover bg-center animate-pulse"
-          style={{ backgroundImage: `url("${shimmerPlaceholder}")` }}
+          className="absolute inset-0 bg-ivory-dark/70 animate-pulse"
           aria-hidden="true"
         />
       )}
@@ -72,14 +73,17 @@ export function OptimizedImage({
           quality={quality}
           priority={priority}
           loading={priority ? undefined : 'lazy'}
+          decoding={decoding}
+          placeholder={blurDataURL ? 'blur' : 'empty'}
+          blurDataURL={blurDataURL}
           onLoad={() => {
             setIsLoaded(true)
             if (onLoad) onLoad()
           }}
           onError={() => setHasError(true)}
           className={cn(
-            'object-cover transition-all duration-700 ease-out',
-            isLoaded ? 'opacity-100 scale-100 blur-0' : 'opacity-0 scale-[1.02] blur-sm',
+            'object-cover transition-opacity duration-300 ease-out',
+            isLoaded || blurDataURL ? 'opacity-100' : 'opacity-0',
             className
           )}
         />

@@ -145,7 +145,7 @@ export function ImageWall({
     ? [0.015, 0.035]
     : [0.03, 0.075, 0.02, 0.085, 0.04, 0.065]
 
-  designs.slice(0, 42).forEach((design) => {
+  designs.slice(0, 20).forEach((design) => {
     let minIndex = 0
     let minHeight = columnHeights[0]
 
@@ -172,13 +172,13 @@ export function ImageWall({
         <div>
           <div className="flex items-center gap-2">
             <span className="w-2.5 h-2.5 rounded-full bg-maroon" />
-            <Caption>Curated Image Wall • 500+ Tailored Pieces</Caption>
+            <Caption>Curated Real Works • Handcrafted in {SITE_CONFIG.city}</Caption>
           </div>
           <Heading level={2} variant="serif" italic className="text-3xl sm:text-5xl lg:text-6xl mt-2 text-charcoal">
             The Living Design Archive
           </Heading>
           <p className="font-sans text-xs sm:text-sm text-charcoal-muted mt-2 max-w-xl">
-            Each vertical column drifts at an independent scroll rhythm. Tap or hover any design for code references and direct WhatsApp fitting enquiry.
+            Explore real custom blouses and occasion wear from our studio. Tap any design for details, color & work tags, or instant WhatsApp enquiry.
           </p>
         </div>
 
@@ -187,14 +187,14 @@ export function ImageWall({
             href="/collections"
             className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-maroon hover:text-maroon-hover font-bold border-b border-maroon pb-0.5"
           >
-            <span>View All 500+ Designs</span>
+            <span>Explore Full Collection</span>
             <ArrowRight className="w-3.5 h-3.5" />
           </Link>
         </div>
       </div>
 
       {/* Edge-to-Edge Staggered Column Wall (with ~16-20px gutters) */}
-      <div className="w-[102vw] -ml-[1vw] px-2 sm:px-4">
+      <div className="relative z-10 w-[102vw] -ml-[1vw] px-2 sm:px-4 pt-2 pb-16 sm:pb-20 overflow-hidden">
         <div
           className="grid gap-3 sm:gap-4 md:gap-5"
           style={{
@@ -204,7 +204,10 @@ export function ImageWall({
           {columns.map((colDesigns, colIdx) => {
             const startOffset = columnOffsets[colIdx % columnOffsets.length]
             const driftSpeed = columnSpeeds[colIdx % columnSpeeds.length]
-            const parallaxTranslate = isReducedMotion ? 0 : Math.round((scrollY - 300) * driftSpeed)
+            const rawParallax = Math.round((scrollY - 1400) * driftSpeed)
+            const parallaxTranslate = isReducedMotion
+              ? 0
+              : Math.max(-45, Math.min(45, rawParallax))
 
             return (
               <div
@@ -240,12 +243,15 @@ export function ImageWall({
                       <figure className="relative flex flex-col m-0">
                         <div className="relative overflow-hidden">
                           <OptimizedImage
-                            src={design.imageUrl}
+                            src={design.thumbUrl || design.imageUrl}
                             alt={generateSeoAltText(design)}
                             width={design.width}
                             height={design.height}
                             aspectRatio={design.aspectRatio}
-                            className="group-hover:scale-[1.035] transition-transform duration-700 ease-out"
+                            blurDataURL={design.blurDataURL}
+                            quality={70}
+                            sizes="(max-width: 640px) 48vw, (max-width: 1024px) 32vw, 20vw"
+                            className="group-hover:scale-[1.035] transition-transform duration-500 ease-out"
                           />
 
                           {/* Top Badges */}
@@ -299,8 +305,14 @@ export function ImageWall({
                           </div>
 
                           <div className="flex items-center justify-between text-[10px] font-mono text-charcoal-muted">
-                            <span className="uppercase tracking-wider">{design.categoryName}</span>
-                            <span className="text-maroon font-semibold group-hover:underline">
+                            <span className="inline-flex items-center gap-1.5 uppercase tracking-wider truncate">
+                              <span
+                                className="w-2 h-2 rounded-full shrink-0 border border-black/15"
+                                style={{ backgroundColor: design.colorHex }}
+                              />
+                              <span className="truncate">{design.categoryName}</span>
+                            </span>
+                            <span className="text-maroon font-semibold group-hover:underline shrink-0">
                               Enquire →
                             </span>
                           </div>
@@ -315,15 +327,15 @@ export function ImageWall({
         </div>
       </div>
 
-      {/* End of Wall Banner & "View all 500+ designs" Link */}
-      <div className="max-w-4xl mx-auto px-4 mt-20 text-center space-y-6">
+      {/* End of Wall Banner & "Explore All Designs" Link */}
+      <div className="relative z-20 max-w-4xl mx-auto px-4 mt-8 sm:mt-12 text-center space-y-6">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-card border border-surface-border text-xs font-mono text-charcoal-muted">
           <Sparkles className="w-3.5 h-3.5 text-gold-dark" />
-          <span>Curated archive represents 40 of 500+ tailored masterworks</span>
+          <span>Showcasing curated highlights from our real atelier collection</span>
         </div>
 
         <Heading level={3} variant="serif" italic className="text-2xl sm:text-4xl">
-          Looking for a specific back-neck cut or bridal maggam work?
+          Filter by color, work style, or blouse type across our entire collection
         </Heading>
 
         <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
@@ -331,7 +343,7 @@ export function ImageWall({
             href="/collections"
             className="inline-flex items-center gap-2 bg-charcoal text-white hover:bg-maroon transition-colors px-6 py-3.5 rounded text-xs font-mono uppercase tracking-widest font-semibold"
           >
-            <span>Explore All 500+ Designs</span>
+            <span>Explore Full Collection</span>
             <ArrowRight className="w-4 h-4" />
           </Link>
 
