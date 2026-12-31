@@ -1,13 +1,11 @@
 'use client'
 
-import React, { useEffect } from 'react'
+import React from 'react'
 import Script from 'next/script'
+import { trackEvent } from '@/lib/analytics'
 
-const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || 'G-SREESTAR01'
+const GA_MEASUREMENT_ID = (process.env.NEXT_PUBLIC_GA4_MEASUREMENT_ID || '').trim()
 
-/**
- * Custom Event Tracking Helper for Conversions
- */
 export function trackGaEvent(
   eventName:
     | 'whatsapp_click'
@@ -17,25 +15,38 @@ export function trackGaEvent(
     | 'search_query'
     | 'wishlist_add'
     | 'call_click'
+    | 'directions_click'
     | 'wishlist_share',
   eventParams?: Record<string, unknown>
 ) {
-  if (typeof window !== 'undefined' && (window as any).gtag) {
-    ;(window as any).gtag('event', eventName, eventParams)
+  const page =
+    (typeof eventParams?.page === 'string' && eventParams.page) ||
+    (typeof eventParams?.source === 'string' && eventParams.source) ||
+    (typeof window !== 'undefined' ? window.location.pathname : '/')
+  const service =
+    (typeof eventParams?.service === 'string' && eventParams.service) ||
+    (typeof eventParams?.garmentType === 'string' && eventParams.garmentType) ||
+    undefined
+  const designId =
+    (typeof eventParams?.design_id === 'string' && eventParams.design_id) ||
+    (typeof eventParams?.designCode === 'string' && eventParams.designCode) ||
+    undefined
+
+  if (eventName === 'fitting_booked') {
+    trackEvent('form_submit', { page, service, design_id: designId })
+  } else if (
+    eventName === 'whatsapp_click' ||
+    eventName === 'call_click' ||
+    eventName === 'directions_click' ||
+    eventName === 'design_enquiry' ||
+    eventName === 'wishlist_add' ||
+    eventName === 'wishlist_share'
+  ) {
+    trackEvent(eventName, { page, service, design_id: designId })
   }
 }
 
-/**
- * Google Analytics 4 Integration Component
- */
 export function GoogleAnalytics() {
-  useEffect(() => {
-    // Expose trackGaEvent globally for debugging in dev
-    if (typeof window !== 'undefined') {
-      ;(window as any).trackGaEvent = trackGaEvent
-    }
-  }, [])
-
   if (!GA_MEASUREMENT_ID) return null
 
   return (

@@ -2,16 +2,14 @@
 
 import { useEffect, useRef } from 'react'
 import { usePathname } from 'next/navigation'
-import { trackEvent, captureUtmParameters } from '@/lib/analytics'
+import { trackEvent } from '@/lib/analytics'
 
 export function ScrollDepthTracker() {
   const pathname = usePathname()
   const trackedDepths = useRef<Set<number>>(new Set())
 
   useEffect(() => {
-    // Reset tracked depths on navigation
     trackedDepths.current = new Set()
-    captureUtmParameters()
 
     const handleScroll = () => {
       if (typeof window === 'undefined') return
@@ -21,7 +19,6 @@ export function ScrollDepthTracker() {
 
       const currentScroll = window.scrollY
       const scrollPercent = Math.min(Math.round((currentScroll / scrollHeight) * 100), 100)
-
       const thresholds = [25, 50, 75, 90]
 
       thresholds.forEach((threshold) => {
@@ -29,7 +26,7 @@ export function ScrollDepthTracker() {
           trackedDepths.current.add(threshold)
           trackEvent('scroll_depth', {
             percent: threshold,
-            source_page: pathname,
+            page: pathname,
           })
         }
       })

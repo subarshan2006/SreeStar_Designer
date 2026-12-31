@@ -57,12 +57,12 @@ export function BookingModal({
         </button>
 
         <div className="mb-6 space-y-1">
-          <Caption>Direct Atelier Consultation</Caption>
+          <Caption>Direct Studio Enquiry</Caption>
           <Heading level={2} variant="serif" className="text-2xl sm:text-3xl">
-            Book a Fitting Appointment
+            Enquire About Stitching or Aari Work
           </Heading>
           <p className="text-xs text-charcoal-muted font-sans">
-            Schedule your custom measurement session at our Chennai studio or request doorstep fitting.
+            Share your garment type, fabric details and event date for Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.
           </p>
         </div>
 
