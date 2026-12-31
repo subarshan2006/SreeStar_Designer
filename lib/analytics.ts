@@ -2,34 +2,29 @@
 
 /**
  * ====================================================================
- * SreeStar Tailoring — Unified Analytics & Conversion Engine (GA4 + Meta Pixel)
- * Tracks high-intent client behaviors for bespoke tailoring conversions
+ * Sree Star — Consent-Aware, Zero-PII Analytics Helpers
+ * Tracks only page, service, and optional public design_id.
+ * Never logs customer names, contact numbers, free text, or photo URLs.
  * ====================================================================
  */
 
 export type ConversionEventName =
   | 'whatsapp_click'
   | 'call_click'
-  | 'form_submit'
+  | 'directions_click'
   | 'design_enquiry'
+  | 'form_submit'
   | 'wishlist_add'
   | 'wishlist_share'
-  | 'lightbox_open'
-  | 'video_play'
   | 'scroll_depth'
 
 export interface ConversionEventParams {
-  design_code?: string
-  category?: string
-  source_page?: string
-  fabric_preference?: string
+  page?: string
+  service?: string
+  design_id?: string
   percent?: number
-  value?: number
-  currency?: string
-  [key: string]: unknown
 }
 
-// Window typing declarations
 declare global {
   interface Window {
     gtag?: (...args: unknown[]) => void
@@ -38,123 +33,57 @@ declare global {
   }
 }
 
-/**
- * Track an event across Google Analytics 4 and Meta Pixel simultaneously
- */
 export function trackEvent(
   eventName: ConversionEventName,
   params: ConversionEventParams = {}
 ) {
   if (typeof window === 'undefined') return
 
-  // 1. Google Analytics 4
-  if (window.gtag) {
-    window.gtag('event', eventName, {
-      ...params,
-      send_to: process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID,
-    })
+  const safePayload: ConversionEventParams = {
+    ...(params.page ? { page: params.page } : { page: window.location.pathname }),
+    ...(params.service ? { service: params.service } : {}),
+    ...(params.design_id ? { design_id: params.design_id } : {}),
+    ...(typeof params.percent === 'number' ? { percent: params.percent } : {}),
   }
 
-  // 2. Meta Pixel (Facebook Pixel) mapping
-  if (window.fbq) {
-    switch (eventName) {
-      case 'whatsapp_click':
-      case 'form_submit':
-        window.fbq('track', 'Lead', {
-          content_name: params.category || 'Bespoke Tailoring',
-          content_category: params.category,
-          content_ids: params.design_code ? [params.design_code] : undefined,
-          value: params.value || 1500,
-          currency: 'INR',
-        })
-        break
+  if (window.gtag && process.env.NEXT_PUBLIC_GA4_MEASUREMENT_ID) {
+    window.gtag('event', eventName, safePayload)
+  }
 
-      case 'call_click':
-        window.fbq('track', 'Contact', {
-          content_name: 'Phone Atelier Consultation',
-        })
-        break
-
-      case 'design_enquiry':
-        window.fbq('track', 'ViewContent', {
-          content_name: params.design_code,
-          content_category: params.category,
-          content_ids: params.design_code ? [params.design_code] : undefined,
-        })
-        break
-
-      case 'wishlist_add':
-        window.fbq('track', 'AddToWishlist', {
-          content_ids: params.design_code ? [params.design_code] : undefined,
-          content_category: params.category,
-        })
-        break
-
-      case 'wishlist_share':
-        window.fbq('trackCustom', 'WishlistShare', params)
-        break
-
-      default:
-        window.fbq('trackCustom', eventName, params)
-        break
+  if (window.fbq && process.env.NEXT_PUBLIC_META_PIXEL_ID) {
+    if (eventName === 'whatsapp_click' || eventName === 'form_submit') {
+      window.fbq('track', 'Lead', {
+        content_name: safePayload.service || 'Tailoring Enquiry',
+        content_ids: safePayload.design_id ? [safePayload.design_id] : undefined,
+      })
+    } else if (eventName === 'call_click' || eventName === 'directions_click') {
+      window.fbq('track', 'Contact', {
+        content_name: eventName,
+      })
+    } else if (eventName === 'design_enquiry') {
+      window.fbq('track', 'ViewContent', {
+        content_ids: safePayload.design_id ? [safePayload.design_id] : undefined,
+      })
     }
   }
 }
 
-/**
- * Convenience helper to track WhatsApp click conversions
- */
-export function trackWhatsAppClick(source: string, designCode?: string) {
-  trackEvent('whatsapp_click', {
-    source_page: source,
-    design_code: designCode,
-    timestamp: new Date().toISOString(),
-  })
+export function trackWhatsAppClick(page: string, service?: string, designId?: string) {
+  trackEvent('whatsapp_click', { page, service, design_id: designId })
 }
 
-/**
- * Convenience helper to track phone call conversions
- */
-export function trackPhoneClick(source: string) {
-  trackEvent('call_click', {
-    source_page: source,
-    timestamp: new Date().toISOString(),
-  })
+export function trackPhoneClick(page: string, service?: string) {
+  trackEvent('call_click', { page, service })
 }
 
-/**
- * Convenience helper to track appointment form submissions
- */
-export function trackFormSubmission(garmentType: string, designCode?: string) {
-  trackEvent('form_submit', {
-    category: garmentType,
-    design_code: designCode,
-    value: 2000,
-    currency: 'INR',
-  })
+export function trackDirectionsClick(page: string) {
+  trackEvent('directions_click', { page })
 }
 
-/**
- * UTM Parameter Extraction & Storage for Attribution
- */
-export function captureUtmParameters(): Record<string, string> {
-  if (typeof window === 'undefined') return {}
+export function trackDesignEnquiry(page: string, designId: string, service?: string) {
+  trackEvent('design_enquiry', { page, design_id: designId, service })
+}
 
-  const params = new URLSearchParams(window.location.search)
-  const utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content']
-  const captured: Record<string, string> = {}
-
-  utmKeys.forEach((key) => {
-    const val = params.get(key)
-    if (val) {
-      captured[key] = val
-      try {
-        sessionStorage.setItem(`sreestar_${key}`, val)
-      } catch {
-        // Safe fallback for restricted storage
-      }
-    }
-  })
-
-  return captured
+export function trackFormSubmission(page: string, service: string, designId?: string) {
+  trackEvent('form_submit', { page, service, design_id: designId })
 }

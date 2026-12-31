@@ -3,27 +3,37 @@ const nextConfig = {
   reactStrictMode: true,
   compress: true,
   poweredByHeader: false,
+  trailingSlash: true,
   images: {
     formats: ['image/avif', 'image/webp'],
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'cdn.sanity.io',
-      },
-      {
-        protocol: 'https',
-        hostname: 'res.cloudinary.com',
-      },
-      {
-        protocol: 'https',
-        hostname: 'images.unsplash.com',
-      },
-      {
-        protocol: 'https',
-        hostname: 'placehold.co',
-      },
-    ],
   },
+  redirects: async () => [
+    {
+      source: '/collections',
+      destination: '/gallery/',
+      permanent: true,
+    },
+    {
+      source: '/collections/:categorySlug',
+      destination: '/gallery/',
+      permanent: true,
+    },
+    {
+      source: '/collections/:categorySlug/:slug',
+      destination: '/gallery/:slug/',
+      permanent: true,
+    },
+    {
+      source: '/blog',
+      destination: '/journal/',
+      permanent: true,
+    },
+    {
+      source: '/blog/:slug',
+      destination: '/journal/',
+      permanent: true,
+    },
+  ],
   headers: async () => [
     {
       source: '/:path*',

@@ -4,9 +4,12 @@ import catalogData from '@/data/catalog-500-designs.json'
 export interface DesignRecord {
   id: string
   designCode: string
+  refCode: string
   title: string
   slug: string
   categoryName: string
+  serviceCategory: string
+  serviceSlug: string
   color: string
   colorHex: string
   designStyle: string
@@ -19,56 +22,50 @@ export interface DesignRecord {
   thumbUrl?: string
   blurDataURL?: string
   description: string
+  rightsStatus: 'approved' | 'needs_owner_verification'
   isFeatured: boolean
   isNew: boolean
   isTrending: boolean
   sortOrder: number
 }
 
-export interface TestimonialRecord {
-  id: string
-  clientName: string
-  occasion: string
-  rating: number
-  text: string
-  date: string
-  photoUrl?: string
-}
-
 export interface FAQRecord {
   id: string
   question: string
   answer: string
-  category: 'pricing' | 'delivery' | 'fitting' | 'care'
+  category: 'aari' | 'fitting' | 'services' | 'visit'
   order: number
 }
 
-// Convert JSON catalog items into strongly typed DesignRecords
-function normalizeDesign(raw: any, index: number): DesignRecord {
+function normalizeDesign(raw: Record<string, any>, index: number): DesignRecord {
   const code = raw.designCode || `D-${String(index + 1).padStart(4, '0')}`
   const catSlug = (raw.categoryName || 'Bridal Blouses').toLowerCase().replace(/[^a-z0-9]+/g, '-')
-  const fallbackImage = '/designs/sreestar-magenta-peacock-feather-maggam-bridal-blouse-d-0001.webp'
+  const fallbackImage = '/designs/sreestar-magenta-peacock-feather-aari-bridal-blouse-d-0001.webp'
 
   return {
     id: raw._id || raw.id || `design-${index + 1}`,
     designCode: code,
-    title: raw.title || `Bespoke Tailored ${raw.categoryName || 'Blouse'}`,
+    refCode: raw.refCode || code,
+    title: raw.title || `Custom ${raw.categoryName || 'Blouse'}`,
     slug: raw.slug?.current || raw.slug || `${code.toLowerCase()}-${catSlug}`,
     categoryName: raw.categoryName || 'Bridal Blouses',
+    serviceCategory: raw.serviceCategory || 'Blouse',
+    serviceSlug: raw.serviceSlug || '/services/blouse-stitching/',
     color: raw.color || 'Pink & Magenta',
     colorHex: raw.colorHex || '#D81B60',
-    designStyle: raw.designStyle || 'Maggam & Zardosi',
-    workType: raw.workType || 'Hand Maggam Needlework',
-    fabricOptions: raw.fabricOptions || ['Pure Raw Silk', 'Royal Velvet'],
+    designStyle: raw.designStyle || 'Aari Work',
+    workType: raw.workType || 'Custom Needlework',
+    fabricOptions: raw.fabricOptions || ['Pure Silk', 'Silk Cotton'],
     width: raw.width || 800,
     height: raw.height || 1066,
     aspectRatio: raw.aspectRatio || (raw.width && raw.height ? raw.width / raw.height : 0.75),
-    imageUrl: raw.imageUrl || raw.image?.asset?.url || fallbackImage,
+    imageUrl: raw.imageUrl || fallbackImage,
     thumbUrl: raw.thumbUrl || raw.imageUrl || fallbackImage,
     blurDataURL: raw.blurDataURL,
     description:
       raw.description ||
-      `Precision-stitched women's tailoring exclusively crafted at ${SITE_CONFIG.shopName} ${SITE_CONFIG.city}.`,
+      `Custom garment reference ${raw.refCode || code} from ${SITE_CONFIG.shopName} in ${SITE_CONFIG.locality}, ${SITE_CONFIG.city}.`,
+    rightsStatus: raw.rightsStatus === 'needs_owner_verification' ? 'needs_owner_verification' : 'approved',
     isFeatured: Boolean(raw.isFeatured),
     isNew: Boolean(raw.isNew),
     isTrending: Boolean(raw.isTrending),
@@ -76,12 +73,12 @@ function normalizeDesign(raw: any, index: number): DesignRecord {
   }
 }
 
-const ALL_DESIGNS_CACHE: DesignRecord[] = (catalogData as any[]).map(normalizeDesign)
+const ALL_DESIGNS_RAW: DesignRecord[] = (catalogData as Record<string, any>[]).map(normalizeDesign)
+const APPROVED_DESIGNS_CACHE: DesignRecord[] = ALL_DESIGNS_RAW.filter(
+  (d) => d.rightsStatus === 'approved'
+)
 
-/**
- * Fetch all 500+ designs with pagination
- */
-export async function getAllDesigns(page = 1, limit = 50): Promise<{
+export async function getAllDesigns(page = 1, limit = 150): Promise<{
   designs: DesignRecord[]
   total: number
   hasMore: boolean
@@ -89,207 +86,105 @@ export async function getAllDesigns(page = 1, limit = 50): Promise<{
 }> {
   const start = (page - 1) * limit
   const end = start + limit
-  const paginated = ALL_DESIGNS_CACHE.slice(start, end)
+  const paginated = APPROVED_DESIGNS_CACHE.slice(start, end)
 
   return {
     designs: paginated,
-    total: ALL_DESIGNS_CACHE.length,
-    hasMore: end < ALL_DESIGNS_CACHE.length,
+    total: APPROVED_DESIGNS_CACHE.length,
+    hasMore: end < APPROVED_DESIGNS_CACHE.length,
     page,
   }
 }
 
-/**
- * Fetch designs filtered by category slug
- */
-export async function getDesignsByCategory(categorySlug: string): Promise<DesignRecord[]> {
-  if (!categorySlug || categorySlug === 'all') {
-    return ALL_DESIGNS_CACHE
+export async function getDesignsByServiceCategory(serviceCategory: string): Promise<DesignRecord[]> {
+  if (!serviceCategory || serviceCategory === 'all') {
+    return APPROVED_DESIGNS_CACHE
   }
-
-  if (categorySlug === 'new') {
-    return ALL_DESIGNS_CACHE.filter((d) => d.isNew)
-  }
-
-  if (categorySlug === 'trending') {
-    return ALL_DESIGNS_CACHE.filter((d) => d.isTrending)
-  }
-
-  const slugClean = categorySlug.toLowerCase().replace(/[^a-z0-9]/g, '')
-
-  return ALL_DESIGNS_CACHE.filter((d) => {
-    const catClean = d.categoryName.toLowerCase().replace(/[^a-z0-9]/g, '')
-    return catClean.includes(slugClean) || slugClean.includes(catClean)
+  const clean = serviceCategory.toLowerCase().replace(/[^a-z0-9]/g, '')
+  return APPROVED_DESIGNS_CACHE.filter((d) => {
+    const itemSvc = d.serviceCategory.toLowerCase().replace(/[^a-z0-9]/g, '')
+    const itemCat = d.categoryName.toLowerCase().replace(/[^a-z0-9]/g, '')
+    return itemSvc === clean || itemCat.includes(clean)
   })
 }
 
-/**
- * Fetch a single design by its unique design code (e.g. "D-0104")
- */
 export async function getDesignByCode(code: string): Promise<DesignRecord | null> {
   const cleanCode = code.trim().toUpperCase()
-  return ALL_DESIGNS_CACHE.find((d) => d.designCode === cleanCode) || null
+  return (
+    APPROVED_DESIGNS_CACHE.find(
+      (d) => d.designCode === cleanCode || d.refCode.toUpperCase() === cleanCode
+    ) || null
+  )
 }
 
-/**
- * Fetch a single design by its URL slug or code
- */
 export async function getDesignBySlug(slug: string): Promise<DesignRecord | null> {
   const clean = slug.trim().toLowerCase()
   return (
-    ALL_DESIGNS_CACHE.find(
+    APPROVED_DESIGNS_CACHE.find(
       (d) =>
         d.slug.toLowerCase() === clean ||
         d.designCode.toLowerCase() === clean ||
+        d.refCode.toLowerCase() === clean ||
         clean.includes(d.designCode.toLowerCase())
     ) || null
   )
 }
 
-/**
- * Fetch featured designs for Home Page staggered image wall (diverse colors & types)
- */
 export async function getFeaturedDesigns(limit = 20): Promise<DesignRecord[]> {
-  const featured = ALL_DESIGNS_CACHE.filter((d) => d.isFeatured)
-  const source = featured.length > 0 ? featured : ALL_DESIGNS_CACHE
+  const featured = APPROVED_DESIGNS_CACHE.filter((d) => d.isFeatured)
+  const source = featured.length > 0 ? featured : APPROVED_DESIGNS_CACHE
   return source.slice(0, limit)
 }
 
-/**
- * Search designs by design code, title, color, design style, category, or fabric tags
- */
-export async function searchDesigns(query: string): Promise<DesignRecord[]> {
-  const q = query.trim().toLowerCase()
-  if (!q) return []
-
-  return ALL_DESIGNS_CACHE.filter((d) => {
-    return (
-      d.designCode.toLowerCase().includes(q) ||
-      d.title.toLowerCase().includes(q) ||
-      d.categoryName.toLowerCase().includes(q) ||
-      d.color.toLowerCase().includes(q) ||
-      d.designStyle.toLowerCase().includes(q) ||
-      (d.workType && d.workType.toLowerCase().includes(q)) ||
-      (d.fabricOptions && d.fabricOptions.some((f) => f.toLowerCase().includes(q)))
-    )
-  })
-}
-
-/**
- * Testimonials seed data
- */
-export async function getTestimonials(): Promise<TestimonialRecord[]> {
-  return [
-    {
-      id: 't-1',
-      clientName: 'Dr. Ramya Soundararajan',
-      occasion: 'Bridal Muhurtham Maggam Blouse',
-      rating: 5,
-      text: 'The peacock zardosi work on my muhurtham blouse was breathtaking. The armhole curve and back neckline sat completely flush with zero wrinkling. Best tailor in Chennai for wedding blouses!',
-      date: '2026-02-14',
-    },
-    {
-      id: 't-2',
-      clientName: 'Sangeetha Mahadevan',
-      occasion: 'Reception Heavy Velvet Cut Blouse',
-      rating: 5,
-      text: 'I sent my reference photo on WhatsApp, booked a fitting, and received the blouse in 6 days. Zero trials required — fit was 100% exact on the first wear.',
-      date: '2026-02-28',
-    },
-    {
-      id: 't-3',
-      clientName: 'Aishwarya & Keerthana',
-      occasion: 'Mother & Daughter Grand Party Frocks',
-      rating: 5,
-      text: 'Stitched matching organza frocks for my daughter’s first birthday. The pleating and fabric finishing looked like a Milan runway piece. Extraordinary precision!',
-      date: '2026-03-02',
-    },
-    {
-      id: 't-4',
-      clientName: 'Vandhana Krishnan',
-      occasion: '90s Retro Puff Sleeve Silk Blouse',
-      rating: 5,
-      text: 'Finding someone who understands authentic 90s puffed sleeves without looking bulky is impossible. SreeStar nailed the exact vintage proportion.',
-      date: '2026-03-10',
-    },
-    {
-      id: 't-5',
-      clientName: 'Meenakshi Sundaram',
-      occasion: 'Bespoke Office Wear Kurtis & Churidars',
-      rating: 5,
-      text: 'Five kurtis stitched with bespoke measurements. Clean piping, comfortable breathable armholes, and delivered right on schedule.',
-      date: '2026-03-12',
-    },
-  ]
-}
-
-/**
- * FAQs seed data
- */
 export async function getFAQs(): Promise<FAQRecord[]> {
   return [
     {
       id: 'faq-1',
-      question: 'What is your starting price for custom blouse stitching?',
-      answer: 'Simple daily wear blouse stitching begins from ₹550. Designer cuts start from ₹950, and hand-embroidered Bridal Maggam blouses range from ₹2,500 to ₹15,000+ depending on zari density, kundan stones, and zardosi needlework complexity.',
-      category: 'pricing',
+      question: 'Who does Sree Star stitch for?',
+      answer:
+        'Sree Star serves women and girls only in PM Samy Colony, Rathinapuri, Coimbatore. Confirmed services include saree blouse stitching, grand designer blouses, bridal and wedding blouses, Aari work (including Aari work alone), custom embroidery, lehenga stitching and chudi / chudidar stitching.',
+      category: 'services',
       order: 1,
     },
     {
       id: 'faq-2',
-      question: 'How many days do you take to stitch and deliver?',
-      answer: 'Standard tailoring delivery is 4 to 7 working days. For urgent bridal emergencies, we provide our 48-Hour Rush Stitching service upon request.',
-      category: 'delivery',
+      question: 'Can I get just the Aari work done without blouse stitching?',
+      answer:
+        'Yes, you can enquire about Aari work alone. Tell us whether your blouse piece is uncut, already cut or already stitched so we can check design placement and confirm feasibility before quoting.',
+      category: 'aari',
       order: 2,
     },
     {
       id: 'faq-3',
-      question: 'Do you offer home measurement service in Chennai?',
-      answer: 'Yes! For bridal orders (3 or more blouses), our senior master fitter can visit your location across Chennai for precise body curvature measurements.',
+      question: 'What should I bring when visiting for stitching or an estimate?',
+      answer:
+        'Bring your saree, blouse piece or fabric, any design reference saved on your phone, and a well-fitting sample garment if you have one. For lehenga fittings, bring the footwear you plan to wear so the skirt length can be checked accurately.',
       category: 'fitting',
       order: 3,
     },
     {
       id: 'faq-4',
-      question: 'Can I bring my own fabric or reference photo?',
-      answer: 'Absolutely. Over 80% of our clients bring their saree blouse piece or send an Instagram/Pinterest reference photo on WhatsApp. Our master tailors replicate or customize any cut to your exact body silhouette.',
+      question: 'How do I plan a bridal or wedding blouse enquiry?',
+      answer:
+        'Share your wedding or function date, your saree or border photo, and the necklace line you plan to wear. Early planning helps align design placement, movement comfort and fitting checks with your wedding schedule.',
       category: 'fitting',
       order: 4,
     },
     {
       id: 'faq-5',
-      question: 'Do you stitch sarees or men’s clothing?',
-      answer: 'No. We are strictly WOMEN ONLY and we do NOT sell sarees or men\'s wear. Our studio is 100% dedicated to custom blouses, frocks, kurtis, churidars, and retro collections.',
-      category: 'care',
+      question: 'How are stitching and Aari estimates decided?',
+      answer:
+        'Estimates depend on garment type, fabric handling, lining preferences, embroidery coverage (neckline border vs sleeves vs full bridal layout) and material choices. Ask for embroidery and stitching to be quoted separately if you are comparing options.',
+      category: 'aari',
       order: 5,
     },
     {
       id: 'faq-6',
-      question: 'What is your Perfect Fit Guarantee?',
-      answer: 'If any garment stitched by SreeStar requires the slightest fit adjustment, we provide free immediate alterations until it fits with absolute perfection.',
-      category: 'fitting',
+      question: 'Where is Sree Star located in Coimbatore?',
+      answer:
+        'Sree Star fashion designer is located in PM Samy Colony, Rathinapuri, Coimbatore, Tamil Nadu. Use the Visit & Contact page for neighbourhood directions and current enquiry options.',
+      category: 'visit',
       order: 6,
     },
-    {
-      id: 'faq-7',
-      question: 'How do I care for my Maggam / Zardosi embroidered blouse?',
-      answer: 'Always dry-clean hand-embroidered blouses. Store them wrapped in pure white cotton or muslin fabric away from direct humidity to preserve the zari shine for decades.',
-      category: 'care',
-      order: 7,
-    },
-    {
-      id: 'faq-8',
-      question: 'Can I book a fitting slot online?',
-      answer: 'Yes! Click "Book a Fitting +" in the navigation bar to submit your preferred date and design code. Our concierge will confirm your slot on WhatsApp within 2 hours.',
-      category: 'delivery',
-      order: 8,
-    },
   ]
-}
-
-/**
- * Studio Settings
- */
-export async function getSiteSettings() {
-  return SITE_CONFIG
 }

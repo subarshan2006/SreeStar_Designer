@@ -1,55 +1,129 @@
+/**
+ * ====================================================================
+ * Sree Star — Single Editable Source of Verified Business Facts
+ * ====================================================================
+ * Only verified details should be populated via environment variables or
+ * confirmed here. Unknown fields remain empty and are omitted publicly.
+ */
+
+const rawSiteUrl = (process.env.NEXT_PUBLIC_SITE_URL || '').trim().replace(/\/+$/, '')
+
 export const SITE_CONFIG = {
-  shopName: process.env.NEXT_PUBLIC_SHOP_NAME || 'SreeStar',
-  tagline: "Custom blouses + women's tailoring.",
-  subTagline: "Bridal, Grand, Designer Blouses, Frocks, Kurtis, Churidars & 90s Collection",
-  description: "Award-level women's custom tailoring and blouse designing studio. Specializing in Bridal Maggam work, designer blouses, party frocks, kurtis, churidars, and authentic 90s retro collections.",
-  city: process.env.NEXT_PUBLIC_CITY || 'Chennai',
-  phone: process.env.NEXT_PUBLIC_PHONE_NUMBER || '+91 98765 43210',
-  whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '919876543210',
-  instagram: process.env.NEXT_PUBLIC_INSTAGRAM_HANDLE || 'sreestar_tailoring',
-  address: '123 Cross Street, Near Temple, T. Nagar, Chennai, Tamil Nadu 600017',
-  googleMapsLink: process.env.NEXT_PUBLIC_GOOGLE_MAPS_URL || 'https://maps.google.com',
-  workingHours: 'Mon – Sat: 10:00 AM – 8:30 PM | Sunday by Appointment',
-  stats: {
-    designsCount: '500+',
-    happyClients: '2,500+',
-    experienceYears: '14+',
-    fitGuarantee: '100% Perfect Fit',
-  },
-  categories: [
-    { id: 'bridal-blouses', name: 'Bridal Blouses', badge: 'Signature Maggam', count: '140+' },
-    { id: 'grand-blouses', name: 'Grand Blouses', badge: 'Heavy Work', count: '110+' },
-    { id: 'designer-blouses', name: 'Designer Blouses', badge: 'Party & Modern', count: '95+' },
-    { id: 'daily-wear-blouses', name: 'Daily Wear Blouses', badge: 'Comfort Cut', count: '60+' },
-    { id: 'back-neck-designs', name: 'Back Neck Designs', badge: 'Creative Cuts', count: '85+' },
-    { id: 'sleeve-designs', name: 'Sleeve Designs', badge: 'Puff, Bell & Zari', count: '70+' },
-    { id: 'frocks', name: 'Frocks & Grand Frocks', badge: 'Occasion Wear', count: '55+' },
-    { id: 'kurtis', name: 'Kurtis', badge: 'A-line & Straight', count: '65+' },
-    { id: 'churidars', name: 'Churidars', badge: 'Custom Fit', count: '50+' },
-    { id: '90s-collection', name: '90s Collection', badge: 'Retro Vintage', count: '40+' },
-  ],
+  // Confirmed Brand & Listing Identity
+  shopName: process.env.NEXT_PUBLIC_SHOP_NAME || 'Sree Star',
+  listingName: process.env.NEXT_PUBLIC_LISTING_NAME || 'Sree Star fashion designer',
+  audience: 'Women and girls only',
+
+  // Confirmed Geographic Area (no invented street number or guessed PIN)
+  locality: process.env.NEXT_PUBLIC_LOCALITY || 'PM Samy Colony, Rathinapuri',
+  city: process.env.NEXT_PUBLIC_CITY || 'Coimbatore',
+  state: 'Tamil Nadu',
+  country: 'India',
+  streetAddress: (process.env.NEXT_PUBLIC_STREET_ADDRESS || '').trim(),
+  postalCode: (process.env.NEXT_PUBLIC_POSTAL_CODE || '').trim(),
+
+  // Verified Contact & Digital Endpoints (empty until owner confirms)
+  siteUrl: rawSiteUrl,
+  phone: (process.env.NEXT_PUBLIC_PHONE_NUMBER || '').trim(),
+  whatsappNumber: (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '').replace(/[^0-9]/g, ''),
+  openingHours: (process.env.NEXT_PUBLIC_OPENING_HOURS || '').trim(),
+  googleMapsUrl: (process.env.NEXT_PUBLIC_GOOGLE_MAPS_URL || '').trim(),
+  instagram: (process.env.NEXT_PUBLIC_INSTAGRAM_HANDLE || '').trim().replace(/^@/, ''),
+
+  // Accessible Neighbourhood Directions Fallback (never guesses PIN or door number)
+  neighbourhoodDirectionsUrl:
+    'https://www.google.com/maps/search/?api=1&query=PM+Samy+Colony,+Rathinapuri,+Coimbatore,+Tamil+Nadu',
+
+  // Editorial Copy
+  tagline: 'Custom tailoring for women and girls in Coimbatore.',
+  description:
+    'Visit Sree Star in Rathinapuri for saree blouses, bridal Aari work, lehengas and chudidars. Browse our designs and ask about your outfit.',
 } as const
+
+export function getDisplayLocation(): string {
+  const parts = [
+    SITE_CONFIG.streetAddress,
+    SITE_CONFIG.locality,
+    SITE_CONFIG.city,
+    SITE_CONFIG.state,
+    SITE_CONFIG.postalCode,
+  ].filter(Boolean)
+  return parts.join(', ')
+}
+
+export function getDirectionsUrl(): string {
+  return SITE_CONFIG.googleMapsUrl || SITE_CONFIG.neighbourhoodDirectionsUrl
+}
+
+export function getAbsoluteUrl(path: string): string {
+  const normalized = path.startsWith('/') ? path : `/${path}`
+  if (!SITE_CONFIG.siteUrl) return normalized
+  return `${SITE_CONFIG.siteUrl}${normalized}`
+}
 
 export interface CategoryMeta {
   id: string
   name: string
   badge: string
-  count: string
   desc: string
+  serviceHref: string
 }
 
 export const CATEGORIES_WITH_META: CategoryMeta[] = [
-  { id: 'all', name: 'All Designs', badge: 'Full Archive', count: '500+', desc: 'Explore all tailored pieces' },
-  { id: 'bridal-blouses', name: 'Bridal / Wedding Blouses', badge: 'Signature Maggam', count: '140+', desc: 'Peacock, floral & zardosi craftsmanship' },
-  { id: 'grand-blouses', name: 'Grand Blouses', badge: 'Heavy Work', count: '110+', desc: 'Kundan, stone & velvet wedding wear' },
-  { id: 'designer-blouses', name: 'Designer / Party Blouses', badge: 'Modern Cuts', count: '95+', desc: 'Contemporary cuts & evening elegance' },
-  { id: 'daily-wear-blouses', name: 'Daily Wear Blouses', badge: 'Comfort Fit', count: '60+', desc: 'Breathable cotton & tailored everyday cuts' },
-  { id: 'back-neck-designs', name: 'Back Neck Designs', badge: 'Creative Cuts', count: '85+', desc: 'Drop, pot, illusion & deep cuts' },
-  { id: 'sleeve-designs', name: 'Sleeve Designs', badge: 'Puff & Zari', count: '70+', desc: '90s puff, elbow zari & bell sleeves' },
-  { id: 'frocks', name: 'Frocks & Grand Frocks', badge: 'Occasion Wear', count: '55+', desc: 'Flared party frocks & grand gowns' },
-  { id: 'kurtis', name: 'Kurtis', badge: 'A-Line & Straight', count: '65+', desc: 'Precision-stitched everyday elegance' },
-  { id: 'churidars', name: 'Churidars', badge: 'Custom Fit', count: '50+', desc: 'Bespoke bottom & top fitting' },
-  { id: '90s-collection', name: '90s Collection', badge: 'Retro Vintage', count: '40+', desc: 'Authentic 1990s South Indian nostalgia' },
-  { id: 'new', name: 'New Arrivals', badge: 'Just In', count: '24', desc: 'Latest creations finished this week' },
-  { id: 'trending', name: 'Trending Now', badge: 'Most Requested', count: '38', desc: 'Top requested bridal patterns' },
+  {
+    id: 'all',
+    name: 'All Work',
+    badge: 'Approved Gallery',
+    desc: 'Browse all approved studio photos across blouses, Aari, embroidery and lehengas.',
+    serviceHref: '/services/',
+  },
+  {
+    id: 'blouse',
+    name: 'Blouse',
+    badge: 'Saree Blouse Stitching',
+    desc: 'Everyday and custom saree blouses tailored for shoulder and armhole comfort.',
+    serviceHref: '/services/blouse-stitching/',
+  },
+  {
+    id: 'grand-blouse',
+    name: 'Grand Blouse',
+    badge: 'Grand Designer Blouses',
+    desc: 'Function and reception blouses designed to complement pattu saree borders.',
+    serviceHref: '/services/grand-blouse-designs/',
+  },
+  {
+    id: 'bridal',
+    name: 'Bridal',
+    badge: 'Bridal & Wedding Blouses',
+    desc: 'Muhurtham, engagement and reception blouses coordinated with your saree and necklace.',
+    serviceHref: '/services/bridal-blouse-stitching/',
+  },
+  {
+    id: 'aari',
+    name: 'Aari',
+    badge: 'Aari Work (Alone or Stitched)',
+    desc: 'Aari needlework for uncut blouse pieces, pre-marked patterns or stitched blouses.',
+    serviceHref: '/services/aari-work/',
+  },
+  {
+    id: 'embroidery',
+    name: 'Embroidery',
+    badge: 'Custom Embroidery',
+    desc: 'Placed motifs and borders for blouses, chudi necklines and lehengas.',
+    serviceHref: '/services/embroidery/',
+  },
+  {
+    id: 'lehenga',
+    name: 'Lehenga',
+    badge: 'Women & Girls',
+    desc: 'Custom skirts, cholis and dupatta styling tailored for comfortable movement.',
+    serviceHref: '/services/lehenga-stitching/',
+  },
+  {
+    id: 'chudi',
+    name: 'Chudi',
+    badge: 'Chudi & Chudidar',
+    desc: 'Daily-wear and festive chudi necklines, sleeves and fitted bottoms.',
+    serviceHref: '/services/chudidar-stitching/',
+  },
 ]

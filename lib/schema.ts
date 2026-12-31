@@ -1,101 +1,90 @@
-import { SITE_CONFIG } from './constants'
-import { DesignRecord, FAQRecord, TestimonialRecord } from './api'
+import { SITE_CONFIG, getAbsoluteUrl } from './constants'
+import { DesignRecord, FAQRecord } from './api'
 
 /**
  * ====================================================================
- * SreeStar Tailoring — Schema.org Structured Data Generator
- * Formatted strictly for Google Rich Snippets & Local Search Ranking
+ * Sree Star — Verified Structured Data (JSON-LD)
+ * Emits only verified facts visible to users. Never invents ratings,
+ * reviews, coordinates, price ranges, PIN codes, or opening hours.
  * ====================================================================
  */
 
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://sreestar.com'
+export function getWebSiteSchema() {
+  const url = getAbsoluteUrl('/')
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: SITE_CONFIG.shopName,
+    alternateName: SITE_CONFIG.listingName,
+    url,
+    inLanguage: ['en-IN', 'ta-IN'],
+  }
+}
 
-/**
- * 1. LocalBusiness Schema (Appears in Google Local 3-Pack & Knowledge Graph)
- */
 export function getLocalBusinessSchema() {
+  const url = getAbsoluteUrl('/')
+  const sameAs = [
+    SITE_CONFIG.instagram ? `https://instagram.com/${SITE_CONFIG.instagram}` : '',
+    SITE_CONFIG.googleMapsUrl,
+  ].filter(Boolean)
+
+  const address: Record<string, string> = {
+    '@type': 'PostalAddress',
+    addressLocality: `${SITE_CONFIG.locality}, ${SITE_CONFIG.city}`,
+    addressRegion: SITE_CONFIG.state,
+    addressCountry: 'IN',
+  }
+
+  if (SITE_CONFIG.streetAddress) {
+    address.streetAddress = SITE_CONFIG.streetAddress
+  }
+  if (SITE_CONFIG.postalCode) {
+    address.postalCode = SITE_CONFIG.postalCode
+  }
+
   return {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
-    '@id': `${BASE_URL}/#localbusiness`,
-    name: `${SITE_CONFIG.shopName} Tailoring Atelier`,
-    alternateName: `${SITE_CONFIG.shopName} Women's Custom Blouse & Tailoring Studio`,
+    '@id': `${url}#localbusiness`,
+    name: SITE_CONFIG.listingName,
+    alternateName: SITE_CONFIG.shopName,
     description: SITE_CONFIG.description,
-    url: BASE_URL,
-    telephone: SITE_CONFIG.phone,
-    priceRange: '₹₹',
-    currenciesAccepted: 'INR',
-    paymentAccepted: 'Cash, UPI, Credit Card, Net Banking',
+    url,
+    ...(SITE_CONFIG.phone ? { telephone: SITE_CONFIG.phone } : {}),
     areaServed: {
       '@type': 'City',
       name: SITE_CONFIG.city,
     },
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: SITE_CONFIG.address,
-      addressLocality: SITE_CONFIG.city,
-      addressRegion: 'Tamil Nadu',
-      postalCode: '600017',
-      addressCountry: 'IN',
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: 13.0418, // T. Nagar, Chennai coordinates
-      longitude: 80.2341,
-    },
-    openingHoursSpecification: [
-      {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-        opens: '10:00',
-        closes: '20:30',
-      },
-    ],
-    sameAs: [
-      `https://instagram.com/${SITE_CONFIG.instagram}`,
-      SITE_CONFIG.googleMapsLink,
-    ],
-    image: `${BASE_URL}/designs/sreestar-magenta-peacock-feather-maggam-bridal-blouse-d-0001.webp`,
+    address,
+    ...(sameAs.length > 0 ? { sameAs } : {}),
+    image: getAbsoluteUrl('/designs/sreestar-magenta-peacock-feather-aari-bridal-blouse-d-0001.webp'),
   }
 }
 
-/**
- * 2. AggregateRating & Review Schema (Generates Gold Stars in Google Search)
- */
-export function getAggregateRatingSchema(testimonials: TestimonialRecord[]) {
+export function getServiceSchema(service: {
+  name: string
+  description: string
+  url: string
+}) {
   return {
     '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
-    '@id': `${BASE_URL}/#reviews`,
-    name: `${SITE_CONFIG.shopName} Tailoring`,
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.95',
-      bestRating: '5',
-      worstRating: '1',
-      ratingCount: '2540',
-      reviewCount: String(testimonials.length > 0 ? testimonials.length : 5),
+    '@type': 'Service',
+    name: service.name,
+    description: service.description,
+    url: getAbsoluteUrl(service.url),
+    serviceType: service.name,
+    areaServed: {
+      '@type': 'City',
+      name: SITE_CONFIG.city,
     },
-    review: testimonials.map((t) => ({
-      '@type': 'Review',
-      author: {
-        '@type': 'Person',
-        name: t.clientName,
-      },
-      reviewRating: {
-        '@type': 'Rating',
-        ratingValue: String(t.rating),
-        bestRating: '5',
-      },
-      reviewBody: t.text,
-      datePublished: t.date,
-    })),
+    provider: {
+      '@type': 'LocalBusiness',
+      name: SITE_CONFIG.listingName,
+      url: getAbsoluteUrl('/'),
+    },
   }
 }
 
-/**
- * 3. FAQPage Schema (Displays expandable FAQ accordions directly inside Google Search results)
- */
 export function getFAQPageSchema(faqs: FAQRecord[]) {
   return {
     '@context': 'https://schema.org',
@@ -111,9 +100,6 @@ export function getFAQPageSchema(faqs: FAQRecord[]) {
   }
 }
 
-/**
- * 4. BreadcrumbList Schema (Shows clean visual navigational breadcrumbs in SERPs)
- */
 export function getBreadcrumbSchema(items: { name: string; url: string }[]) {
   return {
     '@context': 'https://schema.org',
@@ -122,117 +108,52 @@ export function getBreadcrumbSchema(items: { name: string; url: string }[]) {
       '@type': 'ListItem',
       position: index + 1,
       name: item.name,
-      item: item.url.startsWith('http') ? item.url : `${BASE_URL}${item.url}`,
+      item: item.url.startsWith('http') ? item.url : getAbsoluteUrl(item.url),
     })),
   }
 }
 
-/**
- * 5. Product Schema (For individual design codes like D-0104)
- */
-export function getProductSchema(design: DesignRecord) {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'Product',
-    name: design.title,
-    image: design.imageUrl.startsWith('http') ? design.imageUrl : `${BASE_URL}${design.imageUrl}`,
-    description: design.description,
-    sku: design.designCode,
-    mpn: design.designCode,
-    brand: {
-      '@type': 'Brand',
-      name: SITE_CONFIG.shopName,
-    },
-    category: design.categoryName,
-    offers: {
-      '@type': 'AggregateOffer',
-      priceCurrency: 'INR',
-      lowPrice: '550',
-      highPrice: '15000',
-      offerCount: '1',
-      availability: 'https://schema.org/InStock',
-    },
-  }
-}
-
-/**
- * 6. ImageObject Schema (For image carousels & Google Images ranking)
- */
 export function getImageObjectSchema(design: DesignRecord) {
-  const fullImg = design.imageUrl.startsWith('http') ? design.imageUrl : `${BASE_URL}${design.imageUrl}`
   return {
     '@context': 'https://schema.org',
     '@type': 'ImageObject',
-    contentUrl: fullImg,
-    name: `${design.title} — ${design.designCode}`,
+    contentUrl: getAbsoluteUrl(design.imageUrl),
+    name: `${design.title} (${design.refCode})`,
     description: design.description,
-    caption: `${design.title} (${design.designCode}) custom stitched at ${SITE_CONFIG.shopName} ${SITE_CONFIG.city}.`,
     representativeOfPage: true,
     width: `${design.width} px`,
     height: `${design.height} px`,
   }
 }
 
-/**
- * 7. VideoObject Schema (For 9:16 vertical short reels)
- */
-export function getVideoObjectSchema(video: {
-  id: string
-  title: string
-  description: string
-  thumbnailUrl: string
-  uploadDate: string
-  duration?: string
-}) {
-  const fullThumb = video.thumbnailUrl.startsWith('http') ? video.thumbnailUrl : `${BASE_URL}${video.thumbnailUrl}`
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'VideoObject',
-    name: video.title,
-    description: video.description,
-    thumbnailUrl: [fullThumb],
-    uploadDate: video.uploadDate,
-    duration: video.duration || 'PT30S',
-    contentUrl: `${BASE_URL}/reels/${video.id}`,
-  }
-}
-
-/**
- * 8. Article Schema (For Blog posts to earn Google Discover & News snippets)
- */
 export function getArticleSchema(post: {
-  title: string
+  headline: string
   slug: string
-  excerpt: string
+  metaDescription: string
   publishDate: string
+  updatedDate?: string
   author: string
-  featuredImage: string
+  imageUrl: string
 }) {
-  const fullImg = post.featuredImage.startsWith('http')
-    ? post.featuredImage
-    : `${BASE_URL}${post.featuredImage}`
-  const articleUrl = `${BASE_URL}/blog/${post.slug}`
+  const articleUrl = getAbsoluteUrl(`/journal/${post.slug}/`)
 
   return {
     '@context': 'https://schema.org',
-    '@type': 'Article',
+    '@type': 'BlogPosting',
     '@id': `${articleUrl}#article`,
-    headline: post.title,
-    description: post.excerpt,
-    image: [fullImg],
+    headline: post.headline,
+    description: post.metaDescription,
+    image: [getAbsoluteUrl(post.imageUrl)],
     datePublished: post.publishDate,
-    dateModified: post.publishDate,
+    dateModified: post.updatedDate || post.publishDate,
     author: {
-      '@type': 'Person',
+      '@type': 'Organization',
       name: post.author,
     },
     publisher: {
       '@type': 'Organization',
-      name: `${SITE_CONFIG.shopName} Tailoring Atelier`,
-      logo: {
-        '@type': 'ImageObject',
-        url: `${BASE_URL}/designs/sreestar-magenta-peacock-feather-maggam-bridal-blouse-d-0001.webp`,
-      },
+      name: SITE_CONFIG.listingName,
+      url: getAbsoluteUrl('/'),
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
@@ -241,33 +162,4 @@ export function getArticleSchema(post: {
   }
 }
 
-/**
- * 9. AboutPage Schema (Establishes brand authority & E-E-A-T signals in Google Knowledge Graph)
- */
-export function getAboutPageSchema() {
-  const aboutUrl = `${BASE_URL}/about`
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'AboutPage',
-    '@id': `${aboutUrl}#aboutpage`,
-    name: `About ${SITE_CONFIG.shopName} Tailoring Atelier Chennai`,
-    description: `The heritage, master cutters, and craftsmanship philosophy of ${SITE_CONFIG.shopName} — Chennai's premier bespoke women's custom blouse and tailoring studio.`,
-    url: aboutUrl,
-    mainEntity: {
-      '@type': 'LocalBusiness',
-      name: `${SITE_CONFIG.shopName} Tailoring Atelier`,
-      telephone: SITE_CONFIG.phone,
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: SITE_CONFIG.address,
-        addressLocality: SITE_CONFIG.city,
-        addressRegion: 'Tamil Nadu',
-        postalCode: '600017',
-        addressCountry: 'IN',
-      },
-    },
-  }
-}
-
 export { JsonLd } from '@/components/seo/JsonLd'
-

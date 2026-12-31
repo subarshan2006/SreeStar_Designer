@@ -1,84 +1,101 @@
 import { SITE_CONFIG } from './constants'
 
 export type WhatsAppContext =
-  | 'design_enquiry'
-  | 'fitting_booking'
+  | 'aari_only'
+  | 'aari_with_stitching'
+  | 'bridal'
+  | 'gallery'
+  | 'service_enquiry'
   | 'wishlist_share'
-  | 'emergency_rush'
-  | 'doorstep_measurement'
   | 'general'
 
 export interface WhatsAppOptions {
   type: WhatsAppContext
-  designCode?: string
+  refCode?: string
   title?: string
-  clientName?: string
-  phone?: string
-  garmentType?: string
-  preferredDate?: string
+  serviceName?: string
+  fabricState?: 'uncut' | 'already cut' | 'stitched'
+  placement?: string
+  sareeType?: string
+  garment?: string
+  eventDate?: string
   designCodes?: string[]
   notes?: string
 }
 
-/**
- * ====================================================================
- * SreeStar Tailoring — WhatsApp Integration & Deep Linking Engine
- * ====================================================================
- */
+export function isWhatsAppConfigured(): boolean {
+  return SITE_CONFIG.whatsappNumber.length >= 10
+}
 
 export function buildWhatsAppMessage(options: WhatsAppOptions): string {
   const shop = SITE_CONFIG.shopName
 
   switch (options.type) {
-    case 'design_enquiry': {
-      const code = options.designCode ? `*${options.designCode}*` : 'a design'
-      const name = options.title ? ` (${options.title})` : ''
-      return `Hi ${shop}! I am interested in design code ${code}${name}. Could you please let me know fitting appointment availability, fabric requirements, and stitching estimates?`
+    case 'aari_only': {
+      const fabricPart = options.fabricState
+        ? ` My blouse piece is ${options.fabricState}.`
+        : ''
+      const placePart = options.placement
+        ? ` I'd like work on ${options.placement}.`
+        : ''
+      const datePart = options.eventDate
+        ? ` My function is on ${options.eventDate}.`
+        : ''
+      return `Hello ${shop}, I need Aari work only.${fabricPart}${placePart}${datePart} Could you advise on the design and estimate?`
     }
 
-    case 'fitting_booking': {
-      return (
-        `*Fitting Appointment Reservation — ${shop}*\n\n` +
-        `• Name: ${options.clientName || 'Valued Client'}\n` +
-        `• WhatsApp: ${options.phone || 'Provided'}\n` +
-        `• Garment: ${options.garmentType || 'Bespoke Blouse'}\n` +
-        `• Preferred Date: ${options.preferredDate || 'Earliest Slot'}\n` +
-        (options.designCode ? `• Design Code: ${options.designCode}\n` : '') +
-        (options.notes ? `• Special Requests: ${options.notes}\n` : '') +
-        `\nPlease confirm the nearest available master fitter consultation slot.`
-      )
+    case 'aari_with_stitching': {
+      const placePart = options.placement
+        ? ` Work placement: ${options.placement}.`
+        : ''
+      const datePart = options.eventDate
+        ? ` Function date: ${options.eventDate}.`
+        : ''
+      return `Hello ${shop}, I'd like to enquire about Aari work with blouse stitching.${placePart}${datePart} Could we discuss the design, fitting and estimate?`
+    }
+
+    case 'bridal': {
+      const datePart = options.eventDate
+        ? ` my wedding or function is on ${options.eventDate}.`
+        : ' I am planning a bridal blouse.'
+      const sareePart = options.sareeType
+        ? ` I need a blouse for a ${options.sareeType}.`
+        : ''
+      return `Hello ${shop},${datePart}${sareePart} Can we discuss design, fitting dates and availability?`
+    }
+
+    case 'gallery': {
+      const ref = options.refCode || 'a design from Our Work'
+      const garment = options.garment ? ` for my ${options.garment}` : ''
+      return `Hello ${shop}, I like design ${ref}${options.title ? ` (${options.title})` : ''}. Could we discuss a similar detail${garment}?`
+    }
+
+    case 'service_enquiry': {
+      const svc = options.serviceName || 'tailoring'
+      const datePart = options.eventDate ? ` Function date: ${options.eventDate}.` : ''
+      const notePart = options.notes ? ` Notes: ${options.notes}` : ''
+      return `Hello ${shop}, I'd like to ask about ${svc}.${datePart}${notePart}`
     }
 
     case 'wishlist_share': {
-      const codes = options.designCodes?.join(', ') || 'None selected'
-      const count = options.designCodes?.length || 0
-      return (
-        `Hi ${shop}! I was browsing your runway collections and curated a wishlist of ${count} designs I love:\n\n` +
-        `✨ Design Codes: *${codes}*\n\n` +
-        `Can we discuss custom stitching and fabric options for these?`
-      )
-    }
-
-    case 'emergency_rush': {
-      const code = options.designCode ? ` for design ${options.designCode}` : ''
-      return `Hi ${shop}! 🔥 I have an urgent wedding/event and need your 48-Hour Emergency Rush Stitching service${code}. Can you accommodate my order?`
-    }
-
-    case 'doorstep_measurement': {
-      return `Hi ${shop}! I am planning a bridal order (3+ blouses) and would like to request your Senior Master Fitter at-home measurement service in Chennai.`
+      const codes = options.designCodes?.join(', ') || ''
+      return codes
+        ? `Hello ${shop}, I saved these design references while browsing Our Work: ${codes}. Could we discuss similar details for my outfit?`
+        : `Hello ${shop}, I'd like to enquire about custom stitching.`
     }
 
     case 'general':
-    default: {
-      return `Hi ${shop}! I have an enquiry regarding bespoke women's tailoring at your Chennai atelier.`
-    }
+    default:
+      return `Hello ${shop}, I have an enquiry about stitching or Aari work for a women's or girl's outfit.`
   }
 }
 
 /**
- * Generate full click-to-chat WhatsApp URL
+ * Returns a verified WhatsApp click-to-chat URL, or null when no verified
+ * WhatsApp number has been configured by the owner.
  */
-export function createWhatsAppLink(options: WhatsAppOptions): string {
+export function createWhatsAppLink(options: WhatsAppOptions): string | null {
+  if (!isWhatsAppConfigured()) return null
   const message = buildWhatsAppMessage(options)
   return `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`
 }
