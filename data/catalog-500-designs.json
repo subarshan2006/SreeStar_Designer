@@ -3,16 +3,16 @@
     "_type": "design",
     "_id": "design-0001",
     "designCode": "D-0001",
-    "title": "Magenta Peacock Feather Maggam Bridal Blouse",
+    "title": "Magenta Peacock Feather Aari Bridal Blouse",
     "slug": {
       "_type": "slug",
-      "current": "d-0001-magenta-peacock-feather-maggam-bridal-blouse"
+      "current": "d-0001-magenta-peacock-feather-aari-bridal-blouse"
     },
     "categoryName": "Bridal Blouses",
     "color": "Pink & Magenta",
     "colorHex": "#D81B60",
     "designStyle": "Peacock & Temple",
-    "workType": "Peacock Feather & Beadwork Maggam",
+    "workType": "Peacock Feather & Beadwork Aari",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -20,14 +20,18 @@
     "width": 678,
     "height": 960,
     "aspectRatio": 0.706,
-    "imageUrl": "/designs/sreestar-magenta-peacock-feather-maggam-bridal-blouse-d-0001.webp",
+    "imageUrl": "/designs/sreestar-magenta-peacock-feather-aari-bridal-blouse-d-0001.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoKAA4AA4BaJbACdAEedDJRBEAA/PaCnW585baMeAv8ECV/zFShk377MEwzaPwDcE5g511MnPcLfoPvz0Uu1Z1C1k3LPNI704aa2fxlnOeBVnfmPZ5rcoIuoAA=",
-    "description": "Handcrafted magenta peacock feather maggam bridal blouse featuring peacock feather & beadwork maggam in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Magenta Peacock Feather Aari Bridal Blouse (SS-BRD-001) featuring peacock feather & beadwork aari in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 1,
-    "thumbUrl": "/designs/thumbs/sreestar-magenta-peacock-feather-maggam-bridal-blouse-d-0001.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-magenta-peacock-feather-aari-bridal-blouse-d-0001.webp",
+    "refCode": "SS-BRD-001",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -52,12 +56,16 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-coral-pink-diamond-keyhole-organza-puff-blouse-d-0002.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoOAAsAA4BaJbACdACp9wupGAAA/mipo+TBCKTMKSULOzo8hK3nMgA9Z8pjoUglOoy988NaTgtA6PI6xqg4v5K4Vidm503xHAAAAA==",
-    "description": "Handcrafted coral pink diamond keyhole organza puff blouse featuring sheer organza puff & keyhole back in orange & peach. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Coral Pink Diamond Keyhole Organza Puff Blouse (SS-BLS-001) featuring sheer organza puff & keyhole back in orange & peach. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 2,
-    "thumbUrl": "/designs/thumbs/sreestar-coral-pink-diamond-keyhole-organza-puff-blouse-d-0002.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-coral-pink-diamond-keyhole-organza-puff-blouse-d-0002.webp",
+    "refCode": "SS-BLS-001",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -82,12 +90,16 @@
     "aspectRatio": 0.864,
     "imageUrl": "/designs/sreestar-peacock-teal-brocade-peplum-floral-blouse-d-0003.webp",
     "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoMAA4AA4BaJbACdAD7E7VvitLIQAD+6ibRnjjZ9bTZW7asW00v3dQoAaTBW5IImBLcosGSYMsF3KIVqJVGHKntDa/JxpZ0Gv5p/qAA",
-    "description": "Handcrafted peacock teal brocade floral designer blouse featuring floral threadwork & brocade border in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Peacock Teal Brocade Floral Designer Blouse (SS-GRD-001) featuring floral threadwork & brocade border in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": false,
     "isTrending": true,
     "sortOrder": 3,
-    "thumbUrl": "/designs/thumbs/sreestar-peacock-teal-brocade-peplum-floral-blouse-d-0003.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-peacock-teal-brocade-peplum-floral-blouse-d-0003.webp",
+    "refCode": "SS-GRD-001",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -112,27 +124,31 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-turquoise-dori-mirror-border-back-neck-blouse-d-0004.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoOAAsAA4BaJbACdFQAAvpxjzpPfADffynoJSu18cAbq/EPs934Bi2xtswq3BcR4JBH/ecawaYwP2D9j5Pz026q0GRKS2iaSZvpm1W4EI10LFQAAAA=",
-    "description": "Handcrafted turquoise dori & mirror border back neck blouse featuring mirror & bead border deep u-back in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Turquoise Dori & Mirror Border Back Neck Blouse (SS-EMB-001) featuring mirror & bead border deep u-back in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 4,
-    "thumbUrl": "/designs/thumbs/sreestar-turquoise-dori-mirror-border-back-neck-blouse-d-0004.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-turquoise-dori-mirror-border-back-neck-blouse-d-0004.webp",
+    "refCode": "SS-EMB-001",
+    "serviceCategory": "Embroidery",
+    "serviceSlug": "/services/embroidery/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
     "_id": "design-0005",
     "designCode": "D-0005",
-    "title": "Forest Green Antique Gold Zardosi Bridal Blouse",
+    "title": "Forest Green Antique Gold Embroidery Bridal Blouse",
     "slug": {
       "_type": "slug",
-      "current": "d-0005-forest-green-antique-zardosi-bridal-blouse"
+      "current": "d-0005-forest-green-antique-embroidery-bridal-blouse"
     },
     "categoryName": "Bridal Blouses",
     "color": "Green & Emerald",
     "colorHex": "#1B6E3A",
-    "designStyle": "Maggam & Zardosi",
-    "workType": "Heavy Zardosi & Gold Bullion Sleeve",
+    "designStyle": "Aari Work",
+    "workType": "Heavy Embroidery & Gold Bullion Sleeve",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -140,14 +156,18 @@
     "width": 960,
     "height": 720,
     "aspectRatio": 1.333,
-    "imageUrl": "/designs/sreestar-forest-green-antique-zardosi-bridal-blouse-d-0005.webp",
+    "imageUrl": "/designs/sreestar-forest-green-antique-embroidery-bridal-blouse-d-0005.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoOAAsAA4BaJbACdAEec6x6/EwA/s9louIiDJKGWznMLgL1QZlPdnCNjtP/Wpzrftl1XixzeDL3RwzUUhmFDe5QK4NXv8LmiL9COwSX37xTLh8JWfuMtQAA",
-    "description": "Handcrafted forest green antique gold zardosi bridal blouse featuring heavy zardosi & gold bullion sleeve in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Forest Green Antique Gold Embroidery Bridal Blouse (SS-BRD-002) featuring heavy embroidery & gold bullion sleeve in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 5,
-    "thumbUrl": "/designs/thumbs/sreestar-forest-green-antique-zardosi-bridal-blouse-d-0005.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-forest-green-antique-embroidery-bridal-blouse-d-0005.webp",
+    "refCode": "SS-BRD-002",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -172,21 +192,25 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-plum-silk-diagonal-pleated-sleeve-blouse-d-0006.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAQAgCdASoKAA4AA4BaJZACdAELW9q+IWGIAPsj6ci2eqedbkboW+gNDdTqw4MF7m8mLcGbn1aSiM710AA=",
-    "description": "Handcrafted plum silk diagonal pleated sleeve blouse featuring structured diagonal box-pleat sleeve in purple & violet. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Plum Silk Diagonal Pleated Sleeve Blouse (SS-BLS-002) featuring structured diagonal box-pleat sleeve in purple & violet. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 6,
-    "thumbUrl": "/designs/thumbs/sreestar-plum-silk-diagonal-pleated-sleeve-blouse-d-0006.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-plum-silk-diagonal-pleated-sleeve-blouse-d-0006.webp",
+    "refCode": "SS-BLS-002",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
     "_id": "design-0007",
     "designCode": "D-0007",
-    "title": "Cyan Scalloped Floral Zardosi Sleeve Blouse",
+    "title": "Cyan Scalloped Floral Embroidery Sleeve Blouse",
     "slug": {
       "_type": "slug",
-      "current": "d-0007-cyan-scalloped-floral-zardosi-sleeve-blouse"
+      "current": "d-0007-cyan-scalloped-floral-embroidery-sleeve-blouse"
     },
     "categoryName": "Sleeve Designs",
     "color": "Blue & Peacock",
@@ -200,14 +224,18 @@
     "width": 960,
     "height": 720,
     "aspectRatio": 1.333,
-    "imageUrl": "/designs/sreestar-cyan-scalloped-floral-zardosi-sleeve-blouse-d-0007.webp",
+    "imageUrl": "/designs/sreestar-cyan-scalloped-floral-embroidery-sleeve-blouse-d-0007.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoOAAsAA4BaJbACdADC4DZMAAD+ynp1sYGe+PYgQDxEqhGHAV/dnNG5p9cvGCvcGqMf+qMiKO29/A1H1ZZ4AAAA",
-    "description": "Handcrafted cyan scalloped floral zardosi sleeve blouse featuring scallop cutwork & gold bead sleeve in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Cyan Scalloped Floral Embroidery Sleeve Blouse (SS-BLS-003) featuring scallop cutwork & gold bead sleeve in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 7,
-    "thumbUrl": "/designs/thumbs/sreestar-cyan-scalloped-floral-zardosi-sleeve-blouse-d-0007.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-cyan-scalloped-floral-embroidery-sleeve-blouse-d-0007.webp",
+    "refCode": "SS-BLS-003",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -232,12 +260,16 @@
     "aspectRatio": 1.257,
     "imageUrl": "/designs/sreestar-rust-copper-cloud-cutout-back-neck-blouse-d-0008.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoOAAsAA4BaJZACdAEfU8avikwgAP0At9dGvUy0snw2KOYu1ihfuLYqOvZwMvVCoLAAK6gJCtY7GFe/uqLT8y5bTrIo+YrJyME6TY8VhjocbCNgAAA=",
-    "description": "Handcrafted rust copper cloud cutout back neck blouse featuring architectural cloud cutout & brocade in brown & neutral. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Rust Copper Cloud Cutout Back Neck Blouse (SS-BLS-004) featuring architectural cloud cutout & brocade in brown & neutral. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 8,
-    "thumbUrl": "/designs/thumbs/sreestar-rust-copper-cloud-cutout-back-neck-blouse-d-0008.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-rust-copper-cloud-cutout-back-neck-blouse-d-0008.webp",
+    "refCode": "SS-BLS-004",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -262,12 +294,16 @@
     "aspectRatio": 1.194,
     "imageUrl": "/designs/sreestar-olive-lime-keyhole-cutwork-back-neck-blouse-d-0009.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABQAgCdASoOAAwAA4BaJbAC7AEfAs0YpVtG7QAAzj4c6pG+UAA50iV3dTVLlgjITEniQ5/BiYyaUbXGM6RqqmIhsG5D21fRA2tZyO85dcnbVD7XcrJS1gAA",
-    "description": "Handcrafted olive lime keyhole cutwork back neck blouse featuring keyhole cutout & gold bead trim in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Olive Lime Keyhole Cutwork Back Neck Blouse (SS-BLS-005) featuring keyhole cutout & gold bead trim in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 9,
-    "thumbUrl": "/designs/thumbs/sreestar-olive-lime-keyhole-cutwork-back-neck-blouse-d-0009.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-olive-lime-keyhole-cutwork-back-neck-blouse-d-0009.webp",
+    "refCode": "SS-BLS-005",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -281,7 +317,7 @@
     "categoryName": "Daily Wear Blouses",
     "color": "Green & Emerald",
     "colorHex": "#1B6E3A",
-    "designStyle": "Minimal & Piping",
+    "designStyle": "Everyday Cut & Piping",
     "workType": "Breathable Cotton with Scallop Lace",
     "fabricOptions": [
       "Pure Cotton",
@@ -292,12 +328,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-sage-ivory-cotton-lace-daily-wear-blouse-d-0010.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoKAA4AA4BaJZACdACG2VSXWZgA/pOAMyFv1K2HChRbLXqsQ57kkThBEVa9xVmYtWSv0SUMEgAAAA==",
-    "description": "Handcrafted sage ivory printed cotton lace daily blouse featuring breathable cotton with scallop lace in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Sage Ivory Printed Cotton Lace Daily Blouse (SS-BLS-006) featuring breathable cotton with scallop lace in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 10,
-    "thumbUrl": "/designs/thumbs/sreestar-sage-ivory-cotton-lace-daily-wear-blouse-d-0010.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-sage-ivory-cotton-lace-daily-wear-blouse-d-0010.webp",
+    "refCode": "SS-BLS-006",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -311,7 +351,7 @@
     "categoryName": "Daily Wear Blouses",
     "color": "Green & Emerald",
     "colorHex": "#1B6E3A",
-    "designStyle": "Minimal & Piping",
+    "designStyle": "Everyday Cut & Piping",
     "workType": "Subtle Bead Neckline & Striped Sleeve",
     "fabricOptions": [
       "Pure Cotton",
@@ -322,12 +362,16 @@
     "aspectRatio": 1.161,
     "imageUrl": "/designs/sreestar-emerald-silk-striped-sleeve-bead-trim-blouse-d-0011.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoOAAwAA4BaJQBOgB4XDdwwdQAAzjvcivn11XYtM/1ktUqId2FTNOf26I9/AIsfWf830luC2HugARqhTLtYNQIowLQyHjtQDKjziQo+2lAAAA==",
-    "description": "Handcrafted emerald silk bead trim daily wear blouse featuring subtle bead neckline & striped sleeve in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Emerald Silk Bead Trim Daily Wear Blouse (SS-BLS-007) featuring subtle bead neckline & striped sleeve in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 11,
-    "thumbUrl": "/designs/thumbs/sreestar-emerald-silk-striped-sleeve-bead-trim-blouse-d-0011.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-emerald-silk-striped-sleeve-bead-trim-blouse-d-0011.webp",
+    "refCode": "SS-BLS-007",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -341,7 +385,7 @@
     "categoryName": "Back Neck Designs",
     "color": "Green & Emerald",
     "colorHex": "#1B6E3A",
-    "designStyle": "Minimal & Piping",
+    "designStyle": "Everyday Cut & Piping",
     "workType": "Deep Halter Back with Multicolor Pearls",
     "fabricOptions": [
       "Kanchipuram Silk",
@@ -352,12 +396,16 @@
     "aspectRatio": 0.676,
     "imageUrl": "/designs/sreestar-emerald-halter-pearl-drop-back-neck-blouse-d-0012.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAQCdASoJAA4AA4BaJYgCdADc6JPkAP3EzUPje8Az7K4Qv8EDwsfoV/TkYs6mkU7vXbL4LrS9GSZszvN1rHi4mAAAAA==",
-    "description": "Handcrafted emerald halter pearl drop back neck blouse featuring deep halter back with multicolor pearls in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Emerald Halter Pearl Drop Back Neck Blouse (SS-BLS-008) featuring deep halter back with multicolor pearls in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 12,
-    "thumbUrl": "/designs/thumbs/sreestar-emerald-halter-pearl-drop-back-neck-blouse-d-0012.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-emerald-halter-pearl-drop-back-neck-blouse-d-0012.webp",
+    "refCode": "SS-BLS-008",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -382,12 +430,16 @@
     "aspectRatio": 0.582,
     "imageUrl": "/designs/sreestar-teal-brocade-geometric-cutout-back-blouse-d-0013.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoIAA4AA4BaJbACdADYGpolAAD+SUlkBQWxex2XiBNTFw6T/rNBM2Q6gYMm/D6z9XCRSyr6VhB+POq1djOi8AAA",
-    "description": "Handcrafted teal brocade geometric cutout back blouse featuring angular geometric back cutout in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Teal Brocade Geometric Cutout Back Blouse (SS-BLS-009) featuring angular geometric back cutout in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 13,
-    "thumbUrl": "/designs/thumbs/sreestar-teal-brocade-geometric-cutout-back-blouse-d-0013.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-teal-brocade-geometric-cutout-back-blouse-d-0013.webp",
+    "refCode": "SS-BLS-009",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -412,12 +464,16 @@
     "aspectRatio": 1.275,
     "imageUrl": "/designs/sreestar-ivory-organza-gathered-pastel-floral-sleeve-d-0014.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoOAAsAA4BaJZgAAwFV9GUZn66AAP7zJQYa7/rzy8bxt78aOcAdOrc4boOFvYy2GNB6gG2sen5gM9GLSry0yOmxAAA=",
-    "description": "Handcrafted ivory organza gathered pastel floral sleeve featuring gathered organza sleeve & floral band in ivory & silver. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Ivory Organza Gathered Pastel Floral Sleeve (SS-BLS-010) featuring gathered organza sleeve & floral band in ivory & silver. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 14,
-    "thumbUrl": "/designs/thumbs/sreestar-ivory-organza-gathered-pastel-floral-sleeve-d-0014.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-ivory-organza-gathered-pastel-floral-sleeve-d-0014.webp",
+    "refCode": "SS-BLS-010",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -442,12 +498,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-mustard-teal-pleated-contrast-puff-blouse-d-0015.webp",
     "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoKAA4AA4BaJbACdADb38X0QAD4x0JnKOephYRID+ZvAFumKF42PPuMZOfX+8qvwa/2uP4fSzUSUTwZgAA=",
-    "description": "Handcrafted mustard & teal pleated contrast puff blouse featuring retro pleated puff & contrast tassels in gold & yellow. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Mustard & Teal Pleated Contrast Puff Blouse (SS-BLS-011) featuring retro pleated puff & contrast tassels in gold & yellow. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": false,
     "isTrending": true,
     "sortOrder": 15,
-    "thumbUrl": "/designs/thumbs/sreestar-mustard-teal-pleated-contrast-puff-blouse-d-0015.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-mustard-teal-pleated-contrast-puff-blouse-d-0015.webp",
+    "refCode": "SS-BLS-011",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -461,7 +521,7 @@
     "categoryName": "Daily Wear Blouses",
     "color": "Green & Emerald",
     "colorHex": "#1B6E3A",
-    "designStyle": "Minimal & Piping",
+    "designStyle": "Everyday Cut & Piping",
     "workType": "Contrast Coral Potli Buttons & Piping",
     "fabricOptions": [
       "Pure Cotton",
@@ -472,18 +532,22 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-lime-green-coral-potli-button-daily-blouse-d-0016.webp",
     "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoOAAsAA4BaJbACdABshSP4AMquRWzFCCXttnq9yiyedQqbPP+K/GbWv9sA2PxedPz2xXcHuKhJK2Na4AA=",
-    "description": "Handcrafted lime green coral potli button daily blouse featuring contrast coral potli buttons & piping in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Lime Green Coral Potli Button Daily Blouse (SS-BLS-012) featuring contrast coral potli buttons & piping in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 16,
-    "thumbUrl": "/designs/thumbs/sreestar-lime-green-coral-potli-button-daily-blouse-d-0016.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-lime-green-coral-potli-button-daily-blouse-d-0016.webp",
+    "refCode": "SS-BLS-012",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
     "_id": "design-0017",
     "designCode": "D-0017",
-    "title": "Rani Pink Peacock Checkered Maggam Bridal Blouse",
+    "title": "Rani Pink Peacock Checkered Aari Bridal Blouse",
     "slug": {
       "_type": "slug",
       "current": "d-0017-rani-pink-peacock-checkered-bridal-blouse"
@@ -492,7 +556,7 @@
     "color": "Pink & Magenta",
     "colorHex": "#D81B60",
     "designStyle": "Peacock & Temple",
-    "workType": "Checkered Bead Grid & Peacock Zardosi",
+    "workType": "Checkered Bead Grid & Peacock Embroidery",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -502,12 +566,16 @@
     "aspectRatio": 0.797,
     "imageUrl": "/designs/sreestar-rani-pink-peacock-checkered-bridal-blouse-d-0017.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoLAA4AA4BaJbACdAEPCn2944AA/tsrky/zm3hUj9yigHJ3Nzz00DfZIRfYjVXu69hKGCB76ek3tCHSfjuSsEu4n/M9f7YefAAAAA==",
-    "description": "Handcrafted rani pink peacock checkered maggam bridal blouse featuring checkered bead grid & peacock zardosi in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Rani Pink Peacock Checkered Aari Bridal Blouse (SS-BRD-003) featuring checkered bead grid & peacock embroidery in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 17,
-    "thumbUrl": "/designs/thumbs/sreestar-rani-pink-peacock-checkered-bridal-blouse-d-0017.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-rani-pink-peacock-checkered-bridal-blouse-d-0017.webp",
+    "refCode": "SS-BRD-003",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -532,12 +600,16 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-mustard-purple-striped-pleated-sleeve-blouse-d-0018.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoOAAsAA4BaJbACdLoAAVVLpgAA/rUP34yZ+d86goecHw4LZmR2GfVFrG35qjuDQh7sPloXgAA=",
-    "description": "Handcrafted mustard & purple pleated elbow sleeve blouse featuring contrast pleated sleeve & silk latkans in gold & yellow. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Mustard & Purple Pleated Elbow Sleeve Blouse (SS-BLS-013) featuring contrast pleated sleeve & silk latkans in gold & yellow. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 18,
-    "thumbUrl": "/designs/thumbs/sreestar-mustard-purple-striped-pleated-sleeve-blouse-d-0018.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-mustard-purple-striped-pleated-sleeve-blouse-d-0018.webp",
+    "refCode": "SS-BLS-013",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -562,12 +634,16 @@
     "aspectRatio": 1.564,
     "imageUrl": "/designs/sreestar-royal-violet-lotus-floral-u-back-blouse-d-0019.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoOAAkAA4BaJZABTAA5gnZ2iiAA/q1xAvOsOcMceCrs5Jkv7avL9UbvVAYfJfq+wMfO+wbDXCrnTsU3BRTekFpcQNK3005arb+v2HePfetiAAAA",
-    "description": "Handcrafted royal violet lotus floral u-back blouse featuring turquoise & coral lotus threadwork in purple & violet. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Royal Violet Lotus Floral U-Back Blouse (SS-EMB-002) featuring turquoise & coral lotus threadwork in purple & violet. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": false,
     "isTrending": true,
     "sortOrder": 19,
-    "thumbUrl": "/designs/thumbs/sreestar-royal-violet-lotus-floral-u-back-blouse-d-0019.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-royal-violet-lotus-floral-u-back-blouse-d-0019.webp",
+    "refCode": "SS-EMB-002",
+    "serviceCategory": "Embroidery",
+    "serviceSlug": "/services/embroidery/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -592,12 +668,16 @@
     "aspectRatio": 1.495,
     "imageUrl": "/designs/sreestar-champagne-beige-coral-floral-thread-sleeve-d-0020.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoOAAkAA4BaJQBOgBeIb9TAAOAYrCocgjUv1DfX2bzpPrsEfC4CpV/pbqEX6k1VVhOhcgAA",
-    "description": "Handcrafted champagne beige coral floral threadwork sleeve featuring dense coral & aqua floral aari work in brown & neutral. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Champagne Beige Coral Floral Threadwork Sleeve (SS-AAR-001) featuring dense coral & aqua floral aari work in brown & neutral. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 20,
-    "thumbUrl": "/designs/thumbs/sreestar-champagne-beige-coral-floral-thread-sleeve-d-0020.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-champagne-beige-coral-floral-thread-sleeve-d-0020.webp",
+    "refCode": "SS-AAR-001",
+    "serviceCategory": "Aari",
+    "serviceSlug": "/services/aari-work/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -622,12 +702,16 @@
     "aspectRatio": 1.054,
     "imageUrl": "/designs/sreestar-crimson-velvet-twin-floral-wreath-blouse-d-0021.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAQCdASoOAA0AA4BaJbACdAEOV5FsAP70X6yueRAMgg1CfC3tPJvA5Rccbei4zvWXvM3EKGHXhTAEU+pb4eT5DcmoXgK1+Wa9yik/MtH+5lH7Y2APRY1bygQAAA==",
-    "description": "Handcrafted crimson velvet twin floral wreath blouse featuring velvet silver-white floral wreath sleeves in red & maroon. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Crimson Velvet Twin Floral Wreath Blouse (SS-GRD-002) featuring velvet silver-white floral wreath sleeves in red & maroon. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 21,
-    "thumbUrl": "/designs/thumbs/sreestar-crimson-velvet-twin-floral-wreath-blouse-d-0021.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-crimson-velvet-twin-floral-wreath-blouse-d-0021.webp",
+    "refCode": "SS-GRD-002",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -652,12 +736,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-peacock-blue-coral-3d-knot-floral-blouse-d-0022.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoKAA4AA4BaJbACdAEfLLrC1AAAy0sWlBM0o400fQzA7wgRA7eHgcvKJumr9KL0vS3Gwk38pEJ/WNYduRzv9/g4mc6nowucIIAAAA==",
-    "description": "Handcrafted peacock blue coral 3d knot floral blouse featuring 3d french knots & coral bead border in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Peacock Blue Coral 3D Knot Floral Blouse (SS-GRD-003) featuring 3d french knots & coral bead border in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 22,
-    "thumbUrl": "/designs/thumbs/sreestar-peacock-blue-coral-3d-knot-floral-blouse-d-0022.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-peacock-blue-coral-3d-knot-floral-blouse-d-0022.webp",
+    "refCode": "SS-GRD-003",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -682,12 +770,16 @@
     "aspectRatio": 1.0,
     "imageUrl": "/designs/sreestar-emerald-sequin-puff-silver-lattice-cuff-blouse-d-0023.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoOAA4AA4BaJbACdAEfkbCDyzgA/DiIatmurvBUd8QgVGGhFMsJeXd0DH9VI0nnzW+fYgfY8VPZ04z+7LkL7Klw87AEBU5G0AAAAA==",
-    "description": "Handcrafted emerald sequin puff & silver lattice blouse featuring 90s sequin puff & silver diamond cuff in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Emerald Sequin Puff & Silver Lattice Blouse (SS-BLS-014) featuring 90s sequin puff & silver diamond cuff in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 23,
-    "thumbUrl": "/designs/thumbs/sreestar-emerald-sequin-puff-silver-lattice-cuff-blouse-d-0023.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-emerald-sequin-puff-silver-lattice-cuff-blouse-d-0023.webp",
+    "refCode": "SS-BLS-014",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -701,8 +793,8 @@
     "categoryName": "Bridal Blouses",
     "color": "Pink & Magenta",
     "colorHex": "#D81B60",
-    "designStyle": "Maggam & Zardosi",
-    "workType": "All-Over Golden Leaf & Bead Maggam",
+    "designStyle": "Aari Work",
+    "workType": "All-Over Golden Leaf & Bead Aari",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -712,12 +804,16 @@
     "aspectRatio": 1.0,
     "imageUrl": "/designs/sreestar-rani-pink-leaf-vine-gold-bead-bridal-blouse-d-0024.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoOAA4AA4BaJbAC7AEfwrxMRbIAAPym9mhVDGFHib5GV4PjfQraHvLNLmcN1Cd+FB50pcmiPD8JKgkuZuW4FaX98z/gynXMwwvmCOfyeqCKUVbBcsAAAA==",
-    "description": "Handcrafted rani pink leaf vine gold bead bridal blouse featuring all-over golden leaf & bead maggam in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Rani Pink Leaf Vine Gold Bead Bridal Blouse (SS-BRD-004) featuring all-over golden leaf & bead aari in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": false,
     "isTrending": true,
     "sortOrder": 24,
-    "thumbUrl": "/designs/thumbs/sreestar-rani-pink-leaf-vine-gold-bead-bridal-blouse-d-0024.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-rani-pink-leaf-vine-gold-bead-bridal-blouse-d-0024.webp",
+    "refCode": "SS-BRD-004",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -731,7 +827,7 @@
     "categoryName": "Grand Blouses",
     "color": "Green & Emerald",
     "colorHex": "#1B6E3A",
-    "designStyle": "Maggam & Zardosi",
+    "designStyle": "Aari Work",
     "workType": "Vertical Gold Zari & Beadwork Cuff",
     "fabricOptions": [
       "Pure Silk",
@@ -742,12 +838,16 @@
     "aspectRatio": 1.0,
     "imageUrl": "/designs/sreestar-bottle-green-antique-zari-cuff-grand-blouse-d-0025.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoOAA4AA4BaJbACdADHZr6E9uAAzKPtf4cB71bKh1WBabvTtFRKhBlJLd1px7hDeMbuye9LrUiHwHTLs05sJK2sGfSmKQc/vU8VZcayUZEOQjYAAAA=",
-    "description": "Handcrafted bottle green antique zari cuff grand blouse featuring vertical gold zari & beadwork cuff in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Bottle Green Antique Zari Cuff Grand Blouse (SS-GRD-004) featuring vertical gold zari & beadwork cuff in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 25,
-    "thumbUrl": "/designs/thumbs/sreestar-bottle-green-antique-zari-cuff-grand-blouse-d-0025.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-bottle-green-antique-zari-cuff-grand-blouse-d-0025.webp",
+    "refCode": "SS-GRD-004",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -762,7 +862,7 @@
     "color": "Green & Emerald",
     "colorHex": "#1B6E3A",
     "designStyle": "Floral & Vine",
-    "workType": "Bronze Zardosi Leaf & Vine Creeper",
+    "workType": "Bronze Embroidery Leaf & Vine Creeper",
     "fabricOptions": [
       "Raw Silk",
       "Organza & Tissue"
@@ -772,12 +872,16 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-emerald-green-bronze-vine-designer-blouse-d-0026.webp",
     "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoOAAsAA4BaJbACdAD1rdRGN7R2sAD643yrITkK8Eyp9IWVQjK3PrhzrP+sReNCSKMNZ2qGXmJKvcxx+ZPGE1XyHuPQfoDo8zcVb5AA",
-    "description": "Handcrafted emerald green bronze vine designer blouse featuring bronze zardosi leaf & vine creeper in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Emerald Green Bronze Vine Designer Blouse (SS-EMB-003) featuring bronze embroidery leaf & vine creeper in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 26,
-    "thumbUrl": "/designs/thumbs/sreestar-emerald-green-bronze-vine-designer-blouse-d-0026.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-emerald-green-bronze-vine-designer-blouse-d-0026.webp",
+    "refCode": "SS-EMB-003",
+    "serviceCategory": "Embroidery",
+    "serviceSlug": "/services/embroidery/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -802,27 +906,31 @@
     "aspectRatio": 1.0,
     "imageUrl": "/designs/sreestar-magenta-rust-brocade-scallop-bead-blouse-d-0027.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABwAgCdASoOAA4AA4BaJbACdAEO+arQBJkKt5AAAOJwwHYuNGFZaed2vbYF7MUepfWucWVOt2dAzzcY9PD6WQ5BbK5SJ0vpDlJfjfrLolCx/hathV/I9n8XiqxAgAAA",
-    "description": "Handcrafted magenta & rust brocade scallop bead blouse featuring contrast brocade & scalloped beading in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Magenta & Rust Brocade Scallop Bead Blouse (SS-BLS-015) featuring contrast brocade & scalloped beading in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 27,
-    "thumbUrl": "/designs/thumbs/sreestar-magenta-rust-brocade-scallop-bead-blouse-d-0027.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-magenta-rust-brocade-scallop-bead-blouse-d-0027.webp",
+    "refCode": "SS-BLS-015",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
     "_id": "design-0028",
     "designCode": "D-0028",
-    "title": "Atelier Quartet Heavy Maggam Silk Blouses",
+    "title": "Atelier Quartet Heavy Aari Silk Blouses",
     "slug": {
       "_type": "slug",
-      "current": "d-0028-atelier-four-silk-maggam-blouses-showcase"
+      "current": "d-0028-atelier-four-silk-aari-blouses-showcase"
     },
     "categoryName": "Grand Blouses",
     "color": "Purple & Violet",
     "colorHex": "#5E2380",
-    "designStyle": "Maggam & Zardosi",
-    "workType": "Handcrafted Bridal & Festive Zardosi",
+    "designStyle": "Aari Work",
+    "workType": "Handcrafted Bridal & Festive Embroidery",
     "fabricOptions": [
       "Pure Silk",
       "Royal Velvet"
@@ -830,14 +938,18 @@
     "width": 720,
     "height": 960,
     "aspectRatio": 0.75,
-    "imageUrl": "/designs/sreestar-atelier-four-silk-maggam-blouses-showcase-d-0028.webp",
+    "imageUrl": "/designs/sreestar-atelier-four-silk-aari-blouses-showcase-d-0028.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoKAA4AA4BaJYwC7AEWSzO9tgQAAP6bAq3HJmmha8+uhp145/e3Ow2lCEqAGZ0zEPcFQ7XhSH3z0vyy11Ixk4eb7nM69DVi4jMf8wDGh0rfSQ8zonHuAAAA",
-    "description": "Handcrafted atelier quartet heavy maggam silk blouses featuring handcrafted bridal & festive zardosi in purple & violet. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Atelier Quartet Heavy Aari Silk Blouses (SS-GRD-005) featuring handcrafted bridal & festive embroidery in purple & violet. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 28,
-    "thumbUrl": "/designs/thumbs/sreestar-atelier-four-silk-maggam-blouses-showcase-d-0028.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-atelier-four-silk-aari-blouses-showcase-d-0028.webp",
+    "refCode": "SS-GRD-005",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -851,8 +963,8 @@
     "categoryName": "Bridal Blouses",
     "color": "Red & Maroon",
     "colorHex": "#8E1B2A",
-    "designStyle": "Maggam & Zardosi",
-    "workType": "Floral Zardosi & Pearl Edge Detailing",
+    "designStyle": "Aari Work",
+    "workType": "Floral Embroidery & Pearl Edge Detailing",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -862,12 +974,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-maroon-crimson-gold-floral-pearl-bridal-blouse-d-0029.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoKAA4AA4BaJZgCdAELVODbUgAA4miIRVSrFDzPhaJJXNO3F9bVU+9Ay9CYKuieY4bsEHTfpXfwTal8+HdeKdhs1zonYAAA",
-    "description": "Handcrafted maroon crimson gold floral pearl bridal blouse featuring floral zardosi & pearl edge detailing in red & maroon. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Maroon Crimson Gold Floral Pearl Bridal Blouse (SS-BRD-005) featuring floral embroidery & pearl edge detailing in red & maroon. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 29,
-    "thumbUrl": "/designs/thumbs/sreestar-maroon-crimson-gold-floral-pearl-bridal-blouse-d-0029.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-maroon-crimson-gold-floral-pearl-bridal-blouse-d-0029.webp",
+    "refCode": "SS-BRD-005",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -882,7 +998,7 @@
     "color": "Blue & Peacock",
     "colorHex": "#146EB4",
     "designStyle": "Peacock & Temple",
-    "workType": "Checkered Zardosi & Elephant Motif",
+    "workType": "Checkered Embroidery & Elephant Motif",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -892,12 +1008,16 @@
     "aspectRatio": 1.257,
     "imageUrl": "/designs/sreestar-royal-blue-elephant-checkered-bridal-blouse-d-0030.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoOAAsAA4BaJQBOgB+Wtwm0x0AQAM4JS2Ho5s21d/WdmHc3RegPsRB7U4JmfTMrfjCa1LLx1K7or3Ab2wsuUZF2mAAAAA==",
-    "description": "Handcrafted royal blue elephant checkered bridal blouse featuring checkered zardosi & elephant motif in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Royal Blue Elephant Checkered Bridal Blouse (SS-BRD-006) featuring checkered embroidery & elephant motif in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 30,
-    "thumbUrl": "/designs/thumbs/sreestar-royal-blue-elephant-checkered-bridal-blouse-d-0030.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-royal-blue-elephant-checkered-bridal-blouse-d-0030.webp",
+    "refCode": "SS-BRD-006",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -922,12 +1042,16 @@
     "aspectRatio": 1.0,
     "imageUrl": "/designs/sreestar-magenta-puff-turquoise-ornate-cuff-blouse-d-0031.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoOAA4AA4BaJagCdAECuj7MCzzoAM4CPW4K2r6jrfXy0N5oqtQDd8dRKHPQr46bcijT9dNOtCnhWbW0cx1UUnVSN6u54zgbl1F/SbPT+AA=",
-    "description": "Handcrafted magenta puff turquoise ornate cuff blouse featuring 90s silk puff & floral brocade cuff in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Magenta Puff Turquoise Ornate Cuff Blouse (SS-BLS-016) featuring 90s silk puff & floral brocade cuff in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": false,
     "isTrending": true,
     "sortOrder": 31,
-    "thumbUrl": "/designs/thumbs/sreestar-magenta-puff-turquoise-ornate-cuff-blouse-d-0031.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-magenta-puff-turquoise-ornate-cuff-blouse-d-0031.webp",
+    "refCode": "SS-BLS-016",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -952,27 +1076,31 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-olive-lime-turquoise-leaf-cluster-blouse-d-0032.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoKAA4AA4BaJbACdH8AFayJgAD8VYxAQectxS2fti9rH15t5QDsCuXzm8dsnotIAAA=",
-    "description": "Handcrafted olive lime turquoise leaf cluster blouse featuring turquoise & gold leaf cluster sleeve in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Olive Lime Turquoise Leaf Cluster Blouse (SS-GRD-006) featuring turquoise & gold leaf cluster sleeve in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 32,
-    "thumbUrl": "/designs/thumbs/sreestar-olive-lime-turquoise-leaf-cluster-blouse-d-0032.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-olive-lime-turquoise-leaf-cluster-blouse-d-0032.webp",
+    "refCode": "SS-GRD-006",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
     "_id": "design-0033",
     "designCode": "D-0033",
-    "title": "Emerald Red Diagonal Floral Zardosi Bridal Blouse",
+    "title": "Emerald Red Diagonal Floral Embroidery Bridal Blouse",
     "slug": {
       "_type": "slug",
-      "current": "d-0033-emerald-red-diagonal-floral-zardosi-bridal-blouse"
+      "current": "d-0033-emerald-red-diagonal-floral-embroidery-bridal-blouse"
     },
     "categoryName": "Bridal Blouses",
     "color": "Green & Emerald",
     "colorHex": "#1B6E3A",
-    "designStyle": "Maggam & Zardosi",
-    "workType": "Diagonal Red & Gold Zardosi Vines",
+    "designStyle": "Aari Work",
+    "workType": "Diagonal Red & Gold Embroidery Vines",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -980,14 +1108,18 @@
     "width": 431,
     "height": 960,
     "aspectRatio": 0.449,
-    "imageUrl": "/designs/sreestar-emerald-red-diagonal-floral-zardosi-bridal-blouse-d-0033.webp",
+    "imageUrl": "/designs/sreestar-emerald-red-diagonal-floral-embroidery-bridal-blouse-d-0033.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoGAA4AA4BaJbACdAD0oTm6uAD+mWY0dc4QHQ5LoBnQ8ReQaXWReyAob7cK4OdVU9wDQdTr3w9wAdoeLrrZma7xOIAAAA==",
-    "description": "Handcrafted emerald red diagonal floral zardosi bridal blouse featuring diagonal red & gold zardosi vines in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Emerald Red Diagonal Floral Embroidery Bridal Blouse (SS-BRD-007) featuring diagonal red & gold embroidery vines in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": false,
     "isTrending": true,
     "sortOrder": 33,
-    "thumbUrl": "/designs/thumbs/sreestar-emerald-red-diagonal-floral-zardosi-bridal-blouse-d-0033.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-emerald-red-diagonal-floral-embroidery-bridal-blouse-d-0033.webp",
+    "refCode": "SS-BRD-007",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1012,21 +1144,25 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-maroon-peach-navy-checkered-bridal-trio-d-0034.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoOAAsAA4BaJbACdAC4HJJf+AD0UyT+HyxOLRV95AzCl///dS5MGKE7TpaJUbDDn3UsekuHuCu/ySVgpPtzxehdpLgAAA==",
-    "description": "Handcrafted maroon, peach & navy checkered bridal trio featuring traditional checkered beadwork sleeves in red & maroon. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Maroon, Peach & Navy Checkered Bridal Trio (SS-BRD-008) featuring traditional checkered beadwork sleeves in red & maroon. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 34,
-    "thumbUrl": "/designs/thumbs/sreestar-maroon-peach-navy-checkered-bridal-trio-d-0034.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-maroon-peach-navy-checkered-bridal-trio-d-0034.webp",
+    "refCode": "SS-BRD-008",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
     "_id": "design-0035",
     "designCode": "D-0035",
-    "title": "Teal & Magenta Twin Checkered Maggam Blouses",
+    "title": "Teal & Magenta Twin Checkered Aari Blouses",
     "slug": {
       "_type": "slug",
-      "current": "d-0035-teal-magenta-twin-checkered-maggam-blouses"
+      "current": "d-0035-teal-magenta-twin-checkered-aari-blouses"
     },
     "categoryName": "Grand Blouses",
     "color": "Blue & Peacock",
@@ -1040,14 +1176,18 @@
     "width": 960,
     "height": 720,
     "aspectRatio": 1.333,
-    "imageUrl": "/designs/sreestar-teal-magenta-twin-checkered-maggam-blouses-d-0035.webp",
+    "imageUrl": "/designs/sreestar-teal-magenta-twin-checkered-aari-blouses-d-0035.webp",
     "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACQAQCdASoOAAsAA4BaJbACdABzAAAA/HEvrdHvsiJUrMLVGEXg0f/HTxAPgMtizIfaeu3uJFjB8Q2uk5n+AWKAAAA=",
-    "description": "Handcrafted teal & magenta twin checkered maggam blouses featuring matching checkered bead & threadwork in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Teal & Magenta Twin Checkered Aari Blouses (SS-GRD-007) featuring matching checkered bead & threadwork in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 35,
-    "thumbUrl": "/designs/thumbs/sreestar-teal-magenta-twin-checkered-maggam-blouses-d-0035.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-teal-magenta-twin-checkered-aari-blouses-d-0035.webp",
+    "refCode": "SS-GRD-007",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1061,7 +1201,7 @@
     "categoryName": "Designer Blouses",
     "color": "Green & Emerald",
     "colorHex": "#1B6E3A",
-    "designStyle": "Minimal & Piping",
+    "designStyle": "Everyday Cut & Piping",
     "workType": "Braided Silk Dori & Contrast Brocade",
     "fabricOptions": [
       "Raw Silk",
@@ -1072,12 +1212,16 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-lime-teal-brocade-braided-dori-blouse-d-0036.webp",
     "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoOAAsAA4BaJbACdAEGPL28AAD3nZw7F2summyxGIakWnTTxQI0+yrfdnJXXDvvkO1jfyz3E3xlaCAAAAA=",
-    "description": "Handcrafted lime & teal brocade braided dori blouse featuring braided silk dori & contrast brocade in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Lime & Teal Brocade Braided Dori Blouse (SS-BLS-017) featuring braided silk dori & contrast brocade in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 36,
-    "thumbUrl": "/designs/thumbs/sreestar-lime-teal-brocade-braided-dori-blouse-d-0036.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-lime-teal-brocade-braided-dori-blouse-d-0036.webp",
+    "refCode": "SS-BLS-017",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1092,7 +1236,7 @@
     "color": "Green & Emerald",
     "colorHex": "#1B6E3A",
     "designStyle": "Checkered & Lattice",
-    "workType": "Pastel Pink-Gold Checkered Maggam",
+    "workType": "Pastel Pink-Gold Checkered Aari",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -1102,12 +1246,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-mint-turquoise-pink-checkered-bridal-blouse-d-0037.webp",
     "blurDataURL": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACQAQCdASoKAA4AA4BaJbACdAB4giAA+PWUtCqtTSCCJhg5y6dCwnXXIqpA+KnAS8hAAA==",
-    "description": "Handcrafted mint turquoise pink checkered bridal blouse featuring pastel pink-gold checkered maggam in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Mint Turquoise Pink Checkered Bridal Blouse (SS-BRD-009) featuring pastel pink-gold checkered aari in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 37,
-    "thumbUrl": "/designs/thumbs/sreestar-mint-turquoise-pink-checkered-bridal-blouse-d-0037.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-mint-turquoise-pink-checkered-bridal-blouse-d-0037.webp",
+    "refCode": "SS-BRD-009",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1132,12 +1280,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-rani-pink-gold-checkered-latkan-bridal-blouse-d-0038.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAQAgCdASoKAA4AA4BaJbACdADhQGk/EOMAAPxzG6LHypQHziet6obLyo1tOCIos1y3X9qpm9/NXXAA",
-    "description": "Handcrafted rani pink gold checkered latkan bridal blouse featuring gold checkered zari & silk tassels in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Rani Pink Gold Checkered Latkan Bridal Blouse (SS-BRD-010) featuring gold checkered zari & silk tassels in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 38,
-    "thumbUrl": "/designs/thumbs/sreestar-rani-pink-gold-checkered-latkan-bridal-blouse-d-0038.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-rani-pink-gold-checkered-latkan-bridal-blouse-d-0038.webp",
+    "refCode": "SS-BRD-010",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1162,12 +1314,16 @@
     "aspectRatio": 1.247,
     "imageUrl": "/designs/sreestar-coral-peach-sheer-turquoise-floral-back-blouse-d-0039.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoOAAsAA4BaJbACdAC3Z9lqRaAA8kJUcB173HIloNma05gctcHfbGrzytIh9Xt5zaBJPjXyus8AAA==",
-    "description": "Handcrafted coral peach sheer turquoise floral back blouse featuring illusion sheer back & 3d aqua florals in orange & peach. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Coral Peach Sheer Turquoise Floral Back Blouse (SS-EMB-004) featuring illusion sheer back & 3d aqua florals in orange & peach. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 39,
-    "thumbUrl": "/designs/thumbs/sreestar-coral-peach-sheer-turquoise-floral-back-blouse-d-0039.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-coral-peach-sheer-turquoise-floral-back-blouse-d-0039.webp",
+    "refCode": "SS-EMB-004",
+    "serviceCategory": "Embroidery",
+    "serviceSlug": "/services/embroidery/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1192,12 +1348,16 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-antique-bronze-magenta-checkered-bridal-blouse-d-0040.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACQAQCdASoOAAsAA4BaJZACdADoxsAA/jEKKnHHVSd7Wx+81Dpo3VbIMS/rA3Mp45RZIp/26VorKxQAAAA=",
-    "description": "Handcrafted antique bronze magenta checkered bridal blouse featuring dense gold & magenta diamond grid in brown & neutral. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Antique Bronze Magenta Checkered Bridal Blouse (SS-BRD-011) featuring dense gold & magenta diamond grid in brown & neutral. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 40,
-    "thumbUrl": "/designs/thumbs/sreestar-antique-bronze-magenta-checkered-bridal-blouse-d-0040.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-antique-bronze-magenta-checkered-bridal-blouse-d-0040.webp",
+    "refCode": "SS-BRD-011",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1222,12 +1382,16 @@
     "aspectRatio": 1.0,
     "imageUrl": "/designs/sreestar-teal-maroon-petal-bead-line-sleeve-blouse-d-0041.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoOAA4AA4BaJbAC7ADIQNQAAMkJhFdzP4aGDUzoLgxE+LWx2XVDpJMU2qEEz4q3xt9u8cZif+5jBUG+sMVUEyUa41AAAA==",
-    "description": "Handcrafted teal maroon petal & bead line sleeve blouse featuring maroon petal motif & diagonal beads in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Teal Maroon Petal & Bead Line Sleeve Blouse (SS-EMB-005) featuring maroon petal motif & diagonal beads in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 41,
-    "thumbUrl": "/designs/thumbs/sreestar-teal-maroon-petal-bead-line-sleeve-blouse-d-0041.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-teal-maroon-petal-bead-line-sleeve-blouse-d-0041.webp",
+    "refCode": "SS-EMB-005",
+    "serviceCategory": "Embroidery",
+    "serviceSlug": "/services/embroidery/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1252,12 +1416,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-pistachio-lime-pot-cutout-navy-border-blouse-d-0042.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoKAA4AA4BaJZgCdADdawGOwADNdFEBSzT7wN4T64dRLzvfUvXHiWY4cCh+k5BnIi12IAAA",
-    "description": "Handcrafted pistachio lime pot cutout navy border blouse featuring pot keyhole back & navy zari border in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Pistachio Lime Pot Cutout Navy Border Blouse (SS-BLS-018) featuring pot keyhole back & navy zari border in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 42,
-    "thumbUrl": "/designs/thumbs/sreestar-pistachio-lime-pot-cutout-navy-border-blouse-d-0042.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-pistachio-lime-pot-cutout-navy-border-blouse-d-0042.webp",
+    "refCode": "SS-BLS-018",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1271,7 +1439,7 @@
     "categoryName": "Designer Blouses",
     "color": "Blue & Peacock",
     "colorHex": "#146EB4",
-    "designStyle": "Minimal & Piping",
+    "designStyle": "Everyday Cut & Piping",
     "workType": "Fine Gold Border & Scattered Butti",
     "fabricOptions": [
       "Raw Silk",
@@ -1282,12 +1450,16 @@
     "aspectRatio": 1.912,
     "imageUrl": "/designs/sreestar-teal-gold-butti-contrast-border-blouse-d-0043.webp",
     "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoOAAcAA4BaJbACdDBSwWgb1yQAAP5eSObs3kPsjwnZSemd6afq/+GZmfLXPVURqB86dwnvh9xv4P3FCrw+zdn48/QH62e/7P/1+/gA",
-    "description": "Handcrafted teal gold butti contrast border blouse featuring fine gold border & scattered butti in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Teal Gold Butti Contrast Border Blouse (SS-BLS-019) featuring fine gold border & scattered butti in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 43,
-    "thumbUrl": "/designs/thumbs/sreestar-teal-gold-butti-contrast-border-blouse-d-0043.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-teal-gold-butti-contrast-border-blouse-d-0043.webp",
+    "refCode": "SS-BLS-019",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1312,27 +1484,31 @@
     "aspectRatio": 1.33,
     "imageUrl": "/designs/sreestar-peacock-teal-coral-french-knot-sleeve-blouse-d-0044.webp",
     "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABQAgCdASoOAAsAA4BaJZACdH8AGEv1dPWVBSAA/mxNNlZCv/MRK/NG+b7cE/gPaNVY5LuXQ7vATB3NO3CoDrp/7o5L2Vp/9YVuvTrgAAA=",
-    "description": "Handcrafted peacock teal coral french knot grand blouse featuring dense coral & gold french knot sleeve in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Peacock Teal Coral French Knot Grand Blouse (SS-GRD-008) featuring dense coral & gold french knot sleeve in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 44,
-    "thumbUrl": "/designs/thumbs/sreestar-peacock-teal-coral-french-knot-sleeve-blouse-d-0044.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-peacock-teal-coral-french-knot-sleeve-blouse-d-0044.webp",
+    "refCode": "SS-GRD-008",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
     "_id": "design-0045",
     "designCode": "D-0045",
-    "title": "Rose Crimson Cream Floral Zardosi Bridal Blouse",
+    "title": "Rose Crimson Cream Floral Embroidery Bridal Blouse",
     "slug": {
       "_type": "slug",
-      "current": "d-0045-rose-crimson-cream-floral-zardosi-bridal-blouse"
+      "current": "d-0045-rose-crimson-cream-floral-embroidery-bridal-blouse"
     },
     "categoryName": "Bridal Blouses",
     "color": "Red & Maroon",
     "colorHex": "#8E1B2A",
     "designStyle": "Floral & Vine",
-    "workType": "Ivory & Gold Floral Zardosi Sleeves",
+    "workType": "Ivory & Gold Floral Embroidery Sleeves",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -1340,29 +1516,33 @@
     "width": 720,
     "height": 960,
     "aspectRatio": 0.75,
-    "imageUrl": "/designs/sreestar-rose-crimson-cream-floral-zardosi-bridal-blouse-d-0045.webp",
+    "imageUrl": "/designs/sreestar-rose-crimson-cream-floral-embroidery-bridal-blouse-d-0045.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoKAA4AA4BaJbACdAEegGmAAP6p4AQJAvF6W1w+sQKX3Y5CzorMinozl40Uyv5ZuPe5z3qmRPXAAA==",
-    "description": "Handcrafted rose crimson cream floral zardosi bridal blouse featuring ivory & gold floral zardosi sleeves in red & maroon. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Rose Crimson Cream Floral Embroidery Bridal Blouse (SS-BRD-012) featuring ivory & gold floral embroidery sleeves in red & maroon. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 45,
-    "thumbUrl": "/designs/thumbs/sreestar-rose-crimson-cream-floral-zardosi-bridal-blouse-d-0045.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-rose-crimson-cream-floral-embroidery-bridal-blouse-d-0045.webp",
+    "refCode": "SS-BRD-012",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
     "_id": "design-0046",
     "designCode": "D-0046",
-    "title": "Hot Pink Lime Diagonal Maggam Bridal Blouse",
+    "title": "Hot Pink Lime Diagonal Aari Bridal Blouse",
     "slug": {
       "_type": "slug",
-      "current": "d-0046-hot-pink-lime-diagonal-maggam-bridal-blouse"
+      "current": "d-0046-hot-pink-lime-diagonal-aari-bridal-blouse"
     },
     "categoryName": "Bridal Blouses",
     "color": "Pink & Magenta",
     "colorHex": "#D81B60",
-    "designStyle": "Maggam & Zardosi",
-    "workType": "Lime Leaf & Gold Diagonal Maggam",
+    "designStyle": "Aari Work",
+    "workType": "Lime Leaf & Gold Diagonal Aari",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -1370,14 +1550,18 @@
     "width": 960,
     "height": 960,
     "aspectRatio": 1.0,
-    "imageUrl": "/designs/sreestar-hot-pink-lime-diagonal-maggam-bridal-blouse-d-0046.webp",
+    "imageUrl": "/designs/sreestar-hot-pink-lime-diagonal-aari-bridal-blouse-d-0046.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAQCdASoOAA4AA4BaJbACdAEVQR7AAP6XHP8GbX/hN2rVoNCxVeeeauRxMC/g/8kKqx+YzfznuQkv2lwnWItuFBSn+0QfXpL3S7iwsj+V8snK1AAAAA==",
-    "description": "Handcrafted hot pink lime diagonal maggam bridal blouse featuring lime leaf & gold diagonal maggam in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Hot Pink Lime Diagonal Aari Bridal Blouse (SS-BRD-013) featuring lime leaf & gold diagonal aari in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 46,
-    "thumbUrl": "/designs/thumbs/sreestar-hot-pink-lime-diagonal-maggam-bridal-blouse-d-0046.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-hot-pink-lime-diagonal-aari-bridal-blouse-d-0046.webp",
+    "refCode": "SS-BRD-013",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1402,12 +1586,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-forest-green-gold-floral-cuff-grand-blouse-d-0047.webp",
     "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoKAA4AA4BaJbACdAEf3bXQLcNwAP6brH9tZDisElfwaR/JOWuVYl1SgMeaRV+JU9oJ+KUX3MYUuVKoeKrq+HTR/7bIuS5AAAA=",
-    "description": "Handcrafted forest green gold floral cuff grand blouse featuring clustered antique gold floral cuff in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Forest Green Gold Floral Cuff Grand Blouse (SS-GRD-009) featuring clustered antique gold floral cuff in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 47,
-    "thumbUrl": "/designs/thumbs/sreestar-forest-green-gold-floral-cuff-grand-blouse-d-0047.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-forest-green-gold-floral-cuff-grand-blouse-d-0047.webp",
+    "refCode": "SS-GRD-009",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1432,12 +1620,16 @@
     "aspectRatio": 1.0,
     "imageUrl": "/designs/sreestar-blush-rose-sheer-net-scallop-zari-blouse-d-0048.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoOAA4AA4BaJbACdADD3862swAA/lgCKAtch0hLDazBOeLZuxd1J9IZpY7BS743uk+3mfucr5/wAA==",
-    "description": "Handcrafted blush rose sheer net scallop zari blouse featuring sheer organza sleeves & scallop zari in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Blush Rose Sheer Net Scallop Zari Blouse (SS-BLS-020) featuring sheer organza sleeves & scallop zari in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 48,
-    "thumbUrl": "/designs/thumbs/sreestar-blush-rose-sheer-net-scallop-zari-blouse-d-0048.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-blush-rose-sheer-net-scallop-zari-blouse-d-0048.webp",
+    "refCode": "SS-BLS-020",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1462,12 +1654,16 @@
     "aspectRatio": 1.0,
     "imageUrl": "/designs/sreestar-royal-plum-pearl-drop-temple-bridal-sleeve-d-0049.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoOAA4AA4BaJZgCdAEQJuEeucAA4DbmSYDjd7rTnBU8y4wx3i15/HY6U43PGhyqEhf0Kp86bdxat59juntIi7nfJY1XrbKV1wgIfQcAAAA=",
-    "description": "Handcrafted royal plum pearl drop temple bridal sleeve featuring temple zari & pearl drop bridal cuff in purple & violet. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Royal Plum Pearl Drop Temple Bridal Sleeve (SS-BRD-014) featuring temple zari & pearl drop bridal cuff in purple & violet. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 49,
-    "thumbUrl": "/designs/thumbs/sreestar-royal-plum-pearl-drop-temple-bridal-sleeve-d-0049.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-royal-plum-pearl-drop-temple-bridal-sleeve-d-0049.webp",
+    "refCode": "SS-BRD-014",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1492,12 +1688,16 @@
     "aspectRatio": 2.222,
     "imageUrl": "/designs/sreestar-emerald-red-floral-diagonal-bead-sleeve-d-0050.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAwAgCdASoOAAYAA4BaJagCdAEPh3tO1xZcAADib4Gf0/vsHBJEzHW9KJnhYxG1puzFqzv8bgq8pBwZ8wCoAoAA",
-    "description": "Handcrafted emerald red floral diagonal bead sleeve featuring crimson floral & bead diagonal sleeve in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Emerald Red Floral Diagonal Bead Sleeve (SS-EMB-006) featuring crimson floral & bead diagonal sleeve in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 50,
-    "thumbUrl": "/designs/thumbs/sreestar-emerald-red-floral-diagonal-bead-sleeve-d-0050.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-emerald-red-floral-diagonal-bead-sleeve-d-0050.webp",
+    "refCode": "SS-EMB-006",
+    "serviceCategory": "Embroidery",
+    "serviceSlug": "/services/embroidery/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1522,12 +1722,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-deep-violet-pearl-butti-pleated-puff-blouse-d-0051.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoKAA4AA4BaJagCdAD6uhfKoAD7GZUL2Tl7514rNUayEnpSgCJx9pSkvb80LFHrh2ZDqzS1UzBuxSEcEVorKYOAAAA=",
-    "description": "Handcrafted deep violet pearl butti pleated puff blouse featuring 90s pleated puff & pearl cluster butti in purple & violet. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Deep Violet Pearl Butti Pleated Puff Blouse (SS-BLS-021) featuring 90s pleated puff & pearl cluster butti in purple & violet. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 51,
-    "thumbUrl": "/designs/thumbs/sreestar-deep-violet-pearl-butti-pleated-puff-blouse-d-0051.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-deep-violet-pearl-butti-pleated-puff-blouse-d-0051.webp",
+    "refCode": "SS-BLS-021",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1552,12 +1756,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-turquoise-teal-gold-scallop-butti-blouse-d-0052.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAQCdASoKAA4AA4BaJbACdACPYrIoAP6G/smEC3d4BGbQqPdQYND5rv3WHtDgZ+v459Gi6v8qdXKGORsuOfPbOZeAAA==",
-    "description": "Handcrafted turquoise teal gold scallop butti blouse featuring gold scallop border & scattered butti in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Turquoise Teal Gold Scallop Butti Blouse (SS-GRD-010) featuring gold scallop border & scattered butti in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 52,
-    "thumbUrl": "/designs/thumbs/sreestar-turquoise-teal-gold-scallop-butti-blouse-d-0052.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-turquoise-teal-gold-scallop-butti-blouse-d-0052.webp",
+    "refCode": "SS-GRD-010",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1582,12 +1790,16 @@
     "aspectRatio": 0.752,
     "imageUrl": "/designs/sreestar-peacock-blue-multicolor-floral-aari-bridal-blouse-d-0053.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoLAA4AA4BaJQBOgB8uZSyMBZAAAP6NNuhdhSwvaGmFSbauDCxPakAin4Y/DvrryUU+i7fz+CFo2EYMCHTn6LuGtDBxoXX24OAAAA==",
-    "description": "Handcrafted peacock blue multicolor floral aari bridal blouse featuring vibrant floral aari & orange tassels in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Peacock Blue Multicolor Floral Aari Bridal Blouse (SS-BRD-015) featuring vibrant floral aari & orange tassels in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 53,
-    "thumbUrl": "/designs/thumbs/sreestar-peacock-blue-multicolor-floral-aari-bridal-blouse-d-0053.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-peacock-blue-multicolor-floral-aari-bridal-blouse-d-0053.webp",
+    "refCode": "SS-BRD-015",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1601,7 +1813,7 @@
     "categoryName": "Frocks & Lehengas",
     "color": "Blue & Peacock",
     "colorHex": "#146EB4",
-    "designStyle": "Minimal & Piping",
+    "designStyle": "Everyday Cut & Piping",
     "workType": "Custom Kids Pattu Pavadai & Blouse",
     "fabricOptions": [
       "Pure Tissue Silk",
@@ -1612,12 +1824,16 @@
     "aspectRatio": 2.217,
     "imageUrl": "/designs/sreestar-sky-blue-blush-pink-pattu-pavadai-set-d-0054.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoOAAYAA4BaJYwCw7ECuivWYAD3SOjfhEWLdWX3ctlJePPjr5xinxkrMplwDWAA",
-    "description": "Handcrafted sky blue & blush pink pattu pavadai set featuring custom kids pattu pavadai & blouse in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Sky Blue & Blush Pink Pattu Pavadai Set (SS-LEH-001) featuring custom kids pattu pavadai & blouse in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 54,
-    "thumbUrl": "/designs/thumbs/sreestar-sky-blue-blush-pink-pattu-pavadai-set-d-0054.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-sky-blue-blush-pink-pattu-pavadai-set-d-0054.webp",
+    "refCode": "SS-LEH-001",
+    "serviceCategory": "Lehenga",
+    "serviceSlug": "/services/lehenga-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1631,7 +1847,7 @@
     "categoryName": "Sleeve Designs",
     "color": "Pink & Magenta",
     "colorHex": "#D81B60",
-    "designStyle": "Maggam & Zardosi",
+    "designStyle": "Aari Work",
     "workType": "Antique Gold Bead Leaf Spray Cuff",
     "fabricOptions": [
       "Pure Raw Silk",
@@ -1642,12 +1858,16 @@
     "aspectRatio": 1.0,
     "imageUrl": "/designs/sreestar-rani-pink-gold-bead-leaf-spray-sleeve-d-0055.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACQAQCdASoOAA4AA4BaJbACdACdZAQA/n3ZDmPPFpgqLLQe4tpy/V8VEru1pv9f+TCfdSEp+5mImxgBvYAAAA==",
-    "description": "Handcrafted rani pink gold bead leaf spray sleeve featuring antique gold bead leaf spray cuff in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Rani Pink Gold Bead Leaf Spray Sleeve (SS-AAR-002) featuring antique gold bead leaf spray cuff in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 55,
-    "thumbUrl": "/designs/thumbs/sreestar-rani-pink-gold-bead-leaf-spray-sleeve-d-0055.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-rani-pink-gold-bead-leaf-spray-sleeve-d-0055.webp",
+    "refCode": "SS-AAR-002",
+    "serviceCategory": "Aari",
+    "serviceSlug": "/services/aari-work/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1672,27 +1892,31 @@
     "aspectRatio": 0.45,
     "imageUrl": "/designs/sreestar-turquoise-geometric-cutout-maroon-contrast-blouse-d-0056.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoGAA4AA4BaJaACdAEOaLehPjwA/mZlF+JxvAM/CAP+q9qrG/8lD41Zfw/X9dnCmAJygMcTK5d8AAAA",
-    "description": "Handcrafted turquoise geometric cutout back neck blouse featuring multi-window geometric cutout back in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Turquoise Geometric Cutout Back Neck Blouse (SS-BLS-022) featuring multi-window geometric cutout back in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 56,
-    "thumbUrl": "/designs/thumbs/sreestar-turquoise-geometric-cutout-maroon-contrast-blouse-d-0056.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-turquoise-geometric-cutout-maroon-contrast-blouse-d-0056.webp",
+    "refCode": "SS-BLS-022",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
     "_id": "design-0057",
     "designCode": "D-0057",
-    "title": "Turquoise & Mint Floral Zardosi Bridal Blouse",
+    "title": "Turquoise & Mint Floral Embroidery Bridal Blouse",
     "slug": {
       "_type": "slug",
-      "current": "d-0057-turquoise-mint-floral-zardosi-bridal-blouse"
+      "current": "d-0057-turquoise-mint-floral-embroidery-bridal-blouse"
     },
     "categoryName": "Bridal Blouses",
     "color": "Blue & Peacock",
     "colorHex": "#146EB4",
-    "designStyle": "Maggam & Zardosi",
-    "workType": "Pastel Mint Cuff & Floral Zardosi",
+    "designStyle": "Aari Work",
+    "workType": "Pastel Mint Cuff & Floral Embroidery",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -1700,14 +1924,18 @@
     "width": 960,
     "height": 720,
     "aspectRatio": 1.333,
-    "imageUrl": "/designs/sreestar-turquoise-mint-floral-zardosi-bridal-blouse-d-0057.webp",
+    "imageUrl": "/designs/sreestar-turquoise-mint-floral-embroidery-bridal-blouse-d-0057.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABwAgCdASoOAAsAA4BaJbACdH8D2RgPTxJGhGQAAP3vVkPVCKq/O4qxMKsp3a61mgJAB9huRWQ0Dd8ga5MdnUnLkr8F7NjnVJnLqHcaFfix63/HxNhbgAAA",
-    "description": "Handcrafted turquoise & mint floral zardosi bridal blouse featuring pastel mint cuff & floral zardosi in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Turquoise & Mint Floral Embroidery Bridal Blouse (SS-BRD-016) featuring pastel mint cuff & floral embroidery in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 57,
-    "thumbUrl": "/designs/thumbs/sreestar-turquoise-mint-floral-zardosi-bridal-blouse-d-0057.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-turquoise-mint-floral-embroidery-bridal-blouse-d-0057.webp",
+    "refCode": "SS-BRD-016",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1721,7 +1949,7 @@
     "categoryName": "Bridal Blouses",
     "color": "Pink & Magenta",
     "colorHex": "#D81B60",
-    "designStyle": "Maggam & Zardosi",
+    "designStyle": "Aari Work",
     "workType": "Matching Waist Belt & Bow Tassels",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
@@ -1732,12 +1960,16 @@
     "aspectRatio": 1.0,
     "imageUrl": "/designs/sreestar-rani-pink-belted-bridal-bow-latkan-blouse-d-0058.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAABwAgCdASoOAA4AA4BaJbACdAEedqHfIOga6VAAAP7TlDNjnQr4pEN+yF9V7zyLMB09Pf79yWs/xPoxIosa+3zKE57v4PU8o8nWTRNAZRiwAA==",
-    "description": "Handcrafted rani pink belted bridal bow latkan blouse featuring matching waist belt & bow tassels in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Rani Pink Belted Bridal Bow Latkan Blouse (SS-BRD-017) featuring matching waist belt & bow tassels in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 58,
-    "thumbUrl": "/designs/thumbs/sreestar-rani-pink-belted-bridal-bow-latkan-blouse-d-0058.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-rani-pink-belted-bridal-bow-latkan-blouse-d-0058.webp",
+    "refCode": "SS-BRD-017",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1762,12 +1994,16 @@
     "aspectRatio": 0.752,
     "imageUrl": "/designs/sreestar-hot-pink-short-puff-embroidered-belt-blouse-d-0059.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoLAA4AA4BaJbACdADda1JkgAD+mExqFpR8FHE22g7FjSi7CBV0F6wyYT2ky//hIfsjGttkGi3fKnNWKsrzcMQQAAA=",
-    "description": "Handcrafted hot pink short puff & embroidered belt blouse featuring short 90s puff with matching hip belt in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Hot Pink Short Puff & Embroidered Belt Blouse (SS-BLS-023) featuring short 90s puff with matching hip belt in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 59,
-    "thumbUrl": "/designs/thumbs/sreestar-hot-pink-short-puff-embroidered-belt-blouse-d-0059.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-hot-pink-short-puff-embroidered-belt-blouse-d-0059.webp",
+    "refCode": "SS-BLS-023",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1792,27 +2028,31 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-rani-magenta-peacock-blue-floral-designer-blouse-d-0060.webp",
     "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoKAA4AA4BaJbACdADc6nzNgAAA/msNnJWgsjCYfImpNcTImtTwdYn9hkdw0uX+1Za9epcpjIfy6RxwAAA=",
-    "description": "Handcrafted rani magenta peacock blue floral blouse featuring contrast peacock blue shoulder florals in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Rani Magenta Peacock Blue Floral Blouse (SS-EMB-007) featuring contrast peacock blue shoulder florals in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 60,
-    "thumbUrl": "/designs/thumbs/sreestar-rani-magenta-peacock-blue-floral-designer-blouse-d-0060.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-rani-magenta-peacock-blue-floral-designer-blouse-d-0060.webp",
+    "refCode": "SS-EMB-007",
+    "serviceCategory": "Embroidery",
+    "serviceSlug": "/services/embroidery/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
     "_id": "design-0061",
     "designCode": "D-0061",
-    "title": "Royal Purple & Gold Full Zardosi Bridal Blouse",
+    "title": "Royal Purple & Gold Full Embroidery Bridal Blouse",
     "slug": {
       "_type": "slug",
-      "current": "d-0061-royal-purple-gold-bridal-pearl-zardosi-blouse"
+      "current": "d-0061-royal-purple-gold-bridal-pearl-embroidery-blouse"
     },
     "categoryName": "Bridal Blouses",
     "color": "Gold & Yellow",
     "colorHex": "#D4A017",
     "designStyle": "Peacock & Temple",
-    "workType": "Full-Coverage Gold Zardosi & Pearls",
+    "workType": "Full-Coverage Gold Embroidery & Pearls",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -1820,14 +2060,18 @@
     "width": 720,
     "height": 960,
     "aspectRatio": 0.75,
-    "imageUrl": "/designs/sreestar-royal-purple-gold-bridal-pearl-zardosi-blouse-d-0061.webp",
+    "imageUrl": "/designs/sreestar-royal-purple-gold-bridal-pearl-embroidery-blouse-d-0061.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoKAA4AA4BaJQBOgBwwxqZebgAA+RFHBC0c+hYccydq/23mAA+5G5uzBlAoGQOzJl1Mpehro+BTKBYJ5W3RQ0/MAAA=",
-    "description": "Handcrafted royal purple & gold full zardosi bridal blouse featuring full-coverage gold zardosi & pearls in gold & yellow. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Royal Purple & Gold Full Embroidery Bridal Blouse (SS-BRD-018) featuring full-coverage gold embroidery & pearls in gold & yellow. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 61,
-    "thumbUrl": "/designs/thumbs/sreestar-royal-purple-gold-bridal-pearl-zardosi-blouse-d-0061.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-royal-purple-gold-bridal-pearl-embroidery-blouse-d-0061.webp",
+    "refCode": "SS-BRD-018",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1852,12 +2096,16 @@
     "aspectRatio": 0.752,
     "imageUrl": "/designs/sreestar-coral-pink-turquoise-lotus-checkered-blouse-d-0062.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAwAgCdASoLAA4AA4BaJbACdAEU+KdDPq7oAAD+yXadpyWzvcVQDd+iDBb9Ae7IOVn6vWJvQ+r3/V/15LEPbB5p9F8+i8ReO92DlgAA",
-    "description": "Handcrafted coral pink turquoise lotus checkered blouse featuring turquoise lotus & checkered sleeves in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Coral Pink Turquoise Lotus Checkered Blouse (SS-GRD-011) featuring turquoise lotus & checkered sleeves in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 62,
-    "thumbUrl": "/designs/thumbs/sreestar-coral-pink-turquoise-lotus-checkered-blouse-d-0062.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-coral-pink-turquoise-lotus-checkered-blouse-d-0062.webp",
+    "refCode": "SS-GRD-011",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1872,7 +2120,7 @@
     "color": "Blue & Peacock",
     "colorHex": "#146EB4",
     "designStyle": "Floral & Vine",
-    "workType": "Scallop Border & Multicolor Maggam",
+    "workType": "Scallop Border & Multicolor Aari",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -1882,12 +2130,16 @@
     "aspectRatio": 0.752,
     "imageUrl": "/designs/sreestar-peacock-blue-multicolor-scallop-bridal-blouse-d-0063.webp",
     "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoLAA4AA4BaJZACdAEVzi9ZvLtLAAD8tNpKWPg5GbmrVD4GcGkvQ023A6k+pnir2IUn73xA5d0X/OplWjhy8jrbt8AnCSUpWivP4AAA",
-    "description": "Handcrafted peacock blue multicolor scallop bridal blouse featuring scallop border & multicolor maggam in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Peacock Blue Multicolor Scallop Bridal Blouse (SS-BRD-019) featuring scallop border & multicolor aari in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 63,
-    "thumbUrl": "/designs/thumbs/sreestar-peacock-blue-multicolor-scallop-bridal-blouse-d-0063.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-peacock-blue-multicolor-scallop-bridal-blouse-d-0063.webp",
+    "refCode": "SS-BRD-019",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1912,12 +2164,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-rose-pink-puff-aqua-peacock-cuff-blouse-d-0064.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoKAA4AA4BaJaACdAEDoXnf67MgAO99MGR5k4sEcBCJ9PtYIusyeglzQvjqpo9KYrZb5NNWSLjrMkgA",
-    "description": "Handcrafted rose pink puff & aqua peacock cuff blouse featuring 90s puff with aqua peacock motif cuff in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Rose Pink Puff & Aqua Peacock Cuff Blouse (SS-BLS-024) featuring 90s puff with aqua peacock motif cuff in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": false,
     "isTrending": true,
     "sortOrder": 64,
-    "thumbUrl": "/designs/thumbs/sreestar-rose-pink-puff-aqua-peacock-cuff-blouse-d-0064.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-rose-pink-puff-aqua-peacock-cuff-blouse-d-0064.webp",
+    "refCode": "SS-BLS-024",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1931,8 +2187,8 @@
     "categoryName": "Bridal Blouses",
     "color": "Green & Emerald",
     "colorHex": "#1B6E3A",
-    "designStyle": "Maggam & Zardosi",
-    "workType": "Coral Scallop Zardosi on Mint Silk",
+    "designStyle": "Aari Work",
+    "workType": "Coral Scallop Embroidery on Mint Silk",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -1942,12 +2198,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-mint-sage-coral-scallop-bridal-blouse-d-0065.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoKAA4AA4BaJbACdAEfPktAAPyyOQEIcaKsXuvSUXE7mOqP47HjPdo9AWQLIAAA",
-    "description": "Handcrafted mint sage & coral scallop bridal blouse featuring coral scallop zardosi on mint silk in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Mint Sage & Coral Scallop Bridal Blouse (SS-BRD-020) featuring coral scallop embroidery on mint silk in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 65,
-    "thumbUrl": "/designs/thumbs/sreestar-mint-sage-coral-scallop-bridal-blouse-d-0065.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-mint-sage-coral-scallop-bridal-blouse-d-0065.webp",
+    "refCode": "SS-BRD-020",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -1972,12 +2232,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-rani-pink-puff-navy-beaded-cuff-blouse-d-0066.webp",
     "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoKAA4AA4BaJbACdAEe4bWY9A5wAP7kTSLpH5xLmb/DMOIvYZ42QES5nGBTqiPDEdDtd5/Z8TX/F7DnYB58BjGArz+jJDyywHbfAAAA",
-    "description": "Handcrafted rani pink puff & navy beaded cuff blouse featuring pleated pink puff & heavy navy cuff in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Rani Pink Puff & Navy Beaded Cuff Blouse (SS-BLS-025) featuring pleated pink puff & heavy navy cuff in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 66,
-    "thumbUrl": "/designs/thumbs/sreestar-rani-pink-puff-navy-beaded-cuff-blouse-d-0066.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-rani-pink-puff-navy-beaded-cuff-blouse-d-0066.webp",
+    "refCode": "SS-BLS-025",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2002,12 +2266,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-magenta-olive-puff-kundan-medallion-blouse-d-0067.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACQAQCdASoKAA4AA4BaJbACdADXdwAA/KBGRGO0HfuVf+8hWaSXDnTaBDC9XmGRp0MWs3oH5jOjG0RCsQAAAA==",
-    "description": "Handcrafted magenta & olive puff kundan medallion blouse featuring dual-tone puff & kundan medallion cuff in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Magenta & Olive Puff Kundan Medallion Blouse (SS-BLS-026) featuring dual-tone puff & kundan medallion cuff in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 67,
-    "thumbUrl": "/designs/thumbs/sreestar-magenta-olive-puff-kundan-medallion-blouse-d-0067.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-magenta-olive-puff-kundan-medallion-blouse-d-0067.webp",
+    "refCode": "SS-BLS-026",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2021,7 +2289,7 @@
     "categoryName": "Bridal Blouses",
     "color": "Purple & Violet",
     "colorHex": "#5E2380",
-    "designStyle": "Maggam & Zardosi",
+    "designStyle": "Aari Work",
     "workType": "Dense Gold Bead Lines & Temple Cuff",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
@@ -2032,12 +2300,16 @@
     "aspectRatio": 0.474,
     "imageUrl": "/designs/sreestar-royal-plum-gold-bead-line-bridal-sleeve-d-0068.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAwAgCdASoHAA4AA4BaJYwCxC8AE5fWheMHgAD+th/ooo4z2lFeUZ0wpEcCTFPwHWoLfWrXY+uVUDo+MHiIAAAA",
-    "description": "Handcrafted royal plum gold bead line bridal sleeve featuring dense gold bead lines & temple cuff in purple & violet. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Royal Plum Gold Bead Line Bridal Sleeve (SS-BRD-021) featuring dense gold bead lines & temple cuff in purple & violet. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 68,
-    "thumbUrl": "/designs/thumbs/sreestar-royal-plum-gold-bead-line-bridal-sleeve-d-0068.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-royal-plum-gold-bead-line-bridal-sleeve-d-0068.webp",
+    "refCode": "SS-BRD-021",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "needs_owner_verification"
   },
   {
     "_type": "design",
@@ -2062,12 +2334,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-olive-lime-magenta-scallop-back-neck-blouse-d-0069.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoKAA4AA4BaJbACdAEfXD5G8ADiK5ZmJT1Weou91XhO7ZxeYgBlCAKSrbQALSI9C5mD62+dfaXNCD0qWKrFy8+roBnSsxFVxRAAAA==",
-    "description": "Handcrafted olive lime magenta scallop back neck blouse featuring magenta scallop edge back embroidery in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Olive Lime Magenta Scallop Back Neck Blouse (SS-BLS-027) featuring magenta scallop edge back embroidery in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 69,
-    "thumbUrl": "/designs/thumbs/sreestar-olive-lime-magenta-scallop-back-neck-blouse-d-0069.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-olive-lime-magenta-scallop-back-neck-blouse-d-0069.webp",
+    "refCode": "SS-BLS-027",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2092,12 +2368,16 @@
     "aspectRatio": 1.005,
     "imageUrl": "/designs/sreestar-bubblegum-pink-aqua-diamond-lattice-blouse-d-0070.webp",
     "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoOAA4AA4BaJbACdDBOwWh9ZEzwAP39uq5dUJlg4uh6uCsuh9vGpYyEjQOFI8wiw3aqqN2/jKxxMBIi9k9f4BXZL/XhfGxWuKoBXAAA",
-    "description": "Handcrafted bubblegum pink aqua diamond lattice blouse featuring aqua diamond lattice & bow tassels in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Bubblegum Pink Aqua Diamond Lattice Blouse (SS-GRD-012) featuring aqua diamond lattice & bow tassels in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 70,
-    "thumbUrl": "/designs/thumbs/sreestar-bubblegum-pink-aqua-diamond-lattice-blouse-d-0070.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-bubblegum-pink-aqua-diamond-lattice-blouse-d-0070.webp",
+    "refCode": "SS-GRD-012",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2122,12 +2402,16 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-olive-magenta-puff-antique-brocade-blouse-d-0071.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoOAAsAA4BaJbACdADNET0dToAA+5KT3Mof0RvavWbJjNaEKecHrhY88je+pX/PctGghmOzsQkwagAA",
-    "description": "Handcrafted olive & magenta puff antique brocade blouse featuring 90s silk puff & antique gold brocade in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Olive & Magenta Puff Antique Brocade Blouse (SS-BLS-028) featuring 90s silk puff & antique gold brocade in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 71,
-    "thumbUrl": "/designs/thumbs/sreestar-olive-magenta-puff-antique-brocade-blouse-d-0071.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-olive-magenta-puff-antique-brocade-blouse-d-0071.webp",
+    "refCode": "SS-BLS-028",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2152,12 +2436,16 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-royal-indigo-puff-silver-lattice-cuff-blouse-d-0072.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAwAgCdASoOAAsAA4BaJbACsOUABMgVexiNWAD83F6qONXQxNFcfGBnELkJ3PrRCoSsoro9XtG9w0maNIil+XN8X74VN+i8PL9IQAAA",
-    "description": "Handcrafted royal indigo puff silver lattice cuff blouse featuring structured indigo puff & silver lattice in purple & violet. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Royal Indigo Puff Silver Lattice Cuff Blouse (SS-BLS-029) featuring structured indigo puff & silver lattice in purple & violet. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": false,
     "isTrending": true,
     "sortOrder": 72,
-    "thumbUrl": "/designs/thumbs/sreestar-royal-indigo-puff-silver-lattice-cuff-blouse-d-0072.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-royal-indigo-puff-silver-lattice-cuff-blouse-d-0072.webp",
+    "refCode": "SS-BLS-029",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2171,7 +2459,7 @@
     "categoryName": "Bridal Blouses",
     "color": "Orange & Peach",
     "colorHex": "#E06438",
-    "designStyle": "Maggam & Zardosi",
+    "designStyle": "Aari Work",
     "workType": "Intricate Gold Zari & Pearl Tassel Dori",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
@@ -2182,27 +2470,31 @@
     "aspectRatio": 0.8,
     "imageUrl": "/designs/sreestar-peach-coral-gold-zari-pearl-dori-blouse-d-0073.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoLAA4AA4BaJbACdAC9KeOc6ADw/tCuznTmUNaRsaBwaKuuNzUTJ/m43Un8QMO8pAA=",
-    "description": "Handcrafted peach coral gold zari & pearl dori blouse featuring intricate gold zari & pearl tassel dori in orange & peach. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Peach Coral Gold Zari & Pearl Dori Blouse (SS-BRD-022) featuring intricate gold zari & pearl tassel dori in orange & peach. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 73,
-    "thumbUrl": "/designs/thumbs/sreestar-peach-coral-gold-zari-pearl-dori-blouse-d-0073.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-peach-coral-gold-zari-pearl-dori-blouse-d-0073.webp",
+    "refCode": "SS-BRD-022",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
     "_id": "design-0074",
     "designCode": "D-0074",
-    "title": "Mustard Gold Kundan & Zardosi Bridal Blouse",
+    "title": "Mustard Gold Kundan & Embroidery Bridal Blouse",
     "slug": {
       "_type": "slug",
-      "current": "d-0074-mustard-gold-kundan-zardosi-cuff-bridal-blouse"
+      "current": "d-0074-mustard-gold-kundan-embroidery-cuff-bridal-blouse"
     },
     "categoryName": "Bridal Blouses",
     "color": "Gold & Yellow",
     "colorHex": "#D4A017",
     "designStyle": "Kundan & Stone",
-    "workType": "Heavy Kundan & Gold Zardosi Border",
+    "workType": "Heavy Kundan & Gold Embroidery Border",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -2210,14 +2502,18 @@
     "width": 720,
     "height": 960,
     "aspectRatio": 0.75,
-    "imageUrl": "/designs/sreestar-mustard-gold-kundan-zardosi-cuff-bridal-blouse-d-0074.webp",
+    "imageUrl": "/designs/sreestar-mustard-gold-kundan-embroidery-cuff-bridal-blouse-d-0074.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoKAA4AA4BaJbACdADyNkIAAPcJONjHqc6ir1Kg+k8ph5Zkdud/X05Hd9GspasUlla0AAAA",
-    "description": "Handcrafted mustard gold kundan & zardosi bridal blouse featuring heavy kundan & gold zardosi border in gold & yellow. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Mustard Gold Kundan & Embroidery Bridal Blouse (SS-BRD-023) featuring heavy kundan & gold embroidery border in gold & yellow. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": false,
     "isTrending": true,
     "sortOrder": 74,
-    "thumbUrl": "/designs/thumbs/sreestar-mustard-gold-kundan-zardosi-cuff-bridal-blouse-d-0074.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-mustard-gold-kundan-embroidery-cuff-bridal-blouse-d-0074.webp",
+    "refCode": "SS-BRD-023",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2231,7 +2527,7 @@
     "categoryName": "Sleeve Designs",
     "color": "Pink & Magenta",
     "colorHex": "#D81B60",
-    "designStyle": "Maggam & Zardosi",
+    "designStyle": "Aari Work",
     "workType": "Curved Bead Lines & Turquoise Cuff",
     "fabricOptions": [
       "Pure Raw Silk",
@@ -2242,12 +2538,16 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-coral-pink-turquoise-bead-curve-sleeve-blouse-d-0075.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACQAQCdASoOAAsAA4BaJbACdAB6A4AA/r70s8KuZPeo7rlg6Iq99Y+TtX3DWtnRbvxzHsyAAAA=",
-    "description": "Handcrafted coral pink turquoise bead curve sleeve featuring curved bead lines & turquoise cuff in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Coral Pink Turquoise Bead Curve Sleeve (SS-AAR-003) featuring curved bead lines & turquoise cuff in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 75,
-    "thumbUrl": "/designs/thumbs/sreestar-coral-pink-turquoise-bead-curve-sleeve-blouse-d-0075.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-coral-pink-turquoise-bead-curve-sleeve-blouse-d-0075.webp",
+    "refCode": "SS-AAR-003",
+    "serviceCategory": "Aari",
+    "serviceSlug": "/services/aari-work/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2261,7 +2561,7 @@
     "categoryName": "Grand Blouses",
     "color": "Gold & Yellow",
     "colorHex": "#D4A017",
-    "designStyle": "Maggam & Zardosi",
+    "designStyle": "Aari Work",
     "workType": "Gold Zari & Kundan Stone Sleeves",
     "fabricOptions": [
       "Pure Silk",
@@ -2272,12 +2572,16 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-marigold-yellow-gold-zari-stone-grand-blouse-d-0076.webp",
     "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAgCdASoOAAsAA4BaJbACdADPhFFn4qtsAAD+WAUsfLsFplXdhLvHhA/6PVCzXVI8x32V/Qr1l5GFPVm7VN8AAAA=",
-    "description": "Handcrafted marigold yellow gold zari stone grand blouse featuring gold zari & kundan stone sleeves in gold & yellow. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Marigold Yellow Gold Zari Stone Grand Blouse (SS-GRD-013) featuring gold zari & kundan stone sleeves in gold & yellow. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 76,
-    "thumbUrl": "/designs/thumbs/sreestar-marigold-yellow-gold-zari-stone-grand-blouse-d-0076.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-marigold-yellow-gold-zari-stone-grand-blouse-d-0076.webp",
+    "refCode": "SS-GRD-013",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2302,12 +2606,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-emerald-pleated-top-floral-brocade-lehenga-d-0077.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoKAA4AA4BaJbACdADcY6tt6gAAy+PTGoS8Hhy5spN80PjTH88FPqtYRPcaylEF5NiH1EvTr733VeZXBnAAAA==",
-    "description": "Handcrafted emerald pleated top & floral brocade lehenga featuring custom lehenga skirt & pleated top in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Emerald Pleated Top & Floral Brocade Lehenga (SS-LEH-002) featuring custom lehenga skirt & pleated top in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 77,
-    "thumbUrl": "/designs/thumbs/sreestar-emerald-pleated-top-floral-brocade-lehenga-d-0077.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-emerald-pleated-top-floral-brocade-lehenga-d-0077.webp",
+    "refCode": "SS-LEH-002",
+    "serviceCategory": "Lehenga",
+    "serviceSlug": "/services/lehenga-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2322,7 +2630,7 @@
     "color": "Orange & Peach",
     "colorHex": "#E06438",
     "designStyle": "Kundan & Stone",
-    "workType": "Dense Kundan & Pearl Strip Zardosi",
+    "workType": "Dense Kundan & Pearl Strip Embroidery",
     "fabricOptions": [
       "Pure Raw Silk",
       "Georgette & Organza"
@@ -2332,12 +2640,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-terracotta-peach-kundan-pearl-strip-sleeve-d-0078.webp",
     "blurDataURL": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACQAQCdASoKAA4AA4BaJbACdADYAgAA/jmYJwTL9RghkGXRgbri5siKP0prxh+FENggAA==",
-    "description": "Handcrafted terracotta peach kundan & pearl strip sleeve featuring dense kundan & pearl strip zardosi in orange & peach. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Terracotta Peach Kundan & Pearl Strip Sleeve (SS-AAR-004) featuring dense kundan & pearl strip embroidery in orange & peach. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 78,
-    "thumbUrl": "/designs/thumbs/sreestar-terracotta-peach-kundan-pearl-strip-sleeve-d-0078.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-terracotta-peach-kundan-pearl-strip-sleeve-d-0078.webp",
+    "refCode": "SS-AAR-004",
+    "serviceCategory": "Aari",
+    "serviceSlug": "/services/aari-work/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2362,12 +2674,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-deep-magenta-green-paisley-grand-blouse-d-0079.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoKAA4AA4BaJZACdADx3JYAAP7zNbPtZPqTIl7Dkzx+OOfjxURhySEl6MFM1LRxX870suAA",
-    "description": "Handcrafted deep magenta green paisley motif grand blouse featuring statement emerald & gold paisley sleeve in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Deep Magenta Green Paisley Motif Grand Blouse (SS-GRD-014) featuring statement emerald & gold paisley sleeve in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 79,
-    "thumbUrl": "/designs/thumbs/sreestar-deep-magenta-green-paisley-grand-blouse-d-0079.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-deep-magenta-green-paisley-grand-blouse-d-0079.webp",
+    "refCode": "SS-GRD-014",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2392,12 +2708,16 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-orchid-purple-puff-sleeve-kids-party-frock-d-0080.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAgCdASoOAAsAA4BaJagCdAECm9hvlmmJXcAA/spHIq/cqsp52k52/4i50FiRi9/YUpQchH6CvSz4SvflcQct+93yIL6kwhOxjBtpVEIVMoKAcKrT5G+3aAA=",
-    "description": "Handcrafted orchid purple puff sleeve kids party frock featuring sculpted puff sleeves & pleated flare in purple & violet. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Orchid Purple Puff Sleeve Kids Party Frock (SS-LEH-003) featuring sculpted puff sleeves & pleated flare in purple & violet. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 80,
-    "thumbUrl": "/designs/thumbs/sreestar-orchid-purple-puff-sleeve-kids-party-frock-d-0080.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-orchid-purple-puff-sleeve-kids-party-frock-d-0080.webp",
+    "refCode": "SS-LEH-003",
+    "serviceCategory": "Lehenga",
+    "serviceSlug": "/services/lehenga-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2422,12 +2742,16 @@
     "aspectRatio": 0.562,
     "imageUrl": "/designs/sreestar-red-corset-ivory-floral-tiered-party-frock-d-0081.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADwAQCdASoIAA4AA4BaJQBOgCLFtBKBuvwA8UIGfwo+Fa35Zqfvv1yup3dIu7C9tuWx1gWAAAA=",
-    "description": "Handcrafted red corset & ivory floral tiered party frock featuring lace-up corset bodice & tiered skirt in red & maroon. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Red Corset & Ivory Floral Tiered Party Frock (SS-LEH-004) featuring lace-up corset bodice & tiered skirt in red & maroon. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 81,
-    "thumbUrl": "/designs/thumbs/sreestar-red-corset-ivory-floral-tiered-party-frock-d-0081.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-red-corset-ivory-floral-tiered-party-frock-d-0081.webp",
+    "refCode": "SS-LEH-004",
+    "serviceCategory": "Lehenga",
+    "serviceSlug": "/services/lehenga-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2452,12 +2776,16 @@
     "aspectRatio": 0.477,
     "imageUrl": "/designs/sreestar-rani-pink-gold-lotus-checkered-bridal-blouse-d-0082.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoHAA4AA4BaJQBOj+ADAd2wxAAA/vhadcO3b1cuufihzsSzdWSBSF26LjLpxCzzsMdyO8hpH7dddOgA",
-    "description": "Handcrafted rani pink gold lotus checkered bridal blouse featuring lotus motif & gold checkered sleeves in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Rani Pink Gold Lotus Checkered Bridal Blouse (SS-BRD-024) featuring lotus motif & gold checkered sleeves in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 82,
-    "thumbUrl": "/designs/thumbs/sreestar-rani-pink-gold-lotus-checkered-bridal-blouse-d-0082.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-rani-pink-gold-lotus-checkered-bridal-blouse-d-0082.webp",
+    "refCode": "SS-BRD-024",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "needs_owner_verification"
   },
   {
     "_type": "design",
@@ -2482,12 +2810,16 @@
     "aspectRatio": 1.335,
     "imageUrl": "/designs/sreestar-ivory-illusion-pearl-button-dove-back-blouse-d-0083.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAQCdASoOAAsAA4BaJYwCdADWd/WIAPwTOBZJQqPczkgz/avKmutq3BvNQr+B2vIiQIHAJ+Ta78v4Ty0jToLe5JmoNRGYAAA=",
-    "description": "Handcrafted ivory illusion pearl button dove back blouse featuring sheer illusion back & pearl button row in ivory & silver. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Ivory Illusion Pearl Button Dove Back Blouse (SS-AAR-005) featuring sheer illusion back & pearl button row in ivory & silver. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 83,
-    "thumbUrl": "/designs/thumbs/sreestar-ivory-illusion-pearl-button-dove-back-blouse-d-0083.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-ivory-illusion-pearl-button-dove-back-blouse-d-0083.webp",
+    "refCode": "SS-AAR-005",
+    "serviceCategory": "Aari",
+    "serviceSlug": "/services/aari-work/",
+    "rightsStatus": "needs_owner_verification"
   },
   {
     "_type": "design",
@@ -2502,7 +2834,7 @@
     "color": "Green & Emerald",
     "colorHex": "#1B6E3A",
     "designStyle": "Checkered & Lattice",
-    "workType": "Turquoise & Gold Checkered Maggam",
+    "workType": "Turquoise & Gold Checkered Aari",
     "fabricOptions": [
       "Pure Silk",
       "Royal Velvet"
@@ -2512,12 +2844,16 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-parrot-green-turquoise-checkered-grand-blouse-d-0084.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoOAAsAA4BaJaAAApJg/XgUwAD+Cbry6ecCCIYY6OTabbzpHqCScAqla/yx0l9HcuYBRsf+1p+T8ngk7rAAAA==",
-    "description": "Handcrafted parrot green turquoise checkered grand blouse featuring turquoise & gold checkered maggam in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Parrot Green Turquoise Checkered Grand Blouse (SS-GRD-015) featuring turquoise & gold checkered aari in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 84,
-    "thumbUrl": "/designs/thumbs/sreestar-parrot-green-turquoise-checkered-grand-blouse-d-0084.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-parrot-green-turquoise-checkered-grand-blouse-d-0084.webp",
+    "refCode": "SS-GRD-015",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2542,12 +2878,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-cobalt-blue-silver-lattice-dori-grand-blouse-d-0085.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwAgCdASoKAA4AA4BaJbACdIExGYW5IbA5s53AAOJjGg+4XMMzZp9Cw2ZBs4tGyE+yhGPnUj+KI8INsGAlD/GNa8MnoFOqdBGcX8vRX/8UDYn9rWQaiSz0OSEAAA==",
-    "description": "Handcrafted cobalt blue silver lattice dori grand blouse featuring silver lattice cuff & braided dori in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Cobalt Blue Silver Lattice Dori Grand Blouse (SS-GRD-016) featuring silver lattice cuff & braided dori in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 85,
-    "thumbUrl": "/designs/thumbs/sreestar-cobalt-blue-silver-lattice-dori-grand-blouse-d-0085.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-cobalt-blue-silver-lattice-dori-grand-blouse-d-0085.webp",
+    "refCode": "SS-GRD-016",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2572,12 +2912,16 @@
     "aspectRatio": 1.043,
     "imageUrl": "/designs/sreestar-vermilion-red-emerald-floral-bridal-blouse-d-0086.webp",
     "blurDataURL": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAwAgCdASoOAA0AA4BaJbACdAEflSOnyTfDAAD+7ltE+2KNqZbYMPMSBMVer/TcQ56KFl1Pgtz9fqGdE+Kz/cB/7WTyuOzyRgpoguI9WNBziD6qsRbmQ/rzm+Rrafm4jfX8VugyOq/OGmeVcXAAAA==",
-    "description": "Handcrafted vermilion red emerald floral bridal blouse featuring emerald & gold floral shoulder work in red & maroon. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Vermilion Red Emerald Floral Bridal Blouse (SS-BRD-025) featuring emerald & gold floral shoulder work in red & maroon. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 86,
-    "thumbUrl": "/designs/thumbs/sreestar-vermilion-red-emerald-floral-bridal-blouse-d-0086.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-vermilion-red-emerald-floral-bridal-blouse-d-0086.webp",
+    "refCode": "SS-BRD-025",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "needs_owner_verification"
   },
   {
     "_type": "design",
@@ -2591,7 +2935,7 @@
     "categoryName": "Back Neck Designs",
     "color": "Green & Emerald",
     "colorHex": "#1B6E3A",
-    "designStyle": "Maggam & Zardosi",
+    "designStyle": "Aari Work",
     "workType": "Contrast Champagne Sleeves & Deep U-Back",
     "fabricOptions": [
       "Kanchipuram Silk",
@@ -2602,12 +2946,16 @@
     "aspectRatio": 2.167,
     "imageUrl": "/designs/sreestar-emerald-green-champagne-bead-back-neck-blouse-d-0087.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoOAAYAA4BaJQBOgCHu2cM1G7QAAP6ldIQ5Dn13gycYb9V2ZimCxfp4w7vC5UuTDfd7h5g9wHbZrQTERhcO1iuLBVoAAA==",
-    "description": "Handcrafted emerald green champagne bead back neck blouse featuring contrast champagne sleeves & deep u-back in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Emerald Green Champagne Bead Back Neck Blouse (SS-AAR-006) featuring contrast champagne sleeves & deep u-back in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 87,
-    "thumbUrl": "/designs/thumbs/sreestar-emerald-green-champagne-bead-back-neck-blouse-d-0087.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-emerald-green-champagne-bead-back-neck-blouse-d-0087.webp",
+    "refCode": "SS-AAR-006",
+    "serviceCategory": "Aari",
+    "serviceSlug": "/services/aari-work/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2621,7 +2969,7 @@
     "categoryName": "Designer Blouses",
     "color": "Purple & Violet",
     "colorHex": "#5E2380",
-    "designStyle": "Minimal & Piping",
+    "designStyle": "Everyday Cut & Piping",
     "workType": "Royal Plum Velvet with Silver Silk Border",
     "fabricOptions": [
       "Raw Silk",
@@ -2632,12 +2980,16 @@
     "aspectRatio": 1.6,
     "imageUrl": "/designs/sreestar-deep-plum-velvet-silver-silk-cuff-blouse-d-0088.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoOAAkAA4BaJZQCw7D7jxxi7AAA/vKP8dOL0oquiLDdtGtUY/KdTXSVdPzZ/0aURWW7OGAyt24AAA==",
-    "description": "Handcrafted deep plum velvet & silver silk cuff blouse featuring royal plum velvet with silver silk border in purple & violet. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Deep Plum Velvet & Silver Silk Cuff Blouse (SS-BLS-030) featuring royal plum velvet with silver silk border in purple & violet. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 88,
-    "thumbUrl": "/designs/thumbs/sreestar-deep-plum-velvet-silver-silk-cuff-blouse-d-0088.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-deep-plum-velvet-silver-silk-cuff-blouse-d-0088.webp",
+    "refCode": "SS-BLS-030",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2662,12 +3014,16 @@
     "aspectRatio": 0.681,
     "imageUrl": "/designs/sreestar-crimson-silk-antique-gold-paisley-bridal-blouse-d-0089.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoKAA4AA4BaJbACdAEOeX6hXKIAAP7mT6liJkSLrsLDYgx1aCurrT2suBOD/9+62xnG+4hh5NtM7fjeTo7g5nxuuYPLX2egkCAAAA==",
-    "description": "Handcrafted crimson silk antique gold paisley bridal blouse featuring grand antique gold & stone paisley motif in red & maroon. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Crimson Silk Antique Gold Paisley Bridal Blouse (SS-BRD-026) featuring grand antique gold & stone paisley motif in red & maroon. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 89,
-    "thumbUrl": "/designs/thumbs/sreestar-crimson-silk-antique-gold-paisley-bridal-blouse-d-0089.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-crimson-silk-antique-gold-paisley-bridal-blouse-d-0089.webp",
+    "refCode": "SS-BRD-026",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2682,7 +3038,7 @@
     "color": "Gold & Yellow",
     "colorHex": "#D4A017",
     "designStyle": "Peacock & Temple",
-    "workType": "Ornate Paisley & Floral Back Zardosi",
+    "workType": "Ornate Paisley & Floral Back Embroidery",
     "fabricOptions": [
       "Kanchipuram Silk",
       "Semi-Silk"
@@ -2692,12 +3048,16 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-olive-gold-crimson-paisley-back-neck-blouse-d-0090.webp",
     "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAgCdASoOAAsAA4BaJaACdAEXxcP72KEvgAD+fdxPphxRrZmJVb9p6ancl41gSvPsz1ILyvV0h81Uwl2KNpm9gAA=",
-    "description": "Handcrafted olive gold & crimson paisley back neck blouse featuring ornate paisley & floral back zardosi in gold & yellow. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Olive Gold & Crimson Paisley Back Neck Blouse (SS-AAR-007) featuring ornate paisley & floral back embroidery in gold & yellow. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 90,
-    "thumbUrl": "/designs/thumbs/sreestar-olive-gold-crimson-paisley-back-neck-blouse-d-0090.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-olive-gold-crimson-paisley-back-neck-blouse-d-0090.webp",
+    "refCode": "SS-AAR-007",
+    "serviceCategory": "Aari",
+    "serviceSlug": "/services/aari-work/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2722,12 +3082,16 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-taupe-grey-turquoise-lotus-bead-sleeve-d-0091.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoOAAsAA4BaJZQCw7DdR+sFrAAA/rI5wdXRhG+YnOzsIED47U/+O5lb1ZPjpKKAYVzcgAAA",
-    "description": "Handcrafted taupe grey turquoise lotus bead sleeve featuring turquoise lotus & silver bead sleeve in brown & neutral. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Taupe Grey Turquoise Lotus Bead Sleeve (SS-EMB-008) featuring turquoise lotus & silver bead sleeve in brown & neutral. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 91,
-    "thumbUrl": "/designs/thumbs/sreestar-taupe-grey-turquoise-lotus-bead-sleeve-d-0091.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-taupe-grey-turquoise-lotus-bead-sleeve-d-0091.webp",
+    "refCode": "SS-EMB-008",
+    "serviceCategory": "Embroidery",
+    "serviceSlug": "/services/embroidery/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2752,12 +3116,16 @@
     "aspectRatio": 0.767,
     "imageUrl": "/designs/sreestar-dark-emerald-velvet-kundan-peacock-bridal-sleeve-d-0092.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoLAA4AA4BaJYgCdAEfURaLOhggAAD+81VG5gfUvHeqJR9KNlK9+mawi5nRmSxxZDpKCIHwjwg0eAEP5O7XcsQTkAA=",
-    "description": "Handcrafted dark emerald velvet kundan peacock bridal sleeve featuring kundan coin & peacock velvet embroidery in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Dark Emerald Velvet Kundan Peacock Bridal Sleeve (SS-BRD-027) featuring kundan coin & peacock velvet embroidery in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 92,
-    "thumbUrl": "/designs/thumbs/sreestar-dark-emerald-velvet-kundan-peacock-bridal-sleeve-d-0092.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-dark-emerald-velvet-kundan-peacock-bridal-sleeve-d-0092.webp",
+    "refCode": "SS-BRD-027",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "needs_owner_verification"
   },
   {
     "_type": "design",
@@ -2782,12 +3150,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-tangerine-orange-gold-diamond-stone-blouse-d-0093.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoKAA4AA4BaJbACdAELKejMnwAA/pQ3DHjbzdIAUReAHTUWFS+d477Q2zsNiDtjJ4Y8DnzJdsi6jvee9GV+8AAA",
-    "description": "Handcrafted tangerine orange gold diamond stone blouse featuring gold diamond lattice & stone butti in orange & peach. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Tangerine Orange Gold Diamond Stone Blouse (SS-GRD-017) featuring gold diamond lattice & stone butti in orange & peach. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 93,
-    "thumbUrl": "/designs/thumbs/sreestar-tangerine-orange-gold-diamond-stone-blouse-d-0093.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-tangerine-orange-gold-diamond-stone-blouse-d-0093.webp",
+    "refCode": "SS-GRD-017",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2801,7 +3173,7 @@
     "categoryName": "Bridal Blouses",
     "color": "Pink & Magenta",
     "colorHex": "#D81B60",
-    "designStyle": "Maggam & Zardosi",
+    "designStyle": "Aari Work",
     "workType": "Antique Gold Oval Paisley Medallions",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
@@ -2812,12 +3184,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-wine-magenta-velvet-oval-paisley-bridal-sleeve-d-0094.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABQAgCdASoKAA4AA4BaJaACdAE2kvsu/nr4pgAA/rOhJ7Q6O/sUctD7AnAYKVClSONKjslE3SOKtOqeoGIykJ+FGKV3ajuptQAAAA==",
-    "description": "Handcrafted wine magenta velvet oval paisley bridal sleeve featuring antique gold oval paisley medallions in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Wine Magenta Velvet Oval Paisley Bridal Sleeve (SS-BRD-028) featuring antique gold oval paisley medallions in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 94,
-    "thumbUrl": "/designs/thumbs/sreestar-wine-magenta-velvet-oval-paisley-bridal-sleeve-d-0094.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-wine-magenta-velvet-oval-paisley-bridal-sleeve-d-0094.webp",
+    "refCode": "SS-BRD-028",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2842,27 +3218,31 @@
     "aspectRatio": 0.461,
     "imageUrl": "/designs/sreestar-emerald-bronze-floral-kundan-grand-blouse-d-0095.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoGAA4AA4BaJQBOgB6W9rMbSAAA4DO5Lte1xngyVbkjESpf1VDKxIsYFxGGjWEIznlMAA==",
-    "description": "Handcrafted emerald & bronze floral kundan grand blouse featuring floral kundan & bronze bead shoulder work in brown & neutral. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Emerald & Bronze Floral Kundan Grand Blouse (SS-GRD-018) featuring floral kundan & bronze bead shoulder work in brown & neutral. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 95,
-    "thumbUrl": "/designs/thumbs/sreestar-emerald-bronze-floral-kundan-grand-blouse-d-0095.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-emerald-bronze-floral-kundan-grand-blouse-d-0095.webp",
+    "refCode": "SS-GRD-018",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
     "_id": "design-0096",
     "designCode": "D-0096",
-    "title": "Rust Crimson Emerald Peacock Zardosi Sleeve",
+    "title": "Rust Crimson Emerald Peacock Embroidery Sleeve",
     "slug": {
       "_type": "slug",
-      "current": "d-0096-rust-crimson-emerald-peacock-zardosi-sleeve"
+      "current": "d-0096-rust-crimson-emerald-peacock-embroidery-sleeve"
     },
     "categoryName": "Bridal Blouses",
     "color": "Red & Maroon",
     "colorHex": "#8E1B2A",
     "designStyle": "Peacock & Temple",
-    "workType": "Signature Full-Emerald Peacock Zardosi",
+    "workType": "Signature Full-Emerald Peacock Embroidery",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -2870,14 +3250,18 @@
     "width": 540,
     "height": 960,
     "aspectRatio": 0.562,
-    "imageUrl": "/designs/sreestar-rust-crimson-emerald-peacock-zardosi-sleeve-d-0096.webp",
+    "imageUrl": "/designs/sreestar-rust-crimson-emerald-peacock-embroidery-sleeve-d-0096.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAwAgCdASoIAA4AA4BaJbACdAEPAhVC63i7AAD+2rsAKW5x2ouNIHRqlAXbUefbqvF+Kt2vPBsjhYVfW+PrV5CiPAAAAA==",
-    "description": "Handcrafted rust crimson emerald peacock zardosi sleeve featuring signature full-emerald peacock zardosi in red & maroon. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Rust Crimson Emerald Peacock Embroidery Sleeve (SS-BRD-029) featuring signature full-emerald peacock embroidery in red & maroon. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 96,
-    "thumbUrl": "/designs/thumbs/sreestar-rust-crimson-emerald-peacock-zardosi-sleeve-d-0096.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-rust-crimson-emerald-peacock-embroidery-sleeve-d-0096.webp",
+    "refCode": "SS-BRD-029",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "needs_owner_verification"
   },
   {
     "_type": "design",
@@ -2892,7 +3276,7 @@
     "color": "Blue & Peacock",
     "colorHex": "#146EB4",
     "designStyle": "Floral & Vine",
-    "workType": "Sheer Net Sleeve with Lotus Zardosi",
+    "workType": "Sheer Net Sleeve with Lotus Embroidery",
     "fabricOptions": [
       "Raw Silk",
       "Organza & Tissue"
@@ -2902,12 +3286,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-sapphire-blue-sheer-net-lotus-designer-blouse-d-0097.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoKAA4AA4BaJZgCdADhRjYHxNQAAPz916SNXqAPMTdSz6A4Pk8ElixOOWknqgX/wQNPQ3ksbKF7QnTzbnSZKcaceUUp24orPobphDyeqOY4AAAA",
-    "description": "Handcrafted sapphire blue sheer net lotus designer blouse featuring sheer net sleeve with lotus zardosi in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Sapphire Blue Sheer Net Lotus Designer Blouse (SS-EMB-009) featuring sheer net sleeve with lotus embroidery in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 97,
-    "thumbUrl": "/designs/thumbs/sreestar-sapphire-blue-sheer-net-lotus-designer-blouse-d-0097.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-sapphire-blue-sheer-net-lotus-designer-blouse-d-0097.webp",
+    "refCode": "SS-EMB-009",
+    "serviceCategory": "Embroidery",
+    "serviceSlug": "/services/embroidery/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2921,7 +3309,7 @@
     "categoryName": "Bridal Blouses",
     "color": "Purple & Violet",
     "colorHex": "#5E2380",
-    "designStyle": "Maggam & Zardosi",
+    "designStyle": "Aari Work",
     "workType": "Gold Scallop Border & Pearl Tassels",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
@@ -2932,12 +3320,16 @@
     "aspectRatio": 1.263,
     "imageUrl": "/designs/sreestar-royal-purple-gold-scallop-pearl-bridal-blouse-d-0098.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACwAQCdASoOAAsAA4BaJbACdACB7toAAP7qOIhwZ8xFoq673wvRAVo+jPMJerVdt28vgro8iCfGzOUa7PGWG/mOqqey6dH4v/DEKNoJm3wdhz+5MQKRzlTf318pccJG8AA=",
-    "description": "Handcrafted royal purple gold scallop pearl bridal blouse featuring gold scallop border & pearl tassels in purple & violet. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Royal Purple Gold Scallop Pearl Bridal Blouse (SS-BRD-030) featuring gold scallop border & pearl tassels in purple & violet. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 98,
-    "thumbUrl": "/designs/thumbs/sreestar-royal-purple-gold-scallop-pearl-bridal-blouse-d-0098.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-royal-purple-gold-scallop-pearl-bridal-blouse-d-0098.webp",
+    "refCode": "SS-BRD-030",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2962,12 +3354,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-electric-blue-silver-gold-checkered-bridal-blouse-d-0099.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoKAA4AA4BaJZgCdH8AFnKJo8DF8AD+X/DmT4nZ8h7OwAFJT2ru/bssvWnYrvCcvH5n2a56joZsR9qfLwQw3vVSsxZu1hxPlRZjyfAQwAA=",
-    "description": "Handcrafted electric blue silver & gold checkered bridal blouse featuring dense silver-gold checkered diamond work in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Electric Blue Silver & Gold Checkered Bridal Blouse (SS-BRD-031) featuring dense silver-gold checkered diamond work in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 99,
-    "thumbUrl": "/designs/thumbs/sreestar-electric-blue-silver-gold-checkered-bridal-blouse-d-0099.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-electric-blue-silver-gold-checkered-bridal-blouse-d-0099.webp",
+    "refCode": "SS-BRD-031",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -2981,7 +3377,7 @@
     "categoryName": "Bridal Blouses",
     "color": "Black & Navy",
     "colorHex": "#1E2433",
-    "designStyle": "Maggam & Zardosi",
+    "designStyle": "Aari Work",
     "workType": "Velvet Sleeves with Gold-Magenta Bands",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
@@ -2992,12 +3388,16 @@
     "aspectRatio": 0.461,
     "imageUrl": "/designs/sreestar-midnight-navy-velvet-gold-magenta-bridal-sleeve-d-0100.webp",
     "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoGAA4AA4BaJQBOj+ADAneQYAD+6bBSjECYmR6x102sDwRuKXfR39bnr8tk3Dd4T/gPMUb6sef5NfsAAAA=",
-    "description": "Handcrafted midnight navy velvet gold & magenta bridal sleeve featuring velvet sleeves with gold-magenta bands in black & navy. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Midnight Navy Velvet Gold & Magenta Bridal Sleeve (SS-BRD-032) featuring velvet sleeves with gold-magenta bands in black & navy. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 100,
-    "thumbUrl": "/designs/thumbs/sreestar-midnight-navy-velvet-gold-magenta-bridal-sleeve-d-0100.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-midnight-navy-velvet-gold-magenta-bridal-sleeve-d-0100.webp",
+    "refCode": "SS-BRD-032",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "needs_owner_verification"
   },
   {
     "_type": "design",
@@ -3022,12 +3422,16 @@
     "aspectRatio": 0.767,
     "imageUrl": "/designs/sreestar-vermilion-red-gold-bead-floral-pot-bridal-sleeve-d-0101.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoLAA4AA4BaJbACdADg2m+VAAD+qbDZKCDK6yGWfO0yy+Bcqz/KBoMXpLU58CLBNd5smPoCM2B31HrO1wuYAA==",
-    "description": "Handcrafted vermilion red gold bead floral pot bridal sleeve featuring dense gold beads & floral pot motif in red & maroon. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Vermilion Red Gold Bead Floral Pot Bridal Sleeve (SS-BRD-033) featuring dense gold beads & floral pot motif in red & maroon. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 101,
-    "thumbUrl": "/designs/thumbs/sreestar-vermilion-red-gold-bead-floral-pot-bridal-sleeve-d-0101.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-vermilion-red-gold-bead-floral-pot-bridal-sleeve-d-0101.webp",
+    "refCode": "SS-BRD-033",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "needs_owner_verification"
   },
   {
     "_type": "design",
@@ -3052,12 +3456,16 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-vibrant-orange-turquoise-scallop-cutwork-blouse-d-0102.webp",
     "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoOAAsAA4BaJbACdAD7jDnrHKIAAOIg02Qhq9YRiHeh4N24is8+DDKEdsfP1BJfh8ILiS7x+zyl9Z4aOjWKHh4cAAA=",
-    "description": "Handcrafted vibrant orange turquoise scallop cutwork blouse featuring turquoise & silver scallop sleeve cut in orange & peach. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Vibrant Orange Turquoise Scallop Cutwork Blouse (SS-BLS-031) featuring turquoise & silver scallop sleeve cut in orange & peach. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 102,
-    "thumbUrl": "/designs/thumbs/sreestar-vibrant-orange-turquoise-scallop-cutwork-blouse-d-0102.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-vibrant-orange-turquoise-scallop-cutwork-blouse-d-0102.webp",
+    "refCode": "SS-BLS-031",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -3082,12 +3490,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-mustard-yellow-silver-stone-floral-bridal-sleeve-d-0103.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoKAA4AA4BaJbACdADMIWy4AP3rsfPLh3ouhXqnxV/VwEp6WNk0way519Rv6qYdVXgAAA==",
-    "description": "Handcrafted mustard yellow silver stone floral bridal sleeve featuring heavy silver-gold stone floral sleeve in gold & yellow. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Mustard Yellow Silver Stone Floral Bridal Sleeve (SS-BRD-034) featuring heavy silver-gold stone floral sleeve in gold & yellow. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 103,
-    "thumbUrl": "/designs/thumbs/sreestar-mustard-yellow-silver-stone-floral-bridal-sleeve-d-0103.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-mustard-yellow-silver-stone-floral-bridal-sleeve-d-0103.webp",
+    "refCode": "SS-BRD-034",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -3112,12 +3524,16 @@
     "aspectRatio": 1.0,
     "imageUrl": "/designs/sreestar-royal-violet-diamond-patchwork-cut-back-blouse-d-0104.webp",
     "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQAgCdASoOAA4AA4BaJbACdAC1MeF+HwqAAP611JWmvSFBDHNvD/QMp6lAmKnufvfKSO5BtwWWWiiqyNpFeWb9N+R7A8fDvo9d4tyYhDpcXgvCibRvxdxGNaDza4XCZDH0lfUAAAA=",
-    "description": "Handcrafted royal violet diamond patchwork cut-back blouse featuring geometric diamond patchwork & cut-back in purple & violet. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Royal Violet Diamond Patchwork Cut-Back Blouse (SS-BLS-032) featuring geometric diamond patchwork & cut-back in purple & violet. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 104,
-    "thumbUrl": "/designs/thumbs/sreestar-royal-violet-diamond-patchwork-cut-back-blouse-d-0104.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-royal-violet-diamond-patchwork-cut-back-blouse-d-0104.webp",
+    "refCode": "SS-BLS-032",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -3142,12 +3558,16 @@
     "aspectRatio": 0.63,
     "imageUrl": "/designs/sreestar-bright-pink-3d-turquoise-floral-aari-sleeve-d-0105.webp",
     "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoJAA4AA4BaJZgCdAEO5RFTWAD82V7GF08TbX1xNe/JIaAe0i2L64JeQnhwe9KIZUdxf9kLsWJw2NyU+RMkv1mRbHpIXsc6qO0YwAAA",
-    "description": "Handcrafted bright pink 3d turquoise floral aari sleeve featuring dense 3d turquoise floral aari work in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Bright Pink 3D Turquoise Floral Aari Sleeve (SS-AAR-008) featuring dense 3d turquoise floral aari work in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 105,
-    "thumbUrl": "/designs/thumbs/sreestar-bright-pink-3d-turquoise-floral-aari-sleeve-d-0105.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-bright-pink-3d-turquoise-floral-aari-sleeve-d-0105.webp",
+    "refCode": "SS-AAR-008",
+    "serviceCategory": "Aari",
+    "serviceSlug": "/services/aari-work/",
+    "rightsStatus": "needs_owner_verification"
   },
   {
     "_type": "design",
@@ -3172,12 +3592,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-crimson-red-emerald-double-paisley-back-blouse-d-0106.webp",
     "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoKAA4AA4BaJbACw7DbEJWKAAD+5c46mlwXpSBDHd6d0DUIWTpg7aqB+KNHq3SPkx+8kABdaPG3Q+rrjXM/wJyUD/exWeiz4AA=",
-    "description": "Handcrafted crimson red emerald double paisley back blouse featuring emerald & gold double paisley border in red & maroon. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Crimson Red Emerald Double Paisley Back Blouse (SS-AAR-009) featuring emerald & gold double paisley border in red & maroon. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 106,
-    "thumbUrl": "/designs/thumbs/sreestar-crimson-red-emerald-double-paisley-back-blouse-d-0106.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-crimson-red-emerald-double-paisley-back-blouse-d-0106.webp",
+    "refCode": "SS-AAR-009",
+    "serviceCategory": "Aari",
+    "serviceSlug": "/services/aari-work/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -3192,7 +3616,7 @@
     "color": "Red & Maroon",
     "colorHex": "#8E1B2A",
     "designStyle": "Peacock & Temple",
-    "workType": "Deep Curved Back with Paisley Zardosi",
+    "workType": "Deep Curved Back with Paisley Embroidery",
     "fabricOptions": [
       "Kanchipuram Silk",
       "Semi-Silk"
@@ -3202,12 +3626,16 @@
     "aspectRatio": 0.75,
     "imageUrl": "/designs/sreestar-crimson-red-emerald-paisley-curve-back-blouse-d-0107.webp",
     "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoKAA4AA4BaJbACdADcdy2QAPrzZjmibtULXOa5NoCmrQ3C4tLiryaDG4NUrPbhd4Red/t3+8bqRCeoAAA=",
-    "description": "Handcrafted crimson red emerald paisley curve back blouse featuring deep curved back with paisley zardosi in red & maroon. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Crimson Red Emerald Paisley Curve Back Blouse (SS-AAR-010) featuring deep curved back with paisley embroidery in red & maroon. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 107,
-    "thumbUrl": "/designs/thumbs/sreestar-crimson-red-emerald-paisley-curve-back-blouse-d-0107.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-crimson-red-emerald-paisley-curve-back-blouse-d-0107.webp",
+    "refCode": "SS-AAR-010",
+    "serviceCategory": "Aari",
+    "serviceSlug": "/services/aari-work/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -3232,12 +3660,16 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-mustard-yellow-purple-scallop-floral-neck-blouse-d-0108.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoOAAsAA4BaJbACdAEegfGxiuVAAPwdciRtoUl46jU71h2gXc56mNSyKCTNHHT8FXTVlheyTcv2S4jMwrdFHaZ8pb/den/0pzelJ8Eg0bsAsAAA",
-    "description": "Handcrafted mustard yellow purple scallop floral neck blouse featuring deep purple scallop floral neckline in gold & yellow. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Mustard Yellow Purple Scallop Floral Neck Blouse (SS-BLS-033) featuring deep purple scallop floral neckline in gold & yellow. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 108,
-    "thumbUrl": "/designs/thumbs/sreestar-mustard-yellow-purple-scallop-floral-neck-blouse-d-0108.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-mustard-yellow-purple-scallop-floral-neck-blouse-d-0108.webp",
+    "refCode": "SS-BLS-033",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -3262,12 +3694,16 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-sapphire-blue-pearl-lattice-belted-bridal-blouse-d-0109.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoOAAsAA4BaJbACdH8ADvwObVwAAPYRQxdZqy3sVdTpmKC3WOtG+FtgcHZWOcpprVttv5FrNV8nPJP/Os5lsqQawQ1ADMktoL36PcR/aABtazcAAAA=",
-    "description": "Handcrafted sapphire blue pearl lattice belted bridal blouse featuring pearl lattice sleeves & matching belt in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Sapphire Blue Pearl Lattice Belted Bridal Blouse (SS-BRD-035) featuring pearl lattice sleeves & matching belt in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 109,
-    "thumbUrl": "/designs/thumbs/sreestar-sapphire-blue-pearl-lattice-belted-bridal-blouse-d-0109.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-sapphire-blue-pearl-lattice-belted-bridal-blouse-d-0109.webp",
+    "refCode": "SS-BRD-035",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -3282,7 +3718,7 @@
     "color": "Black & Navy",
     "colorHex": "#1E2433",
     "designStyle": "Checkered & Lattice",
-    "workType": "Dense Gold Floral Diamond Maggam",
+    "workType": "Dense Gold Floral Diamond Aari",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -3292,12 +3728,16 @@
     "aspectRatio": 1.13,
     "imageUrl": "/designs/sreestar-midnight-royal-blue-gold-floral-diamond-blouse-d-0110.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABQAgCdASoOAAwAA4BaJZACdAEUpWKVV64LwuAAzhBw95sCuYU3daDYRmGUjXAIxG5ytyvSKUKoOTeCButx6BYLtHo4L64f72bLKMHH9ay9y9w6MU+tpjzGeUyHoAAA",
-    "description": "Handcrafted midnight royal blue gold floral diamond blouse featuring dense gold floral diamond maggam in black & navy. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Midnight Royal Blue Gold Floral Diamond Blouse (SS-BRD-036) featuring dense gold floral diamond aari in black & navy. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": false,
     "isTrending": true,
     "sortOrder": 110,
-    "thumbUrl": "/designs/thumbs/sreestar-midnight-royal-blue-gold-floral-diamond-blouse-d-0110.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-midnight-royal-blue-gold-floral-diamond-blouse-d-0110.webp",
+    "refCode": "SS-BRD-036",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -3311,8 +3751,8 @@
     "categoryName": "Bridal Blouses",
     "color": "Red & Maroon",
     "colorHex": "#8E1B2A",
-    "designStyle": "Maggam & Zardosi",
-    "workType": "Maroon & Gold Lotus Zardosi Cuff",
+    "designStyle": "Aari Work",
+    "workType": "Maroon & Gold Lotus Embroidery Cuff",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -3322,12 +3762,16 @@
     "aspectRatio": 1.087,
     "imageUrl": "/designs/sreestar-crimson-cream-gold-lotus-cuff-bridal-blouse-d-0111.webp",
     "blurDataURL": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAQCdASoOAA0AA4BaJbACdADRqpsMioAA/QMk0UaIv3hvKQeQaD3Wd2GXIA3b/4lWjM+VwsxYxNTlm13mr07a00v3O+dmuBb/lr0Jm/0If2b79lV6adtW8fr8ZsKvfwq2bZ8Vh84oLEAA",
-    "description": "Handcrafted crimson & cream gold lotus cuff bridal blouse featuring maroon & gold lotus zardosi cuff in red & maroon. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Crimson & Cream Gold Lotus Cuff Bridal Blouse (SS-BRD-037) featuring maroon & gold lotus embroidery cuff in red & maroon. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": true,
     "isNew": true,
     "isTrending": true,
     "sortOrder": 111,
-    "thumbUrl": "/designs/thumbs/sreestar-crimson-cream-gold-lotus-cuff-bridal-blouse-d-0111.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-crimson-cream-gold-lotus-cuff-bridal-blouse-d-0111.webp",
+    "refCode": "SS-BRD-037",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -3341,7 +3785,7 @@
     "categoryName": "Designer Blouses",
     "color": "Blue & Peacock",
     "colorHex": "#146EB4",
-    "designStyle": "Minimal & Piping",
+    "designStyle": "Everyday Cut & Piping",
     "workType": "Crisp Vertical Silver-Gold Zari Stripes",
     "fabricOptions": [
       "Raw Silk",
@@ -3352,12 +3796,16 @@
     "aspectRatio": 1.333,
     "imageUrl": "/designs/sreestar-royal-blue-vertical-zari-bead-border-blouse-d-0112.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoOAAsAA4BaJbACdABrsC4oAAD+sMYeC9cfyhs1ADfcas3Xv5LuOSyXP9wFEF6LPOdd+3Yb9nejnEGsoYPXvO/l8u57NsQPhr8YOcouAAA=",
-    "description": "Handcrafted royal blue vertical zari bead border blouse featuring crisp vertical silver-gold zari stripes in blue & peacock. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Royal Blue Vertical Zari Bead Border Blouse (SS-BLS-034) featuring crisp vertical silver-gold zari stripes in blue & peacock. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 112,
-    "thumbUrl": "/designs/thumbs/sreestar-royal-blue-vertical-zari-bead-border-blouse-d-0112.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-royal-blue-vertical-zari-bead-border-blouse-d-0112.webp",
+    "refCode": "SS-BLS-034",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -3372,7 +3820,7 @@
     "color": "Green & Emerald",
     "colorHex": "#1B6E3A",
     "designStyle": "Peacock & Temple",
-    "workType": "Heavy Gold Zardosi & Maroon Tassel Sleeves",
+    "workType": "Heavy Gold Embroidery & Maroon Tassel Sleeves",
     "fabricOptions": [
       "Pure Kanchipuram Raw Silk",
       "Pure Silk Brocade"
@@ -3382,12 +3830,16 @@
     "aspectRatio": 1.286,
     "imageUrl": "/designs/sreestar-deep-forest-green-gold-tassel-bridal-blouse-d-0113.webp",
     "blurDataURL": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoOAAsAA4BaJQBOgB8nkd65zoAA/r+ebCu2/uoV8EpQMtEP9kE7itA0eiT7xVG/PMQAAA==",
-    "description": "Handcrafted deep forest green gold tassel bridal blouse featuring heavy gold zardosi & maroon tassel sleeves in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Deep Forest Green Gold Tassel Bridal Blouse (SS-BRD-038) featuring heavy gold embroidery & maroon tassel sleeves in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 113,
-    "thumbUrl": "/designs/thumbs/sreestar-deep-forest-green-gold-tassel-bridal-blouse-d-0113.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-deep-forest-green-gold-tassel-bridal-blouse-d-0113.webp",
+    "refCode": "SS-BRD-038",
+    "serviceCategory": "Bridal",
+    "serviceSlug": "/services/bridal-blouse-stitching/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -3412,12 +3864,16 @@
     "aspectRatio": 0.782,
     "imageUrl": "/designs/sreestar-scarlet-orange-royal-blue-floral-thread-blouse-d-0114.webp",
     "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABQAgCdASoLAA4AA4BaJbACdAEQdtjNBJOsfwAA/uzhHy9aFmtmviEgFquDX8jYIGUp2dHTy9R/5xDsI6cZCNRet1+KYjUSnmflatkMAAA=",
-    "description": "Handcrafted scarlet orange royal blue floral thread blouse featuring bold royal-blue & gold floral threadwork in orange & peach. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Scarlet Orange Royal Blue Floral Thread Blouse (SS-GRD-019) featuring bold royal-blue & gold floral threadwork in orange & peach. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 114,
-    "thumbUrl": "/designs/thumbs/sreestar-scarlet-orange-royal-blue-floral-thread-blouse-d-0114.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-scarlet-orange-royal-blue-floral-thread-blouse-d-0114.webp",
+    "refCode": "SS-GRD-019",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "needs_owner_verification"
   },
   {
     "_type": "design",
@@ -3431,7 +3887,7 @@
     "categoryName": "Grand Blouses",
     "color": "Green & Emerald",
     "colorHex": "#1B6E3A",
-    "designStyle": "Maggam & Zardosi",
+    "designStyle": "Aari Work",
     "workType": "Intricate Dark-Green & Gold Zari Border",
     "fabricOptions": [
       "Pure Silk",
@@ -3442,12 +3898,16 @@
     "aspectRatio": 0.776,
     "imageUrl": "/designs/sreestar-lime-green-dark-emerald-zari-border-blouse-d-0115.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoLAA4AA4BaJbACdADdf6STCGAA/uKNZXirsmEsHkdbAC2FVxr6wEekzfe6iNERLJxRSzpVXkm6onOdP/z5qsk/1iacKUP5ciRXAeG/IKhYkUE7ro0l4kAA",
-    "description": "Handcrafted lime green dark emerald zari border blouse featuring intricate dark-green & gold zari border in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Lime Green Dark Emerald Zari Border Blouse (SS-GRD-020) featuring intricate dark-green & gold zari border in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 115,
-    "thumbUrl": "/designs/thumbs/sreestar-lime-green-dark-emerald-zari-border-blouse-d-0115.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-lime-green-dark-emerald-zari-border-blouse-d-0115.webp",
+    "refCode": "SS-GRD-020",
+    "serviceCategory": "Grand Blouse",
+    "serviceSlug": "/services/grand-blouse-designs/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -3472,12 +3932,16 @@
     "aspectRatio": 0.45,
     "imageUrl": "/designs/sreestar-rani-pink-diagonal-silver-bead-stripe-blouse-d-0116.webp",
     "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoGAA4AA4BaJbACdADzbwfvgAD+3OENOzyCbTgrY3nn6jwVOApZDF/k31pIgP3HyAIdLWr/KFAuOoMHUAA=",
-    "description": "Handcrafted rani pink diagonal silver bead stripe blouse featuring diagonal silver-white beadwork stripes in pink & magenta. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Rani Pink Diagonal Silver Bead Stripe Blouse (SS-EMB-010) featuring diagonal silver-white beadwork stripes in pink & magenta. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": false,
     "isTrending": false,
     "sortOrder": 116,
-    "thumbUrl": "/designs/thumbs/sreestar-rani-pink-diagonal-silver-bead-stripe-blouse-d-0116.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-rani-pink-diagonal-silver-bead-stripe-blouse-d-0116.webp",
+    "refCode": "SS-EMB-010",
+    "serviceCategory": "Embroidery",
+    "serviceSlug": "/services/embroidery/",
+    "rightsStatus": "approved"
   },
   {
     "_type": "design",
@@ -3491,7 +3955,7 @@
     "categoryName": "Designer Blouses",
     "color": "Green & Emerald",
     "colorHex": "#1B6E3A",
-    "designStyle": "Minimal & Piping",
+    "designStyle": "Everyday Cut & Piping",
     "workType": "Red & Gold Temple Border & Butti",
     "fabricOptions": [
       "Raw Silk",
@@ -3502,11 +3966,15 @@
     "aspectRatio": 0.814,
     "imageUrl": "/designs/sreestar-parrot-emerald-red-temple-border-designer-blouse-d-0117.webp",
     "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoLAA4AA4BaJbACdAEQ/eg+aYmSYAD+67qJOGwGMgbz5CfdzBfhOZhMtkroyLCveuvDVdPo3Q3QEdvj3GcIrbd6ZjqMp+coeiDxVrA3hbfEJ3PgEAA=",
-    "description": "Handcrafted parrot emerald red temple border designer blouse featuring red & gold temple border & butti in green & emerald. Custom-tailored to your exact measurements and budget at SreeStar Chennai.",
+    "description": "Parrot Emerald Red Temple Border Designer Blouse (SS-BLS-035) featuring red & gold temple border & butti in green & emerald. Tailored for women and girls at Sree Star in PM Samy Colony, Rathinapuri, Coimbatore.",
     "isFeatured": false,
     "isNew": true,
     "isTrending": false,
     "sortOrder": 117,
-    "thumbUrl": "/designs/thumbs/sreestar-parrot-emerald-red-temple-border-designer-blouse-d-0117.webp"
+    "thumbUrl": "/designs/thumbs/sreestar-parrot-emerald-red-temple-border-designer-blouse-d-0117.webp",
+    "refCode": "SS-BLS-035",
+    "serviceCategory": "Blouse",
+    "serviceSlug": "/services/blouse-stitching/",
+    "rightsStatus": "approved"
   }
 ]
