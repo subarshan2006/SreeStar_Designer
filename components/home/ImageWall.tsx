@@ -7,6 +7,8 @@ import { OptimizedImage } from '@/components/ui/OptimizedImage'
 import { DesignCodeBadge, Caption, Heading } from '@/components/ui/typography'
 import { HeartButton } from '@/components/ui/HeartButton'
 import { SITE_CONFIG } from '@/lib/constants'
+import { createWhatsAppLink } from '@/lib/whatsapp'
+import { trackEvent } from '@/lib/analytics'
 import { generateSeoAltText } from '@/lib/seo'
 import { useSmoothScroll } from '@/components/providers/SmoothScrollProvider'
 import { ArrowRight, Eye, MessageCircle, Sparkles } from 'lucide-react'
@@ -172,22 +174,22 @@ export function ImageWall({
         <div>
           <div className="flex items-center gap-2">
             <span className="w-2.5 h-2.5 rounded-full bg-maroon" />
-            <Caption>Curated Real Works • Handcrafted in {SITE_CONFIG.city}</Caption>
+            <Caption>Our Work • {SITE_CONFIG.locality}, {SITE_CONFIG.city}</Caption>
           </div>
           <Heading level={2} variant="serif" italic className="text-3xl sm:text-5xl lg:text-6xl mt-2 text-charcoal">
-            The Living Design Archive
+            Real Blouse &amp; Embroidery Work
           </Heading>
           <p className="font-sans text-xs sm:text-sm text-charcoal-muted mt-2 max-w-xl">
-            Explore real custom blouses and occasion wear from our studio. Tap any design for details, color & work tags, or instant WhatsApp enquiry.
+            Explore genuine garments stitched and worked in our studio. Tap any design to view details, reference code and fitting options.
           </p>
         </div>
 
         <div className="flex items-center gap-4">
           <Link
-            href="/collections"
+            href="/gallery/"
             className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-maroon hover:text-maroon-hover font-bold border-b border-maroon pb-0.5"
           >
-            <span>Explore Full Collection</span>
+            <span>Explore Our Work</span>
             <ArrowRight className="w-3.5 h-3.5" />
           </Link>
         </div>
@@ -221,7 +223,11 @@ export function ImageWall({
                 {colDesigns.map((design, itemIdx) => {
                   const isRevealed = revealedIds.has(design.id)
                   const staggeredDelay = (itemIdx % 5) * 60
-                  const waText = `Hi ${SITE_CONFIG.shopName}! I saw design code *${design.designCode}* (${design.title}) on your Image Wall. Can I know more details?`
+                  const waHref = createWhatsAppLink({
+                    type: 'gallery',
+                    refCode: design.refCode,
+                    title: design.title,
+                  })
 
                   return (
                     <article
@@ -256,7 +262,7 @@ export function ImageWall({
 
                           {/* Top Badges */}
                           <div className="absolute top-2.5 left-2.5 z-20 transition-opacity duration-300">
-                            <DesignCodeBadge code={design.designCode} />
+                            <DesignCodeBadge code={design.refCode} />
                           </div>
 
                           {design.isNew && (
@@ -269,7 +275,7 @@ export function ImageWall({
 
                           {/* Hover Overlay Action Bar */}
                           <div className="absolute inset-0 bg-charcoal/30 backdrop-blur-[1px] opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10 flex items-center justify-center gap-2">
-                            <HeartButton designCode={design.designCode} size="md" />
+                            <HeartButton designCode={design.refCode} size="md" />
 
                             <button
                               type="button"
@@ -283,16 +289,24 @@ export function ImageWall({
                               <Eye className="w-4 h-4" />
                             </button>
 
-                            <a
-                              href={`https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(waText)}`}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              onClick={(e) => e.stopPropagation()}
-                              className="p-2.5 bg-maroon text-white rounded-full shadow-lg hover:bg-maroon-hover transition-all transform translate-y-1 group-hover:translate-y-0"
-                              aria-label="Enquire on WhatsApp"
-                            >
-                              <MessageCircle className="w-4 h-4" />
-                            </a>
+                            {waHref && (
+                              <a
+                                href={waHref}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                onClick={(e) => {
+                                  e.stopPropagation()
+                                  trackEvent('whatsapp_click', {
+                                    page: '/',
+                                    design_id: design.refCode,
+                                  })
+                                }}
+                                className="p-2.5 bg-maroon text-white rounded-full shadow-lg hover:bg-maroon-hover transition-all transform translate-y-1 group-hover:translate-y-0"
+                                aria-label="Enquire on WhatsApp"
+                              >
+                                <MessageCircle className="w-4 h-4" />
+                              </a>
+                            )}
                           </div>
                         </div>
 
@@ -331,19 +345,19 @@ export function ImageWall({
       <div className="relative z-20 max-w-4xl mx-auto px-4 mt-8 sm:mt-12 text-center space-y-6">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-card border border-surface-border text-xs font-mono text-charcoal-muted">
           <Sparkles className="w-3.5 h-3.5 text-gold-dark" />
-          <span>Showcasing curated highlights from our real atelier collection</span>
+          <span>Approved garment highlights from our studio</span>
         </div>
 
         <Heading level={3} variant="serif" italic className="text-2xl sm:text-4xl">
-          Filter by color, work style, or blouse type across our entire collection
+          Filter our full gallery by blouse type, color or embroidery style
         </Heading>
 
         <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
           <Link
-            href="/collections"
+            href="/gallery/"
             className="inline-flex items-center gap-2 bg-charcoal text-white hover:bg-maroon transition-colors px-6 py-3.5 rounded text-xs font-mono uppercase tracking-widest font-semibold"
           >
-            <span>Explore Full Collection</span>
+            <span>Explore Our Work</span>
             <ArrowRight className="w-4 h-4" />
           </Link>
 
@@ -354,7 +368,7 @@ export function ImageWall({
             }}
             className="inline-flex items-center gap-2 border border-charcoal/30 hover:border-maroon hover:text-maroon transition-colors px-6 py-3.5 rounded text-xs font-mono uppercase tracking-widest font-semibold"
           >
-            <span>Book a Fitting +</span>
+            <span>Enquire About Stitching</span>
           </button>
         </div>
       </div>

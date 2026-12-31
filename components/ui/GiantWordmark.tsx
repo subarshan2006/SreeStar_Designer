@@ -25,9 +25,9 @@ export interface GiantWordmarkProps {
 }
 
 export function GiantWordmark({
-  text = 'SREESTAR',
-  tagline = "Custom blouses + women's tailoring.",
-  cityNote = 'Chennai • Bespoke Craftsmanship',
+  text = 'SREE STAR',
+  tagline = 'Custom tailoring for women and girls.',
+  cityNote = 'Rathinapuri • Coimbatore',
   variant = 'hero',
   color,
   overlap = true,
@@ -77,8 +77,8 @@ export function GiantWordmark({
       >
         <div className="max-w-[96vw] mx-auto flex flex-col items-center justify-center">
           <div className="w-full flex items-center justify-between text-xs tracking-widest uppercase text-charcoal-muted px-2 mb-2 font-mono">
-            <span>Tailoring Studio</span>
-            <span>Est. 2012</span>
+            <span>Women &amp; Girls Tailoring</span>
+            <span>Rathinapuri</span>
             <span>{cityNote}</span>
           </div>
 
@@ -102,9 +102,9 @@ export function GiantWordmark({
           </div>
 
           <div className="w-full mt-4 flex flex-col sm:flex-row items-center justify-between text-xs text-charcoal-muted border-t border-charcoal/10 pt-4 font-sans gap-2">
-            <p>© {new Date().getFullYear()} {text} Tailoring. All rights reserved. Women Only.</p>
+            <p>&copy; {new Date().getFullYear()} {text} • Women &amp; Girls Tailoring Studio.</p>
             <p className="font-mono text-[11px] tracking-wider uppercase text-charcoal-subtle">
-              Award UI • Crafted for Precision
+              PM Samy Colony, Rathinapuri, Coimbatore
             </p>
           </div>
         </div>

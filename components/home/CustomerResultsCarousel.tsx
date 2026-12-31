@@ -15,6 +15,8 @@ import {
 } from 'lucide-react'
 import { CUSTOMER_RESULTS, CustomerResultItem } from '@/data/customer-results'
 import { SITE_CONFIG } from '@/lib/constants'
+import { createWhatsAppLink } from '@/lib/whatsapp'
+import { trackEvent } from '@/lib/analytics'
 import { DesignCodeBadge } from '@/components/ui/typography'
 import { OptimizedImage } from '@/components/ui/OptimizedImage'
 
@@ -202,7 +204,7 @@ export function CustomerResultsCarousel({
                           </h3>
                         </div>
                         <Link
-                          href={`/collections/${garment.collectionSlug}`}
+                          href={garment.collectionSlug}
                           onClick={(e) => e.stopPropagation()}
                           className="text-white hover:text-gold transition-colors p-1 flex-shrink-0"
                           aria-label={`Explore ${garment.category}`}
@@ -315,7 +317,7 @@ export function CustomerResultsCarousel({
                   {selectedItem.workType}
                 </p>
                 <p className="font-sans text-sm text-charcoal-muted leading-relaxed pt-2">
-                  Delivered for a {SITE_CONFIG.shopName} client in {SITE_CONFIG.city}. Custom patterned for zero-gap armhole comfort, tailored neckline drape, and lasting hand-embroidered detail.
+                  Custom garment finished at {SITE_CONFIG.shopName} in {SITE_CONFIG.locality}, {SITE_CONFIG.city}. Tailored around shoulder balance, neckline comfort and saree drape.
                 </p>
               </div>
 
@@ -331,20 +333,34 @@ export function CustomerResultsCarousel({
                     className="w-full inline-flex items-center justify-center gap-2 bg-maroon text-white px-4 py-3 text-xs font-mono uppercase tracking-wider rounded hover:bg-maroon-hover transition-colors"
                   >
                     <Scissors className="w-3.5 h-3.5" />
-                    <span>Book Similar Fitting</span>
+                    <span>Enquire About This Look</span>
                   </button>
                 )}
-                <a
-                  href={`https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(
-                    `Hi ${SITE_CONFIG.shopName}! I loved the customer result "${selectedItem.title}" (${selectedItem.code}). Can I stitch a similar design?`
-                  )}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2 border border-surface-border bg-surface-card text-charcoal hover:border-maroon hover:text-maroon px-4 py-3 text-xs font-mono uppercase tracking-wider rounded transition-colors"
-                >
-                  <MessageCircle className="w-3.5 h-3.5 text-emerald-600" />
-                  <span>Enquire on WhatsApp</span>
-                </a>
+                {(() => {
+                  const waHref = createWhatsAppLink({
+                    type: 'gallery',
+                    refCode: selectedItem.code,
+                    title: selectedItem.title,
+                  })
+                  if (!waHref) return null
+                  return (
+                    <a
+                      href={waHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() =>
+                        trackEvent('whatsapp_click', {
+                          service: selectedItem.category,
+                          design_id: selectedItem.code,
+                        })
+                      }
+                      className="w-full inline-flex items-center justify-center gap-2 border border-surface-border bg-surface-card text-charcoal hover:border-maroon hover:text-maroon px-4 py-3 text-xs font-mono uppercase tracking-wider rounded transition-colors"
+                    >
+                      <MessageCircle className="w-3.5 h-3.5 text-emerald-600" />
+                      <span>Ask on WhatsApp</span>
+                    </a>
+                  )
+                })()}
               </div>
             </div>
           </div>
